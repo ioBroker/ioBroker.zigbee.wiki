@@ -3,7 +3,7 @@
 ![](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/zigbee.png)
 
 ### Network size (Koenkk)
-The CC2531 USB sniffer [zigbee2mqtt firmware](https://github.com/Koenkk/zigbee2mqtt/wiki/Getting-started#2-flashing-the-cc2531-usb-stick) has a limit of 35 **direct** children. This means 1 coordinator + 35 end devices and 0 routers.
+The CC2531 USB sniffer [zigbee2mqtt firmware](https://github.com/ioBroker/ioBroker.zigbee/wiki/Firmware) has a limit of 35 **direct** children. This means 1 coordinator + 35 end devices and 0 routers.
 
 However by adding routers to your network you can overcome the limit of 35 devices. This means that, e.g. a network of 1 coordinator, 1 router and 50 end devices is possible.
 
