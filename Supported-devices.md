@@ -54,12 +54,14 @@
 | **AB32840**<br> (Classic B40 TW - LIGHTIFY) | LIGHTIFY LED Classic B40 tunable white (on/off, brightness, color temperature) |  ![lightify-b40tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-b40tw.png) |
 | **AB3257001NJ**<br> (Plug 01) | Smart+ plug (on/off) |  ![lightify-plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-plug.png) |
 | **AA69697**<br> (Classic A60 RGBW) | Classic A60 RGBW (on/off, brightness, color temperature, color xy) |  ![osram_a60_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_a60_rgbw.png) |
+| **AC03645**<br> (CLA60 RGBW OSRAM) | LIGHTIFY LED CLA60 E27 RGBW (on/off, brightness, color temperature, color xy) |  ![osram_a60_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_a60_rgbw.png) |
 | **AA70155**<br> (LIGHTIFY A19 Tunable White) | LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **AA70155**<br> (Classic A60 TW) | LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **AC03642**<br> (CLA60 TW OSRAM) | SMART+ CLASSIC A 60 TW (on/off, brightness, color temperature) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **4052899926110**<br> (Flex RGBW) | Flex RGBW (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
+| **4052899926110**<br> (LIGHTIFY Indoor Flex RGBW) | Flex RGBW (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **AC03641**<br> (Classic A60 W clear - LIGHTIFY) | LIGHTIFY LED Classic A60 clear (on/off, brightness) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
-|  (Surface Light TW) | Surface Light TW |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
+| **AB401130055**<br> (Surface Light TW) | LIGHTIFY Surface Light LED Tunable White (on/off, brightness, color temperature) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
 |  | **Paulmann**  |   |
 |  (Dimmablelight) | Dimmablelight |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 |  | **Philips**  |   |
