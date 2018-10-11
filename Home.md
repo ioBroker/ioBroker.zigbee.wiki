@@ -14,4 +14,12 @@ Der CC2531 Sniffer hat eine Limitierung auf direkt verbundene Geräte. Es ist m�
 Diese Limittierung fällt weg wenn sich ein Router (an Strom gebundenes Gerät) im Netzwerk befindet.
 Das bedeutet, dass 1 Koordinator (CC2531), 1 Router und 50 Endgeräten möglich sind.
 
+Als Router fungieren alle am Strom hängenden Geräte. 
+Dazu zählen : 
+* Lampen
+* Steckdosen
+
+
+
+
 * [ZigBee-Network](https://github.com/Koenkk/zigbee2mqtt/wiki/ZigBee-network)
