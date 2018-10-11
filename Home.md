@@ -7,6 +7,10 @@ The CC2531 USB sniffer [zigbee2mqtt firmware](https://github.com/ioBroker/ioBrok
 
 However by adding routers to your network you can overcome the limit of 35 devices. This means that, e.g. a network of 1 coordinator, 1 router and 50 end devices is possible.
 
+Routers are all power Devices. 
+For example:
+* Bulbs
+* Plugs
 
 ***
 
@@ -21,5 +25,4 @@ Dazu zählen :
 
 
 
-
-* [ZigBee-Network](https://github.com/Koenkk/zigbee2mqtt/wiki/ZigBee-network)
+[ZigBee-Network](https://github.com/Koenkk/zigbee2mqtt/wiki/ZigBee-network)
