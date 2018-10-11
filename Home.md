@@ -7,7 +7,7 @@ The CC2531 USB sniffer [zigbee2mqtt firmware](https://github.com/ioBroker/ioBrok
 
 However by adding routers to your network you can overcome the limit of 35 devices. This means that, e.g. a network of 1 coordinator, 1 router and 50 end devices is possible.
 
-Routers are all power Devices. 
+Routers are **all** power Devices. 
 For example:
 * Bulbs
 * Plugs
@@ -18,7 +18,7 @@ Der CC2531 Sniffer hat eine Limitierung auf direkt verbundene Geräte. Es ist m�
 Diese Limittierung fällt weg wenn sich ein Router (an Strom gebundenes Gerät) im Netzwerk befindet.
 Das bedeutet, dass 1 Koordinator (CC2531), 1 Router und 50 Endgeräten möglich sind.
 
-Als Router fungieren alle am Strom hängenden Geräte. 
+Als Router fungieren **alle** am Strom hängenden Geräte. 
 Dazu zählen : 
 * Lampen
 * Steckdosen
