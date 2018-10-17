@@ -60,6 +60,7 @@
 | **AC03642**<br> (CLA60 TW OSRAM) | SMART+ CLASSIC A 60 TW (on/off, brightness, color temperature) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **4052899926110**<br> (Flex RGBW) | Flex RGBW (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **4052899926110**<br> (LIGHTIFY Indoor Flex RGBW) | Flex RGBW (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
+|  (Gardenpole RGBW-Lightify) | Gardenpole RGBW-Lightify |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **AC03641**<br> (Classic A60 W clear - LIGHTIFY) | LIGHTIFY LED Classic A60 clear (on/off, brightness) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **AB401130055**<br> (Surface Light TW) | LIGHTIFY Surface Light LED Tunable White (on/off, brightness, color temperature) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
 |  | **Paulmann**  |   |
@@ -69,11 +70,11 @@
 | **7146060PH**<br> (LLC020) | Hue Go (on/off, brightness, color temperature, color xy) |  ![hue_go](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_go.png) |
 | **915005106701**<br> (LST002) | Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **9290011370**<br> (LWB006) | Hue white A60 bulb E27 (on/off, brightness) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
-| **9290012573A**<br> (LCT010) | Hue white and color ambiance E26/E27 (on/off, brightness, color temperature, color xy) |  ![philips_hue_color](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_color.png) |
-| **9290012573A**<br> (LCT015) | Hue white and color ambiance E26/E27 (on/off, brightness, color temperature, color xy) |  ![philips_hue_color](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_color.png) |
+| **9290012573A**<br> (LCT010) | Hue white and color ambiance E26/E27/E14 (on/off, brightness, color temperature, color xy) |  ![philips_hue_color](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_color.png) |
+| **9290012573A**<br> (LCT015) | Hue white and color ambiance E26/E27/E14 (on/off, brightness, color temperature, color xy) |  ![philips_hue_color](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_color.png) |
 | **8718696485880**<br> (LCT003) | Hue white and color ambiance GU10 (on/off, brightness, color temperature, color xy) |  ![philips_hue_gu10_color](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_gu10_color.png) |
 | **8718696598283**<br> (LTW013) | Hue white ambiance GU10 (on/off, brightness, color temperature) |  ![philips_hue_gu10_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_gu10_ambiance.png) |
-| **8718696548738**<br> (LTW010) | Hue white ambiance E27 (on/off, brightness, color temperature) |  ![philips_hue_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ambiance.png) |
+| **8718696548738**<br> (LTW010) | Hue white ambiance E26/E27 (on/off, brightness, color temperature) |  ![philips_hue_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ambiance.png) |
 | **324131092621**<br> (RWL020) | Hue dimmer switch (on/off) |  ![philips_hue_rwl021](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_rwl021.png) |
 | **324131092621**<br> (RWL021) | Hue dimmer switch (on/off) |  ![philips_hue_rwl021](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_rwl021.png) |
 |  | **Sengled**  |   |
@@ -83,8 +84,8 @@
 | **73740**<br> (LIGHTIFY BR Tunable White) | LIGHTIFY LED adjustable white BR30 (on/off, brightness, color temperature) |  ![sylvania_br](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sylvania_br.png) |
 |  | **Xiaomi**  |   |
 | **WXKG01LM**<br> (lumi.sensor_switch) | MiJia wireless switch (single, double, triple, quadruple, many, long, long_release click) |  ![xiaomi_wireless_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/xiaomi_wireless_switch.png) |
-| **WXKG11LM**<br> (lumi.sensor_switch.aq2) | Aqara wireless switch (single, double, triple, quadruple click) |  ![aqara.switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara.switch.png) |
-|  (lumi.remote.b1acn01      ) | lumi.remote.b1acn01       |  ![aqara.switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara.switch.png) |
+| **WXKG11LM**<br> (lumi.sensor_switch.aq2) | Aqara wireless switch (single, double click (and triple, quadruple, hold, release depending on model)) |  ![aqara.switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara.switch.png) |
+| **WXKG11LM**<br> (lumi.remote.b1acn01      ) | Aqara wireless switch (single, double click (and triple, quadruple, hold, release depending on model)) |  ![aqara.switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara.switch.png) |
 | **WXKG12LM**<br> (lumi.sensor_switch.aq3) | Aqara wireless switch (with gyroscope) (single, double, shake, hold, release) |  ![aqara.switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara.switch.png) |
 | **WXKG12LM**<br> (lumi.sensor_swit) | Aqara wireless switch (with gyroscope) (single, double, shake, hold, release) |  ![aqara.switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara.switch.png) |
 | **WXKG03LM**<br> (lumi.sensor_86sw1 lu) | Aqara single key wireless wall switch (single click) |  ![86sw1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw1.png) |
