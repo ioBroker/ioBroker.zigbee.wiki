@@ -100,6 +100,7 @@
 | **WXKG12LM**<br> (lumi.sensor_switch.aq3) | Aqara wireless switch (with gyroscope) (single, double, shake, hold, release) |  ![aqara.switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara.switch.png) |
 | **WXKG12LM**<br> (lumi.sensor_swit) | Aqara wireless switch (with gyroscope) (single, double, shake, hold, release) |  ![aqara.switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara.switch.png) |
 | **WXKG03LM**<br> (lumi.sensor_86sw1 lu) | Aqara single key wireless wall switch (single click) |  ![86sw1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw1.png) |
+| **WXKG03LM**<br> (lumi.remote.b186acn01   ) | Aqara single key wireless wall switch (single click) |  ![86sw1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw1.png) |
 | **WXKG02LM**<br> (lumi.sensor_86sw2 Un) | Aqara double key wireless wall switch (left, right and both click) |  ![86sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw2.png) |
 | **WXKG02LM**<br> (lumi.sensor_86sw2.es1) | Aqara double key wireless wall switch (left, right and both click) |  ![86sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw2.png) |
 | **WXKG02LM**<br> (lumi.remote.b286acn01   ) | Aqara double key wireless wall switch (left, right and both click) |  ![86sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw2.png) |
