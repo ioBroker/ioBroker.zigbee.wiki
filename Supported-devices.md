@@ -60,6 +60,7 @@
 |  | **OSRAM**  |   |
 | **AA68199**<br> (PAR16 50 TW) | LIGHTIFY LED PAR16 50 GU10 tunable white (on/off, brightness, color temperature) |  ![lightify-par16](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-par16.png) |
 | **AB35996**<br> (PAR 16 50 RGBW - LIGHTIFY) | Smart+ Spot GU10 Multicolor (on/off, brightness, color temperature, color xy) |  ![lightify-par16](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-par16.png) |
+| **AB35996**<br> (PAR 16 50 RGBW - LIGHTIFY) | Smart+ Spot GU10 Multicolor (on/off, brightness, color temperature, color xy) |  ![lightify-par16](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-par16.png) |
 | **AB32840**<br> (Classic B40 TW - LIGHTIFY) | LIGHTIFY LED Classic B40 tunable white (on/off, brightness, color temperature) |  ![lightify-b40tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-b40tw.png) |
 | **AB3257001NJ**<br> (Plug 01) | Smart+ plug (on/off) |  ![lightify-plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-plug.png) |
 | **AA69697**<br> (Classic A60 RGBW) | Classic A60 RGBW (on/off, brightness, color temperature, color xy) |  ![osram_a60_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_a60_rgbw.png) |
@@ -72,10 +73,13 @@
 | **4058075036147**<br> (Gardenpole RGBW-Lightify) | Smart+ Gardenpole RGBW (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **AC03641**<br> (Classic A60 W clear - LIGHTIFY) | LIGHTIFY LED Classic A60 clear (on/off, brightness) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **AB401130055**<br> (Surface Light TW) | LIGHTIFY Surface Light LED Tunable White (on/off, brightness, color temperature) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
+|  (Surface Light W �C LIGHTIFY) | Surface Light W �C LIGHTIFY |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
 |  | **Paulmann**  |   |
 |  (Dimmablelight) | Dimmablelight |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 |  | **Philips**  |   |
 | **8718696449691**<br> (LWB010) | Hue White Single bulb B22 (on/off, brightness) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
+| **7199960PH**<br> (LLC010) | Hue Iris (on/off, brightness, color xy) |  ![philips_hue_iris](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_iris.png) |
+| **7299760PH**<br> (LLC012) | Hue Bloom (on/off, brightness, color xy) |  ![hue_go](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_go.png) |
 | **7299760PH**<br> (LLC011) | Hue Bloom (on/off, brightness, color xy) |  ![hue_go](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_go.png) |
 | **7146060PH**<br> (LLC020) | Hue Go (on/off, brightness, color temperature, color xy) |  ![hue_go](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_go.png) |
 | **915005106701**<br> (LST002) | Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
@@ -90,9 +94,9 @@
 | **8718696485880**<br> (LCT003) | Hue white and color ambiance GU10 (on/off, brightness, color temperature, color xy) |  ![philips_hue_gu10_color](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_gu10_color.png) |
 | **8718696548738**<br> (LTW001) | Hue white ambiance E26/E27 (on/off, brightness, color temperature) |  ![philips_hue_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ambiance.png) |
 | **8718696548738**<br> (LTW004) | Hue white ambiance E26/E27 (on/off, brightness, color temperature) |  ![philips_hue_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ambiance.png) |
+| **8718696548738**<br> (LTW010) | Hue white ambiance E26/E27 (on/off, brightness, color temperature) |  ![philips_hue_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ambiance.png) |
 | **8718696695203**<br> (LTW012) | Hue white ambiance E14 (on/off, brightness, color temperature) |  ![philips_hue_e14_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_e14_ambiance.png) |
 | **8718696598283**<br> (LTW013) | Hue white ambiance GU10 (on/off, brightness, color temperature) |  ![philips_hue_gu10_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_gu10_ambiance.png) |
-| **8718696548738**<br> (LTW010) | Hue white ambiance E26/E27 (on/off, brightness, color temperature) |  ![philips_hue_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ambiance.png) |
 | **324131092621**<br> (RWL020) | Hue dimmer switch (on/off) |  ![philips_hue_rwl021](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_rwl021.png) |
 | **324131092621**<br> (RWL021) | Hue dimmer switch (on/off) |  ![philips_hue_rwl021](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_rwl021.png) |
 | **9290012607**<br> (SML001) | Hue motion sensor (occupancy, temperature, illuminance) |  ![sensor_philipshue](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sensor_philipshue.png) |
