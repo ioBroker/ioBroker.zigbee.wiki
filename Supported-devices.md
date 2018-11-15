@@ -31,7 +31,7 @@
 | **LED1650R5**<br> (TRADFRI bulb GU10 W 400lm) | TRADFRI LED bulb GU10 400 lumen, dimmable (on/off, brightness) |  ![ikea_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_gu10.png) |
 | **LED1536G5**<br> (TRADFRI bulb E14 WS opal 400lm) | TRADFRI LED bulb E12/E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) |  ![ikea_e14_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_e14_bulb.png) |
 | **LED1536G5**<br> (TRADFRI bulb E12 WS opal 400lm) | TRADFRI LED bulb E12/E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) |  ![ikea_e14_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_e14_bulb.png) |
-| **LED1624G9**<br> (TRADFRI bulb E27 CWS opal 600lm) | TRADFRI LED bulb E27/E26 600 lumen, dimmable, color, opal white (on/off, brightness, color xy) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
+| **LED1624G9**<br> (TRADFRI bulb E27 CWS opal 600lm) | TRADFRI LED bulb E27/E26 600 lumen, dimmable, color, opal white (on/off, brightness, color temperature, color xy) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
 | **LED1649C5**<br> (TRADFRI bulb E14 W op/ch 400lm) | TRADFRI LED bulb E14 400 lumen, dimmable warm white, chandelier opal (on/off, brightness) |  ![ikea_e14_bulb2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_e14_bulb2.png) |
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI transformer 10W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![ikea_transformer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_transformer.png) |
 | **ICPSHC24-30EU-IL-1**<br> (TRADFRI transformer 30W) | TRADFRI driver for wireless control (30 watt) (on/off, brightness) |  ![ikea_transformer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_transformer.png) |
@@ -69,18 +69,18 @@
 | **AA70155**<br> (LIGHTIFY A19 Tunable White) | LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **AA70155**<br> (Classic A60 TW) | LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **AC03642**<br> (CLA60 TW OSRAM) | SMART+ CLASSIC A 60 TW (on/off, brightness, color temperature) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
-|  (Ceiling TW OSRAM) | Ceiling TW OSRAM |  ![osram_ceiling_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_ceiling_tw.png) |
+| **4058075816794**<br> (Ceiling TW OSRAM) | Smart+ Ceiling TW (on/off, brightness, color temperature) |  ![osram_ceiling_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_ceiling_tw.png) |
 | **4052899926110**<br> (Flex RGBW) | Flex RGBW (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **4052899926110**<br> (LIGHTIFY Indoor Flex RGBW) | Flex RGBW (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
-|  (LIGHTIFY Outdoor Flex RGBW) | LIGHTIFY Outdoor Flex RGBW |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
+| **4058075036185**<br> (LIGHTIFY Outdoor Flex RGBW) | Outdoor Flex RGBW (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **4058075036147**<br> (Gardenpole RGBW-Lightify) | Smart+ Gardenpole RGBW (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 |  (Gardenspot W) | Gardenspot W |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **AC03641**<br> (Classic A60 W clear - LIGHTIFY) | LIGHTIFY LED Classic A60 clear (on/off, brightness) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **AB401130055**<br> (Surface Light TW) | LIGHTIFY Surface Light LED Tunable White (on/off, brightness, color temperature) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
-|  (Surface Light W �C LIGHTIFY) | Surface Light W �C LIGHTIFY |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
+| **4052899926158**<br> (Surface Light W �C LIGHTIFY) | LIGHTIFY Surface Light TW (on/off, brightness) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
 |  | **Paulmann**  |   |
 |  (Dimmablelight) | Dimmablelight |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
-|  (RGBW light) | RGBW light |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
+| **50049**<br> (RGBW light) | SmartHome Yourled RGB Controller (on/off, brightness, color xy) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
 |  | **Philips**  |   |
 | **8718696449691**<br> (LWB010) | Hue White Single bulb B22 (on/off, brightness) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
 | **7199960PH**<br> (LLC010) | Hue Iris (on/off, brightness, color xy) |  ![philips_hue_iris](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_iris.png) |
