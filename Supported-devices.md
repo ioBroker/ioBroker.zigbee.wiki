@@ -17,7 +17,7 @@
 |  | **GE**  |   |
 | **45852GE**<br> (45852) | ZigBee plug-in smart dimmer (on/off, brightness) |  ![ge_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ge_bulb.png) |
 |  | **Gledopto**  |   |
-| **GL-C-008**<br> (GLEDOPTO) | Zigbee LED controller RGB + CCT (on/off, brightness, color temperature, color xy) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
+| **GL-C-008**<br> (GLEDOPTO) | Zigbee LED controller RGB + CCT / RGBW / WWCW / Dimmer (on/off, brightness, color temperature, color xy) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 |  | **Hive**  |   |
 | **HALIGHTDIMWWE27**<br> (FWBulb01) | Active light dimmable (on/off, brightness) |  ![hive](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hive.png) |
 |  | **IKEA**  |   |
