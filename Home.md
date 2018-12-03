@@ -14,9 +14,9 @@ For example:
 
 ***
 
-Der CC2531 Sniffer hat eine Limitierung auf direkt verbundene Geräte. Es ist möglich 35 Geräte direkt mit dem Stick zu vebinden (egal ob stromgebunden oder Batterie betrieben). 
+Der CC2531 Sniffer hat eine Limitierung auf direkt verbundene Geräte. Es ist möglich 15 Geräte direkt mit dem Stick zu vebinden (egal ob stromgebunden oder Batterie betrieben). 
 Diese Limittierung fällt weg wenn sich ein Router (an Strom gebundenes Gerät) im Netzwerk befindet.
-Das bedeutet, dass 1 Koordinator (CC2531), 1 Router und 50 Endgeräten möglich sind.
+Das bedeutet, dass 1 Koordinator (CC2531) und 1 Router = 50 Endgeräten möglich sind.
 
 Als Router fungieren **alle** am Strom hängenden Geräte. 
 Dazu zählen : 
