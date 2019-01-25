@@ -4,4 +4,4 @@
 
 # 
 
-reflash cc2531 with a software ([SerialBootTool](https://github.com/Koenkk/zigbee2mqtt/issues/320))
+reflash cc2531 with [SerialBootTool](https://github.com/Koenkk/zigbee2mqtt/issues/320)
