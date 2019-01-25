@@ -25,4 +25,4 @@ Dazu zählen :
 
 
 
-[ZigBee-Network](https://github.com/Koenkk/zigbee2mqtt/wiki/ZigBee-network)
+[ZigBee-Network](https://koenkk.github.io/zigbee2mqtt/information/zigbee_network.html)
