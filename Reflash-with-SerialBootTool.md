@@ -5,4 +5,10 @@ step by step
 Programm öffnen 
 
 
-Firmaware laden
+Firmware laden
+
+Port zuordnen
+
+Flashen
+
+Fertig
