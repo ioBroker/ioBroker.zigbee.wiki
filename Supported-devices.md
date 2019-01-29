@@ -103,8 +103,8 @@
 | **WXKG01LM**<br> (lumi.sensor_switch) | MiJia wireless switch (single, double, triple, quadruple, many, long, long_release click) |  ![xiaomi_wireless_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/xiaomi_wireless_switch.png) |
 | **WXKG11LM**<br> (lumi.sensor_switch.aq2, lumi.remote.b1acn01) | Aqara wireless switch (single, double click (and triple, quadruple, hold, release depending on model)) |  ![aqara.switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara.switch.png) |
 | **WXKG12LM**<br> (lumi.sensor_switch.aq3, lumi.sensor_swit) | Aqara wireless switch (with gyroscope) (single, double, shake, hold, release) |  ![aqara.switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara.switch.png) |
-|  (lumi.sensor_86sw1lu, lumi.remote.b186acn01) | lumi.sensor_86sw1lu |  ![86sw1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw1.png) |
-|  (lumi.sensor_86sw2Un, lumi.sensor_86sw2.es1, lumi.remote.b286acn01) | lumi.sensor_86sw2Un |  ![86sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw2.png) |
+|  (lumi.sensor_86sw1, lumi.remote.b186acn01) | lumi.sensor_86sw1 |  ![86sw1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw1.png) |
+|  (lumi.sensor_86sw2, lumi.sensor_86sw2.es1, lumi.remote.b286acn01) | lumi.sensor_86sw2 |  ![86sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw2.png) |
 | **QBKG11LM**<br> (lumi.ctrl_ln1.aq1) | Aqara single key wired wall switch (on/off, power measurement) |  ![ctrl_ln1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_ln1.png) |
 | **QBKG12LM**<br> (lumi.ctrl_ln2.aq1) | Aqara double key wired wall switch (on/off, power measurement) |  ![ctrl_ln2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_ln2.png) |
 | **QBKG04LM**<br> (lumi.ctrl_neutral1) | Aqara single key wired wall switch (on/off) |  ![ctrl_neutral1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral1.png) |
