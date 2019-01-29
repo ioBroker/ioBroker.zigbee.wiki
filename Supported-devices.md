@@ -14,8 +14,8 @@
 | **DNCKATSW003**<br> (DNCKAT_S003) | [DNCKAT triple key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
 | **DNCKATSW004**<br> (DNCKAT_S004) | [DNCKAT quadruple key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
 |  | **Dresden Elektronik**  |   |
-|  (FLS-PP3) | FLS-PP3 |  ![flspp3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flspp3.png) |
-|  (FLS-CT) | FLS-CT |  ![flspp3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flspp3.png) |
+| **Mega23M12**<br> (FLS-PP3) | ZigBee Light Link wireless electronic ballast (on/off, brightness, color temperature, color xy) |  ![flspp3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flspp3.png) |
+| **XVV-Mega23M12**<br> (FLS-CT) | ZigBee Light Link wireless electronic ballast color temperature (on/off, brightness, color temperature) |  ![flspp3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flspp3.png) |
 |  | **EDP**  |   |
 | **PLUG EDP RE:DY**<br> (ZB-SmartPlug-1.0.0) | re:dy plug (on/off, power measurement) |  ![edp_redy_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/edp_redy_plug.png) |
 |  | **GE**  |   |
