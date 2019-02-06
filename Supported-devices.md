@@ -18,6 +18,8 @@
 | **XVV-Mega23M12**<br> (FLS-CT) | ZigBee Light Link wireless electronic ballast color temperature (on/off, brightness, color temperature) |  ![flspp3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flspp3.png) |
 |  | **EDP**  |   |
 | **PLUG EDP RE:DY**<br> (ZB-SmartPlug-1.0.0) | re:dy plug (on/off, power measurement) |  ![edp_redy_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/edp_redy_plug.png) |
+|  | **Eurotronics**  |   |
+| **SPZB0001**<br> (SPZB0001) | Spirit Zigbee wireless heater thermostat (temperature, heating system control) |  ![eurotronic_spirit_04](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/eurotronic_spirit_04.png) |
 |  | **GE**  |   |
 | **45852GE**<br> (45852) | ZigBee plug-in smart dimmer (on/off, brightness) |  ![ge_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ge_bulb.png) |
 |  | **Gledopto**  |   |
