@@ -49,6 +49,8 @@
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI transformer 10W, TRADFRI transformer 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![ikea_transformer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_transformer.png) |
 | **ICTC-G-1**<br> (TRADFRI wireless dimmer) | TRADFRI wireless dimmer (brightness [0-255], quick rotate for instant 0/255) |  ![tradfri-wireless-dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tradfri-wireless-dimmer.png) |
 | **E1524**<br> (TRADFRI remote control) | TRADFRI remote control (toggle, arrow left/right click/hold/release, brightness up/down click/hold/release (**[requires additional setup!](https://github.com/Koenkk/zigbee2mqtt/blob/dev/docs/getting_started/pairing_devices.md)**)) |  ![TRADFRI.remote.control](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.remote.control.png) |
+|  | **Immax**  |   |
+|  (IM-Z3.0-DIM) | IM-Z3.0-DIM |  ![immax_e14](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/immax_e14.png) |
 |  | **Innr**  |   |
 | **RB 185 C**<br> (RB 185 C) | E27 Bulb RGBW (on/off, brightness, color temperature, color xy) |  ![innr](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr.png) |
 | **RB 165**<br> (RB 165, RB 175 W, RS 125, RB 178 T, RB 145, PL 110, ST 110, UC 110, DL 110 N, DL 110 W, SL 110 N, SL 110 M, SL 110 W, RS 125) | E27 Bulb (on/off, brightness) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr1.png) |
