@@ -4,6 +4,8 @@
 | ------------- | ------------- | -------------------------- |
 |  | **Belkin**  |   |
 | **F7C033**<br> (MZ100) | WeMo smart LED bulb (on/off, brightness) |  ![wemo](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/wemo.png) |
+|  | **Bitron**  |   |
+| **AV2010/25**<br> (902010/25) | Video wireless socket (on/off, power measurement) |  ![bitron_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/bitron_plug.png) |
 |  | **Custom devices (DiY)**  |   |
 | **CC2530.ROUTER**<br> (lumi.router) | [CC2530 router](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) (state, description, type, rssi) |  ![lumi_router](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_router.png) |
 | **DNCKATSW001**<br> (DNCKAT_S001) | [DNCKAT single key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
@@ -75,10 +77,10 @@
 | **AC03641**<br> (Classic A60 W clear - LIGHTIFY) | LIGHTIFY LED Classic A60 clear (on/off, brightness) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **AB401130055**<br> (Surface Light TW) | LIGHTIFY Surface Light LED Tunable White (on/off, brightness, color temperature) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
 | **4052899926158**<br> (Surface Light W  C LIGHTIFY) | LIGHTIFY Surface Light TW (on/off, brightness) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
-| **AC08562**<br> (B40 DIM Z3) | SMART+ Candle E14 Dimmable White (on/off, brightness) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
+| **AC08562**<br> (B40 DIM Z3) | SMART+ Candle E14 Dimmable White (on/off, brightness) |  ![lightify-b40tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-b40tw.png) |
 |  | **Paul Neuhaus**  |   |
-| **100.424.11**<br> (NLG-CCT light ) | Q-INIGO LED ceiling light (on/off, brightness, color temperature) |  ![q-inigo_led_ceiling_light](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-inigo_led_ceiling_light.png) |
-| **100.110.39**<br> (NLG-RGBW light ) | Q-FLAG LED Panel, Smart-Home RGBW (on/off, brightness, color temperature, color xy) |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
+|  (NLG-CCT light) | NLG-CCT light |  ![q-inigo_led_ceiling_light](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-inigo_led_ceiling_light.png) |
+|  (NLG-RGBW light) | NLG-RGBW light |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
 |  | **Paulmann**  |   |
 |  (Dimmablelight) | Dimmablelight |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
 | **50049**<br> (RGBW light) | SmartHome Yourled RGB Controller (on/off, brightness, color xy) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
