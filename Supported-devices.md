@@ -47,7 +47,7 @@
 | **E1603**<br> (TRADFRI control outlet) | TRADFRI control outlet (on/off) |  ![tradfri-control-outlet](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tradfri-control-outlet.png) |
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI transformer 10W, TRADFRI transformer 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![ikea_transformer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_transformer.png) |
 | **ICTC-G-1**<br> (TRADFRI wireless dimmer) | TRADFRI wireless dimmer (brightness [0-255], quick rotate for instant 0/255) |  ![tradfri-wireless-dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tradfri-wireless-dimmer.png) |
-| **E1524**<br> (TRADFRI remote control) | TRADFRI remote control (toggle, arrow left/right click/hold/release, brightness up/down click/hold/release (**[requires additional setup!](http://www.zigbee2mqtt.io/information/coordinator_group.md)**)) |  ![TRADFRI.remote.control](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.remote.control.png) |
+| **E1524**<br> (TRADFRI remote control) | TRADFRI remote control (toggle, arrow left/right click/hold/release, brightness up/down click/hold/release) |  ![TRADFRI.remote.control](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.remote.control.png) |
 |  | **Immax**  |   |
 | **IM-Z3.0-DIM**<br> (IM-Z3.0-DIM) | LED E14/230V C35 5W TB 440LM ZIGBEE DIM (on/off, brightness) |  ![immax_e14](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/immax_e14.png) |
 |  | **Innr**  |   |
@@ -134,6 +134,7 @@
 | **QBCZ11LM**<br> (lumi.ctrl_86plug.aq1, lumi.ctrl_86plug) | Aqara socket Zigbee (on/off, power measurement) |  ![86plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86plug.png) |
 | **JTYJ-GD-01LM/BW**<br> (lumi.sensor_smoke) | MiJia Honeywell smoke detector (smoke) |  ![smoke](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smoke.png) |
 | **DJT11LM**<br> (lumi.vibration.aq1) | Aqara vibration sensor (drop, tilt and touch) |  ![lumi_vibration](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_vibration.png) |
+| **A6121**<br> (lumi.lock.v1) | Vima Smart Lock (inserted, forgotten, key error) |  ![lumi_lock_v1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_lock_v1.png) |
 | **ZNLDP12LM**<br> (lumi.light.aqcn02) | Aqara smart LED bulb (on/off, brightness, color temperature) |  ![aqara_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_bulb.png) |
 |  | **ilux**  |   |
 | **900008-WW**<br> (LEColorLight) | Dimmable A60 E27 LED Bulb (on/off, brightness) |  ![lecolorlight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lecolorlight.png) |
