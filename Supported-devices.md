@@ -80,6 +80,7 @@
 | **AB401130055**<br> (Surface Light TW) | LIGHTIFY Surface Light LED Tunable White (on/off, brightness, color temperature) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
 | **4052899926158**<br> (Surface Light W  C LIGHTIFY) | LIGHTIFY Surface Light TW (on/off, brightness) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
 | **AC08562**<br> (B40 DIM Z3) | SMART+ Candle E14 Dimmable White (on/off, brightness) |  ![lightify-b40tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-b40tw.png) |
+| **AC0251100NJ**<br> (Lightify Switch Mini) | Smart+ switch mini (on/off, brightness) |  ![lightify-switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-switch.png) |
 |  | **Paul Neuhaus**  |   |
 |  (NLG-CCT light) | NLG-CCT light |  ![q-inigo_led_ceiling_light](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-inigo_led_ceiling_light.png) |
 |  (NLG-RGBW light) | NLG-RGBW light |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
