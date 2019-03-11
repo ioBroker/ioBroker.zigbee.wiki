@@ -63,6 +63,7 @@
 |  | **Mueller Licht**  |   |
 | **404000/404005/404012**<br> (ZBT-ExtendedColor) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, color, opal white (on/off, brightness, color temperature, color xy) |  ![zbt_e27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27.png) |
 | **404006/404008/404004**<br> (ZBT-ColorTemperature) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, opal white (on/off, brightness, color temperature) |  ![zbt_e27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27.png) |
+| **MLI-404011**<br> (ZBT-Remote-ALL-RGBW) | Tint remote control (toggle, brightness, other buttons are not supported yet!) |  ![zbt_remote](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_remote.png) |
 |  | **Ninja Blocks Inc**  |   |
 | **Z809AF**<br> (Ninja Smart plug) | Zigbee smart plug with power meter (on/off, power measurement) |  ![ninja_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ninja_plug.png) |
 |  | **OSRAM**  |   |
