@@ -87,7 +87,7 @@
 |  (NLG-RGBW light) | NLG-RGBW light |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
 |  | **Paulmann**  |   |
 |  (Dimmablelight) | Dimmablelight |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
-| **50049**<br> (RGBW light) | SmartHome Yourled RGB Controller (on/off, brightness, color xy) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
+| **50049**<br> (RGBW light) | SmartHome Yourled RGB Controller (on/off, brightness, color temperature, color xy) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
 |  | **Philips**  |   |
 | **8718696449691**<br> (LWB010) | Hue White Single bulb B22 (on/off, brightness, power-on behavior) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
 | **7199960PH**<br> (LLC010) | Hue Iris (on/off, brightness, color xy, power-on behavior) |  ![philips_hue_iris](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_iris.png) |
@@ -145,6 +145,6 @@
 | **A6121**<br> (lumi.lock.v1) | Vima Smart Lock (inserted, forgotten, key error) |  ![lumi_lock_v1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_lock_v1.png) |
 | **ZNLDP12LM**<br> (lumi.light.aqcn02) | Aqara smart LED bulb (on/off, brightness, color temperature) |  ![aqara_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_bulb.png) |
 | **JTQJ-BF-01LM/BW**<br> (lumi.sensor_natgas) | MiJia gas leak detector  (gas) |  ![smoke](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smoke.png) |
-|  (lumi.relay.c2acn01) | lumi.relay.c2acn01 |  ![lumi_relay](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_relay.png) |
+| **LLKZMK11LM**<br> (lumi.relay.c2acn01) | Aqara wireless relay controller (on/off, power measurement) |  ![lumi_relay](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_relay.png) |
 |  | **ilux**  |   |
 | **900008-WW**<br> (LEColorLight) | Dimmable A60 E27 LED Bulb (on/off, brightness) |  ![lecolorlight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lecolorlight.png) |
