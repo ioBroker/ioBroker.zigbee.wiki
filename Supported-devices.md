@@ -143,5 +143,6 @@
 | **A6121**<br> (lumi.lock.v1) | Vima Smart Lock (inserted, forgotten, key error) |  ![lumi_lock_v1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_lock_v1.png) |
 | **ZNLDP12LM**<br> (lumi.light.aqcn02) | Aqara smart LED bulb (on/off, brightness, color temperature) |  ![aqara_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_bulb.png) |
 | **JTQJ-BF-01LM/BW**<br> (lumi.sensor_natgas) | MiJia gas leak detector  (gas) |  ![smoke](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smoke.png) |
+|  (lumi.relay.c2acn01) | lumi.relay.c2acn01 |  ![lumi_relay](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_relay.png) |
 |  | **ilux**  |   |
 | **900008-WW**<br> (LEColorLight) | Dimmable A60 E27 LED Bulb (on/off, brightness) |  ![lecolorlight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lecolorlight.png) |
