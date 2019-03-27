@@ -50,6 +50,7 @@
 | **ICTC-G-1**<br> (TRADFRI wireless dimmer) | TRADFRI wireless dimmer (brightness [0-255] (quick rotate for instant 0/255), action) |  ![tradfri-wireless-dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tradfri-wireless-dimmer.png) |
 | **E1524**<br> (TRADFRI remote control) | TRADFRI remote control (toggle, arrow left/right click/hold/release, brightness up/down click/hold/release) |  ![TRADFRI.remote.control](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.remote.control.png) |
 | **E1746**<br> (TRADFRI signal repeater) | TRADFRI signal repeater () |  ![tradfri.repeater](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tradfri.repeater.png) |
+| **E1525**<br> (TRADFRI motion sensor) | TRADFRI motion sensor (occupancy) |  ![sensor_philipshue](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sensor_philipshue.png) |
 |  | **Immax**  |   |
 | **IM-Z3.0-DIM**<br> (IM-Z3.0-DIM) | LED E14/230V C35 5W TB 440LM ZIGBEE DIM (on/off, brightness) |  ![immax_e14](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/immax_e14.png) |
 |  | **Innr**  |   |
