@@ -12,8 +12,6 @@
 | **DNCKATSW002**<br> (DNCKAT_S002) | [DNCKAT double key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
 | **DNCKATSW003**<br> (DNCKAT_S003) | [DNCKAT triple key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
 | **DNCKATSW004**<br> (DNCKAT_S004) | [DNCKAT quadruple key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
-|  | **Danalock**  |   |
-| **V3-BTZB**<br> (V3-BTZB) | BT/ZB smartlock (lock/unlock, battery) |  ![danalock_v3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/danalock_v3.png) |
 |  | **Dresden Elektronik**  |   |
 | **Mega23M12**<br> (FLS-PP3) | ZigBee Light Link wireless electronic ballast (on/off, brightness, color temperature, color xy) |  ![flspp3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flspp3.png) |
 | **XVV-Mega23M12**<br> (FLS-CT) | ZigBee Light Link wireless electronic ballast color temperature (on/off, brightness, color temperature) |  ![flspp3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flspp3.png) |
