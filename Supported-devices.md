@@ -12,6 +12,8 @@
 | **DNCKATSW002**<br> (DNCKAT_S002) | [DNCKAT double key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
 | **DNCKATSW003**<br> (DNCKAT_S003) | [DNCKAT triple key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
 | **DNCKATSW004**<br> (DNCKAT_S004) | [DNCKAT quadruple key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
+| **DIYRUZ_R4_5**<br> (DIYRUZ_R4_5) | [DiY 4 Relays + 4 switches + 1 buzzer](http://modkam.ru/?p=1054) (on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
+| **ZigUP**<br> (ZigUP) | [CC2530 based ZigBee relais, switch, sensor and router](https://github.com/formtapez/ZigUP/) (relais, RGB-stripe, sensors, S0-counter, ADC, digital I/O) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
 |  | **Danalock**  |   |
 | **V3-BTZB**<br> (V3-BTZB) | BT/ZB smartlock (lock/unlock, battery) |  ![danalock_v3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/danalock_v3.png) |
 |  | **Dresden Elektronik**  |   |
@@ -74,7 +76,7 @@
 | **Z809AF**<br> (Ninja Smart plug) | Zigbee smart plug with power meter (on/off, power measurement) |  ![ninja_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ninja_plug.png) |
 |  | **Nue / 3A**  |   |
 | **HGZB-42-UK / HGZB-41**<br> (FNB56-ZSW01LX2.0) | Smart switch 1 or 2 gang (on/off) |  ![fnb56zsw01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/fnb56zsw01.png) |
-|  (FNB56-ZCW25FB1.9) | FNB56-ZCW25FB1.9 |  ![fnb56zsw01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/fnb56zsw01.png) |
+| **XY12S-15**<br> (FNB56-ZCW25FB1.9) | Smart light controller RGBW (on/off, brightness, color temperature, color xy) |  ![fnb56zsw01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/fnb56zsw01.png) |
 | **HGZB-42-UK / HGZB-41**<br> (FNB56-ZSW01LX2.0) | Smart switch 1 or 2 gang (on/off) |  ![nue_hgzb-02a](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/nue_hgzb-02a.png) |
 |  | **OSRAM**  |   |
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI Driver 10W, TRADFRI transformer 10W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![lightify-driver](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-driver.png) |
@@ -95,7 +97,7 @@
 | **4052899926158**<br> (Surface Light W  C LIGHTIFY) | LIGHTIFY Surface Light TW (on/off, brightness) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
 | **AC08562**<br> (B40 DIM Z3) | SMART+ Candle E14 Dimmable White (on/off, brightness) |  ![lightify-b40tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-b40tw.png) |
 | **4058075816718**<br> (Outdoor Lantern W RGBW OSRAM) | SMART+ outdoor wall lantern RGBW (on/off, brightness, color temperature, color xy) |  ![osram_4058075816718](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_4058075816718.png) |
-| **AC0251100NJ**<br> (Lightify Switch Mini) | Smart+ switch mini (on/off, brightness) |  ![lightify-switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-switch.png) |
+| **AC0251100NJ**<br> (Lightify Switch Mini) | Smart+ switch mini (circle, up, down and hold/release) |  ![lightify-switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-switch.png) |
 |  | **Paul Neuhaus**  |   |
 |  (NLG-CCT light) | NLG-CCT light |  ![q-inigo_led_ceiling_light](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-inigo_led_ceiling_light.png) |
 |  (NLG-RGBW light) | NLG-RGBW light |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
@@ -120,7 +122,7 @@
 | **8718696548738**<br> (LTW010) | Hue white ambiance E26/E27 (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ambiance.png) |
 | **8718696695203**<br> (LTW012) | Hue white ambiance E14 (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_e14_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_e14_ambiance.png) |
 | **8718696598283**<br> (LTW013) | Hue white ambiance GU10 (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_gu10_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_gu10_ambiance.png) |
-| **324131092621**<br> (RWL020, RWL021) | Hue dimmer switch (on/off, brightness up/down/hold/release) |  ![philips_hue_rwl021](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_rwl021.png) |
+| **324131092621**<br> (RWL020, RWL021) | Hue dimmer switch (on/off, brightness, up/down/hold/release, click count) |  ![philips_hue_rwl021](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_rwl021.png) |
 | **9290012607**<br> (SML001) | Hue motion sensor (occupancy, temperature, illuminance) |  ![sensor_philipshue](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sensor_philipshue.png) |
 | **9290019758**<br> (SML002) | Hue motion outdoor sensor (occupancy, temperature, illuminance) |  ![hue_outdoor_motion](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_outdoor_motion.png) |
 |  (LWL001) | LWL001 |  ![philips_lwl](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_lwl.png) |
