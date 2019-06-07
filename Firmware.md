@@ -1,5 +1,5 @@
 
- [here](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2) the last new Firmware  
+ [here](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2) the latest Firmware  
 
 #
 and here last Files before switch to 3.x
