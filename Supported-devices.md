@@ -157,7 +157,7 @@
 | **MCCGQ01LM**<br> (lumi.sensor_magnet) | MiJia door & window contact sensor (contact) |  ![magnet](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/magnet.png) |
 | **MCCGQ11LM**<br> (lumi.sensor_magnet.aq2) | Aqara door & window contact sensor (contact) |  ![sensor_magnet_aq2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sensor_magnet_aq2.png) |
 | **SJCGQ11LM**<br> (lumi.sensor_wleak.aq1) | Aqara water leak sensor (water leak true/false) |  ![sensor_wleak_aq1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sensor_wleak_aq1.png) |
-| **MFKZQ01LM**<br> (lumi.sensor_cube, sensor_cube.aqgl01) | Mi/Aqara smart home cube (shake, wakeup, fall, tap, slide, flip180, flip90, rotate_left and rotate_right) |  ![cube](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/cube.png) |
+| **MFKZQ01LM**<br> (lumi.sensor_cube, lumi.sensor_cube.aqgl01) | Mi/Aqara smart home cube (shake, wakeup, fall, tap, slide, flip180, flip90, rotate_left and rotate_right) |  ![cube](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/cube.png) |
 | **ZNCZ02LM**<br> (lumi.plug) | Mi power plug ZigBee (on/off, power measurement) |  ![plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/plug.png) |
 | **QBCZ11LM**<br> (lumi.ctrl_86plug.aq1, lumi.ctrl_86plug) | Aqara socket Zigbee (on/off, power measurement) |  ![86plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86plug.png) |
 | **JTYJ-GD-01LM/BW**<br> (lumi.sensor_smoke) | MiJia Honeywell smoke detector (smoke) |  ![smoke](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smoke.png) |
