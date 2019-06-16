@@ -60,7 +60,7 @@
 |  | **Innr**  |   |
 | **RB 185 C**<br> (RB 185 C, RB 285 C) | E27 Bulb RGBW (on/off, brightness, color temperature, color xy) |  ![innr](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr.png) |
 | **BY 185 C**<br> (BY 185 C, BY 285 C) | B22 Bulb RGBW (on/off, brightness, color temperature, color xy) |  ![innr4](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr4.png) |
-| **RB 165**<br> (RB 165, RB 175 W, RS 125, RB 178 T, RB 145, PL 110, ST 110, UC 110, DL 110 N, DL 110 W, SL 110 N, SL 110 M, SL 110 W, RS 125, RB 256) | E27 Bulb (on/off, brightness) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr1.png) |
+| **RB 165**<br> (RB 165, RB 175 W, RS 125, RB 178 T, RB 145, PL 110, ST 110, UC 110, DL 110 N, DL 110 W, SL 110 N, SL 110 M, SL 110 W, RS 125, RB 256, RB 265) | E27 Bulb (on/off, brightness) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr1.png) |
 | **RS 128 T**<br> (RS 128 T) | GU10 Spot 350 lm, dimmable, white spectrum (on/off, brightness, color temperature) |  ![innr2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr2.png) |
 |  (RS 248 T) | RS 248 T |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
 | **SP 120**<br> (SP 120) | Smart plug (on/off, power measurement) |  ![innr_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_plug.png) |
@@ -85,7 +85,7 @@
 | **AB32840**<br> (Classic B40 TW - LIGHTIFY) | LIGHTIFY LED Classic B40 tunable white (on/off, brightness, color temperature) |  ![lightify-b40tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-b40tw.png) |
 | **AB3257001NJ**<br> (Plug 01) | Smart+ plug (on/off) |  ![lightify-plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-plug.png) |
 | **AA69697**<br> (Classic A60 RGBW, CLA60 RGBW OSRAM) | Classic A60 RGBW (on/off, brightness, color temperature, color xy) |  ![osram_a60_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_a60_rgbw.png) |
-| **AA70155**<br> (LIGHTIFY A19 Tunable White, Classic A60 TW, CLA60 TW OSRAM) | LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
+| **AA70155**<br> (LIGHTIFY A19 Tunable White, Classic A60 TW, CLA60 TW OSRAM, TRADFRI bulb E14 WS opal 600lm) | LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **4058075816794**<br> (Ceiling TW OSRAM) | Smart+ Ceiling TW (on/off, brightness, color temperature) |  ![osram_ceiling_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_ceiling_tw.png) |
 | **4052899926110**<br> (Flex RGBW, LIGHTIFY Indoor Flex RGBW, LIGHTIFY Outdoor Flex RGBW) | Flex RGBW (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **4058075036147**<br> (Gardenpole RGBW-Lightify) | Smart+ gardenpole RGBW (on/off, brightness, color temperature, color xy) |  ![osram_gpole](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_gpole.png) |
