@@ -34,7 +34,7 @@
 |  | **HUEUC**  |   |
 | **GD-CZ-006**<br> (HOMA2023) | Zigbee LED Driver (on/off, brightness) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
 |  | **Heiman**  |   |
-| **HS1SA**<br> (SMOK_V16, b5db59bfd81e4f1f95dc57fdbba17931, SMOK_YDLV10, SmokeSensor-EM) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
+| **HS1SA**<br> (SMOK_V16, b5db59bfd81e4f1f95dc57fdbba17931, SMOK_YDLV10, SmokeSensor-EM, SmokeSensor-N) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 |  | **Hive**  |   |
 | **HALIGHTDIMWWE27**<br> (FWBulb01) | Active smart bulb white LED (E27) (on/off, brightness) |  ![hive](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hive.png) |
 |  | **IKEA**  |   |
