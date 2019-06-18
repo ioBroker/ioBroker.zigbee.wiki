@@ -166,7 +166,7 @@
 | **ZNLDP12LM**<br> (lumi.light.aqcn02) | Aqara smart LED bulb (on/off, brightness, color temperature) |  ![aqara_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_bulb.png) |
 | **JTQJ-BF-01LM/BW**<br> (lumi.sensor_natgas) | MiJia gas leak detector  (gas) |  ![smoke](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smoke.png) |
 | **LLKZMK11LM**<br> (lumi.relay.c2acn01) | Aqara wireless relay controller (on/off, power measurement) |  ![lumi_relay](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_relay.png) |
-|  (ZNCLDJ11LM) | ZNCLDJ11LM |  ![aqara_curtain](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_curtain.png) |
+| **ZNCLDJ11LM**<br> (lumi.curtain) | Aqara curtain motor (open, close, stop, position) |  ![aqara_curtain](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_curtain.png) |
 |  | **eCozy GmbH**  |   |
 | **1TST-EU**<br> (Thermostat) | Smart heating thermostat (temperature, occupancy, un-/occupied heating, schedule) |  ![ecozy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ecozy.png) |
 |  | **ilux**  |   |
