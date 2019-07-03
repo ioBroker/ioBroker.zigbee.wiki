@@ -30,12 +30,13 @@
 | **GL-C-008**<br> (GLEDOPTO, GL-C-008, GL-C-007) | Zigbee LED controller RGB + CCT / RGBW / WWCW / Dimmer (on/off, brightness, color temperature, color xy) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 | **GL-C-006/GL-C-009**<br> (GL-C-006, GL-C-009) | Zigbee LED controller WW/CW Dimmer (on/off, brightness, color temperature) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 | **GL-D-003Z**<br> (GL-D-003Z) | LED RGB + CCT downlight  (on/off, brightness, color temperature, color xy) |  ![gld003z](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gld003z.png) |
-|  (GL-G-001Z, GL-FL-004TZ) | GL-G-001Z |  ![gledopto_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_spot.png) |
+| **GL-G-001Z**<br> (GL-G-001Z, GL-FL-004TZ) | Smart garden lamp (on/off, brightness, color temperature, color xy) |  ![gledopto_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_spot.png) |
 | **GL-S-007Z**<br> (GL-S-007Z) | Smart RGBW GU10 (on/off, brightness, color temperature, color xy) |  ![gledopto_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_gu10.png) |
 |  | **HUEUC**  |   |
 | **GD-CZ-006**<br> (HOMA2023) | Zigbee LED Driver (on/off, brightness) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
 |  | **Heiman**  |   |
 | **HS1SA**<br> (SMOK_V16, b5db59bfd81e4f1f95dc57fdbba17931, SMOK_YDLV10, SmokeSensor-EM, SmokeSensor-N) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
+| **HS2SK**<br> (SmartPlug) | Smart metering plug (on/off, power measurement) |  ![hs2sk](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs2sk.png) |
 |  | **Hive**  |   |
 | **HALIGHTDIMWWE27**<br> (FWBulb01) | Active smart bulb white LED (E27) (on/off, brightness) |  ![hive](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hive.png) |
 |  | **IKEA**  |   |
@@ -59,10 +60,10 @@
 |  | **Immax**  |   |
 | **IM-Z3.0-DIM**<br> (IM-Z3.0-DIM) | LED E14/230V C35 5W TB 440LM ZIGBEE DIM (on/off, brightness) |  ![immax_e14](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/immax_e14.png) |
 |  | **Innr**  |   |
-| **RB 185 C**<br> (RB 185 C, RB 285 C, RB 250 C) | E27 Bulb RGBW (on/off, brightness, color temperature, color xy) |  ![innr](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr.png) |
-| **BY 185 C**<br> (BY 185 C, BY 285 C) | B22 Bulb RGBW (on/off, brightness, color temperature, color xy) |  ![innr4](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr4.png) |
-| **RB 165**<br> (RB 165, RB 175 W, RS 125, RB 178 T, RB 145, PL 110, ST 110, UC 110, DL 110 N, DL 110 W, SL 110 N, SL 110 M, SL 110 W, RS 125, RB 256, RB 265) | E27 Bulb (on/off, brightness) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr1.png) |
-| **RS 128 T**<br> (RS 128 T) | GU10 Spot 350 lm, dimmable, white spectrum (on/off, brightness, color temperature) |  ![innr2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr2.png) |
+| **RB 185 C**<br> (RB 185 C, RB 285 C, RB 250 C) | E27 bulb RGBW (on/off, brightness, color temperature, color xy) |  ![innr](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr.png) |
+| **BY 185 C**<br> (BY 185 C, BY 285 C) | B22 bulb RGBW (on/off, brightness, color temperature, color xy) |  ![innr4](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr4.png) |
+| **RB 165**<br> (RB 165, RB 175 W, RS 125, RB 178 T, RB 145, PL 110, ST 110, UC 110, DL 110 N, DL 110 W, SL 110 N, SL 110 M, SL 110 W, RS 125, RB 256, RB 265) | E27 bulb (on/off, brightness) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr1.png) |
+| **RS 128 T**<br> (RS 128 T) | GU10 spot 350 lm, dimmable, white spectrum (on/off, brightness, color temperature) |  ![innr2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr2.png) |
 |  (RS 248 T) | RS 248 T |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
 | **SP 120**<br> (SP 120) | Smart plug (on/off, power measurement) |  ![innr_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_plug.png) |
 |  | **JIAWEN**  |   |
