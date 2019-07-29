@@ -55,7 +55,7 @@
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI transformer 10W, TRADFRI transformer 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![ikea_transformer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_transformer.png) |
 | **ICTC-G-1**<br> (TRADFRI wireless dimmer) | TRADFRI wireless dimmer (brightness [0-255] (quick rotate for instant 0/255), action) |  ![tradfri-wireless-dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tradfri-wireless-dimmer.png) |
 | **E1524**<br> (TRADFRI remote control) | TRADFRI remote control (toggle, arrow left/right click/hold/release, brightness up/down click/hold/release) |  ![TRADFRI.remote.control](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.remote.control.png) |
-| **E1746**<br> (TRADFRI signal repeater) | TRADFRI signal repeater () |  ![tradfri.repeater](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tradfri.repeater.png) |
+| **E1746**<br> (TRADFRI signal repeater) | TRADFRI signal repeater (linkquality) |  ![tradfri.repeater](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tradfri.repeater.png) |
 | **E1525**<br> (TRADFRI motion sensor) | TRADFRI motion sensor (occupancy) |  ![ikea_motion_sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_motion_sensor.png) |
 |  | **Immax**  |   |
 | **IM-Z3.0-DIM**<br> (IM-Z3.0-DIM) | LED E14/230V C35 5W TB 440LM ZIGBEE DIM (on/off, brightness) |  ![immax_e14](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/immax_e14.png) |
@@ -69,7 +69,7 @@
 |  | **JIAWEN**  |   |
 | **K2RGBW01**<br> (FB56-ZCW08KU1.1, FB56-ZCW08KU1.2) | Wireless Bulb E27 9W RGBW (on/off, brightness, color temperature, color xy) |  ![jiawen](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/jiawen.png) |
 |  | **Konke**  |   |
-|  (3AFE170100510001) | 3AFE170100510001 |  ![konke_kpkey](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpkey.png) |
+| **2AJZ4KPKEY**<br> (3AFE170100510001) | Multi-function button (single, double and long click) |  ![konke_kpkey](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpkey.png) |
 |  (3AFE14010402000D) | 3AFE14010402000D |  ![konke_kpbs](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpbs.png) |
 |  | **Ksentry**  |   |
 | **KS-SM001**<br> (Lamp_01) | [Zigbee OnOff Controller](http://ksentry.manufacturer.globalsources.com/si/6008837134660/pdtl/ZigBee-module/1162731630/zigbee-on-off-controller-modules.htm) (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
@@ -155,7 +155,7 @@
 | **QBKG11LM**<br> (lumi.ctrl_ln1.aq1) | Aqara single key wired wall switch (on/off, power measurement) |  ![ctrl_ln1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_ln1.png) |
 | **QBKG12LM**<br> (lumi.ctrl_ln2.aq1) | Aqara double key wired wall switch (on/off, power measurement) |  ![ctrl_ln2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_ln2.png) |
 | **QBKG04LM**<br> (lumi.ctrl_neutral1) | Aqara single key wired wall switch without neutral wire. Doesn't work as a router and doesn't support power meter (release/hold, on/off) |  ![ctrl_neutral1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral1.png) |
-| **QBKG03LM**<br> (lumi.ctrl_neutral2) | Aqara double key wired wall switch without neutral wire. Doesn't work as a router and doesn't support power meter (release/hold, on/off) |  ![ctrl_neutral2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral2.png) |
+| **QBKG03LM**<br> (lumi.ctrl_neutral2) | Aqara double key wired wall switch without neutral wire. Doesn't work as a router and doesn't support power meter (release/hold, on/off, temperature) |  ![ctrl_neutral2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral2.png) |
 | **WSDCGQ01LM**<br> (lumi.sens) | MiJia temperature & humidity sensor (temperature and humidity) |  ![sensor_ht](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sensor_ht.png) |
 | **WSDCGQ11LM**<br> (lumi.weather) | Aqara temperature, humidity and pressure sensor (temperature, humidity and pressure) |  ![aqara_temperature_sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_temperature_sensor.png) |
 | **RTCGQ01LM**<br> (lumi.sensor_motion) | MiJia human body movement sensor (occupancy) |  ![aqara_numan_body_sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_numan_body_sensor.png) |
