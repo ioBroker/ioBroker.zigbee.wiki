@@ -12,9 +12,9 @@
 | **DNCKATSW002**<br> (DNCKAT_S002) | [DNCKAT double key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
 | **DNCKATSW003**<br> (DNCKAT_S003) | [DNCKAT triple key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
 | **DNCKATSW004**<br> (DNCKAT_S004) | [DNCKAT quadruple key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
-| **DIYRUZ_R4_5**<br> (DIYRUZ_R4_5) | [DiY 4 Relays + 4 switches + 1 buzzer](http://modkam.ru/?p=1054) (on/off) |  ![DIYRuZ](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/DIYRuZ.png) |
+| **DIYRuZ_R4_5**<br> (DIYRUZ_R4_5) | [DiY 4 Relays + 4 switches + 1 buzzer](http://modkam.ru/?p=1054) (on/off) |  ![DIYRuZ](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/DIYRuZ.png) |
 | **ZigUP**<br> (ZigUP) | [CC2530 based ZigBee relais, switch, sensor and router](https://github.com/formtapez/ZigUP/) (relais, RGB-stripe, sensors, S0-counter, ADC, digital I/O) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
-|  (DIYRuZ_KEYPAD20) | DIYRuZ_KEYPAD20 |  ![DIYRuZ](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/DIYRuZ.png) |
+| **DIYRuZ_KEYPAD20**<br> (DIYRuZ_KEYPAD20) | [DiY 20 button keypad](http://modkam.ru/?p=1114) (click) |  ![DIYRuZ](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/DIYRuZ.png) |
 |  | **Danalock**  |   |
 | **V3-BTZB**<br> (V3-BTZB) | BT/ZB smartlock (lock/unlock, battery) |  ![danalock_v3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/danalock_v3.png) |
 |  | **Dresden Elektronik**  |   |
@@ -72,6 +72,8 @@
 |  | **Konke**  |   |
 | **2AJZ4KPKEY**<br> (3AFE170100510001) | Multi-function button (single, double and long click) |  ![konke_kpkey](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpkey.png) |
 |  (3AFE14010402000D) | 3AFE14010402000D |  ![konke_kpbs](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpbs.png) |
+| **2AJZ4KPFT**<br> (3AFE140103020000) | Temperature and humidity sensor (temperature and humidity) |  ![konke_kpft](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpft.png) |
+|  (3AFE130104020015) | 3AFE130104020015 |  ![konke_kpdr](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpdr.png) |
 |  | **Ksentry**  |   |
 | **KS-SM001**<br> (Lamp_01) | [Zigbee OnOff Controller](http://ksentry.manufacturer.globalsources.com/si/6008837134660/pdtl/ZigBee-module/1162731630/zigbee-on-off-controller-modules.htm) (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
 |  | **Mueller Licht**  |   |
@@ -149,6 +151,8 @@
 | **ZCTS-808**<br> (CSW_ADUROLIGHT) | Wireless contact sensor (contact) |  ![sensor_magnet_aq2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sensor_magnet_aq2.png) |
 | **ZLED-2709**<br> (ZLL-DimmableLigh) | Smart Dimmable LED Bulb (on/off, brightness) |  ![wemo](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/wemo.png) |
 | **81809**<br> (ZLL-ExtendedColo) | ERIA colors and white shades smart light bulb A19 (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
+|  | **Tuya**  |   |
+| **TT001ZAV20**<br> (RH3052) | Temperature & humidity sensor (temperature and humidity) |  ![tuya_RH3052](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_RH3052.png) |
 |  | **Xiaomi**  |   |
 | **WXKG01LM**<br> (lumi.sensor_switch) | MiJia wireless switch (single, double, triple, quadruple, many, long, long_release click) |  ![xiaomi_wireless_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/xiaomi_wireless_switch.png) |
 | **WXKG11LM**<br> (lumi.sensor_switch.aq2, lumi.remote.b1acn01) | Aqara wireless switch (single, double click (and triple, quadruple, hold, release depending on model)) |  ![aqara.switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara.switch.png) |
@@ -176,6 +180,8 @@
 | **JTQJ-BF-01LM/BW**<br> (lumi.sensor_natgas) | MiJia gas leak detector  (gas) |  ![smoke](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smoke.png) |
 | **LLKZMK11LM**<br> (lumi.relay.c2acn01) | Aqara wireless relay controller (on/off, power measurement) |  ![lumi_relay](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_relay.png) |
 | **ZNCLDJ11LM**<br> (lumi.curtain) | Aqara curtain motor (open, close, stop, position) |  ![aqara_curtain](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_curtain.png) |
+|  | **Zemismart**  |   |
+| **ZM-CSW002-D**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
 |  | **eCozy GmbH**  |   |
 | **1TST-EU**<br> (Thermostat) | Smart heating thermostat (temperature, occupancy, un-/occupied heating, schedule) |  ![ecozy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ecozy.png) |
 |  | **ilux**  |   |
