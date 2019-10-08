@@ -42,6 +42,7 @@
 |  | **Hive**  |   |
 | **HALIGHTDIMWWE27**<br> (FWBulb01) | Active smart bulb white LED (E27) (on/off, brightness) |  ![hive](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hive.png) |
 |  | **IKEA**  |   |
+| **ICPSHC24-10EU-IL-1**<br> (TRADFRI Driver 10W, TRADFRI transformer 10W, TRADFRI transformer 30W, TRADFRI Driver 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![lightify-driver](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-driver.png) |
 | **LED1545G12**<br> (TRADFRI bulb E27 WS opal 980lm, TRADFRI bulb E26 WS opal 980lm, TRADFRI bulb E27 WS opal 980lm) | TRADFRI LED bulb E26/E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
 | **LED1546G12**<br> (TRADFRI bulb E27 WS clear 950lm, TRADFRI bulb E26 WS clear 950lm) | TRADFRI LED bulb E26/E27 950 lumen, dimmable, white spectrum, clear (on/off, brightness, color temperature) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
 | **LED1623G12**<br> (TRADFRI bulb E27 opal 1000lm, TRADFRI bulb E27 W opal 1000lm, TRADFRI bulb E26 opal 1000lm) | TRADFRI LED bulb E27 1000 lumen, dimmable, opal white (on/off, brightness) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
@@ -89,7 +90,6 @@
 | **XY12S-15**<br> (FNB56-ZCW25FB1.9) | Smart light controller RGBW (on/off, brightness, color temperature, color xy) |  ![fnb56zsw01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/fnb56zsw01.png) |
 | **HGZB-42-UK / HGZB-41**<br> (FNB56-ZSW01LX2.0) | Smart switch 1 or 2 gang (on/off) |  ![nue_hgzb-02a](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/nue_hgzb-02a.png) |
 |  | **OSRAM**  |   |
-| **ICPSHC24-10EU-IL-1**<br> (TRADFRI Driver 10W, TRADFRI transformer 10W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![lightify-driver](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-driver.png) |
 | **AA68199**<br> (PAR16 50 TW, MR16 TW OSRAM) | LIGHTIFY LED PAR16 50 GU10 tunable white (on/off, brightness, color temperature) |  ![lightify-par16](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-par16.png) |
 | **AB35996**<br> (PAR 16 50 RGBW - LIGHTIFY) | Smart+ Spot GU10 Multicolor (on/off, brightness, color temperature, color xy) |  ![lightify-par16](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-par16.png) |
 | **AB32840**<br> (Classic B40 TW - LIGHTIFY) | LIGHTIFY LED Classic B40 tunable white (on/off, brightness, color temperature) |  ![lightify-b40tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-b40tw.png) |
