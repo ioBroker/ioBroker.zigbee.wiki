@@ -81,7 +81,7 @@
 |  | **Ksentry**  |   |
 | **KS-SM001**<br> (Lamp_01) | [Zigbee OnOff Controller](http://ksentry.manufacturer.globalsources.com/si/6008837134660/pdtl/ZigBee-module/1162731630/zigbee-on-off-controller-modules.htm) (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
 |  | **Lonsonho**  |   |
-| **4000116784070**<br> (Plug_01) | Smart plug EU (on/off) |  ![;onsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/;onsonho_plug.png) |
+| **4000116784070**<br> (Plug_01) | Smart plug EU (on/off) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 |  | **Mueller Licht**  |   |
 | **404000/404005/404012**<br> (ZBT-ExtendedColor) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, color, opal white (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
 | **404006/404008/404004**<br> (ZBT-ColorTemperature) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, opal white (on/off, brightness, color temperature) |  ![zbt_e27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27.png) |
@@ -157,7 +157,7 @@
 |  | **Trust**  |   |
 | **ZCTS-808**<br> (CSW_ADUROLIGHT) | Wireless contact sensor (contact) |  ![sensor_magnet_aq2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sensor_magnet_aq2.png) |
 | **ZLED-2709**<br> (ZLL-DimmableLigh) | Smart Dimmable LED Bulb (on/off, brightness) |  ![wemo](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/wemo.png) |
-| **ZLED-TUNE9**<br> (ZLL-ColorTempera) | Smart tunable LED bulb (on/off, brightness, color temperature) |  ![trust_tune9](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/trust_tune9) |
+| **ZLED-TUNE9**<br> (ZLL-ColorTempera) | Smart tunable LED bulb (on/off, brightness, color temperature) |  ![trust_tune9](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/trust_tune9.png) |
 | **81809**<br> (ZLL-ExtendedColo) | ERIA colors and white shades smart light bulb A19 (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
 |  | **Tuya**  |   |
 | **TT001ZAV20**<br> (RH3052) | Temperature & humidity sensor (temperature and humidity) |  ![tuya_RH3052](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_RH3052.png) |
