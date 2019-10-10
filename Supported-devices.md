@@ -15,7 +15,7 @@
 | **DIYRuZ_R4_5**<br> (DIYRUZ_R4_5) | [DiY 4 Relays + 4 switches + 1 buzzer](http://modkam.ru/?p=1054) (on/off) |  ![DIYRuZ](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/DIYRuZ.png) |
 | **ZigUP**<br> (ZigUP) | [CC2530 based ZigBee relais, switch, sensor and router](https://github.com/formtapez/ZigUP/) (relais, RGB-stripe, sensors, S0-counter, ADC, digital I/O) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
 | **DIYRuZ_KEYPAD20**<br> (DIYRuZ_KEYPAD20) | [DiY 20 button keypad](http://modkam.ru/?p=1114) (click) |  ![DIYRuZ](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/DIYRuZ.png) |
-|  (DIYRuZ_magnet) | DIYRuZ_magnet |  ![DIYRuZ](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/DIYRuZ.png) |
+| **DIYRuZ_magnet**<br> (DIYRuZ_magnet) | [DIYRuZ contact sensor](https://modkam.ru/?p=1220) (contact) |  ![DIYRuZ](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/DIYRuZ.png) |
 |  | **Danalock**  |   |
 | **V3-BTZB**<br> (V3-BTZB) | BT/ZB smartlock (lock/unlock, battery) |  ![danalock_v3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/danalock_v3.png) |
 |  | **Dresden Elektronik**  |   |
@@ -75,13 +75,13 @@
 | **K2RGBW01**<br> (FB56-ZCW08KU1.1, FB56-ZCW08KU1.2) | Wireless Bulb E27 9W RGBW (on/off, brightness, color temperature, color xy) |  ![jiawen](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/jiawen.png) |
 |  | **Konke**  |   |
 | **2AJZ4KPKEY**<br> (3AFE170100510001) | Multi-function button (single, double and long click) |  ![konke_kpkey](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpkey.png) |
-| **2AJZ4KPBS**<br> (3AFE14010402000D) | Motion sensor () |  ![konke_kpbs](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpbs.png) |
+|  (3AFE14010402000D) | 3AFE14010402000D |  ![konke_kpbs](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpbs.png) |
 | **2AJZ4KPFT**<br> (3AFE140103020000) | Temperature and humidity sensor (temperature and humidity) |  ![konke_kpft](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpft.png) |
-| **2AJZ4KPDR**<br> (3AFE130104020015) | Contact sensor () |  ![konke_kpdr](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpdr.png) |
+|  (3AFE130104020015) | 3AFE130104020015 |  ![konke_kpdr](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpdr.png) |
 |  | **Ksentry**  |   |
 | **KS-SM001**<br> (Lamp_01) | [Zigbee OnOff Controller](http://ksentry.manufacturer.globalsources.com/si/6008837134660/pdtl/ZigBee-module/1162731630/zigbee-on-off-controller-modules.htm) (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
 |  | **Lonsonho**  |   |
-|  (Plug_01) | Plug_01 |  ![;onsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/;onsonho_plug.png) |
+| **4000116784070**<br> (Plug_01) | Smart plug EU (on/off) |  ![;onsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/;onsonho_plug.png) |
 |  | **Mueller Licht**  |   |
 | **404000/404005/404012**<br> (ZBT-ExtendedColor) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, color, opal white (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
 | **404006/404008/404004**<br> (ZBT-ColorTemperature) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, opal white (on/off, brightness, color temperature) |  ![zbt_e27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27.png) |
@@ -125,7 +125,7 @@
 | **7146060PH**<br> (LLC020) | Hue Go (on/off, brightness, color temperature, color xy, power-on behavior) |  ![hue_go](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_go.png) |
 | **7299355PH**<br> (LST001) | Hue white and color ambiance LightStrip (on/off, brightness, color xy, power-on behavior) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **915005106701**<br> (LST002) | Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
-|  (LST004) | LST004 |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
+| **9290018187B**<br> (LST004) | Hue white and color ambiance LightStrip Outdoor (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **433714**<br> (LWB004) | Hue Lux A19 bulb E27 (on/off, brightness, power-on behavior) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
 | **9290011370**<br> (LWB006) | Hue white A60 bulb E27 (on/off, brightness, power-on behavior) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
 | **9290012573A**<br> (LCT001, LCT007, LCT010, LCT012, LCT014, LCT015, LCT016) | Hue white and color ambiance E26/E27/E14 (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_color](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_color.png) |
@@ -156,7 +156,7 @@
 |  | **Trust**  |   |
 | **ZCTS-808**<br> (CSW_ADUROLIGHT) | Wireless contact sensor (contact) |  ![sensor_magnet_aq2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sensor_magnet_aq2.png) |
 | **ZLED-2709**<br> (ZLL-DimmableLigh) | Smart Dimmable LED Bulb (on/off, brightness) |  ![wemo](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/wemo.png) |
-|  (ZLL-ColorTempera) | ZLL-ColorTempera |  ![trust_tune9](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/trust_tune9) |
+| **ZLED-TUNE9**<br> (ZLL-ColorTempera) | Smart tunable LED bulb (on/off, brightness, color temperature) |  ![trust_tune9](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/trust_tune9) |
 | **81809**<br> (ZLL-ExtendedColo) | ERIA colors and white shades smart light bulb A19 (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
 |  | **Tuya**  |   |
 | **TT001ZAV20**<br> (RH3052) | Temperature & humidity sensor (temperature and humidity) |  ![tuya_RH3052](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_RH3052.png) |
