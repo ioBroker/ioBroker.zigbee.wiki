@@ -28,7 +28,7 @@
 |  | **GE**  |   |
 | **45852GE**<br> (45852) | ZigBee plug-in smart dimmer (on/off, brightness) |  ![ge_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ge_bulb.png) |
 |  | **Gledopto**  |   |
-| **GL-B-008Z**<br> (GL-B-008Z) | Smart 12W E27 RGB / CW LED bulb (on/off, brightness, color temperature, color xy) |  ![gledopto_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_bulb.png) |
+| **GL-B-008Z**<br> (GL-B-008Z, GL-B-001Z) | Smart 12W E27 RGB / CW LED bulb (on/off, brightness, color temperature, color xy) |  ![gledopto_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_bulb.png) |
 | **GL-C-008**<br> (GLEDOPTO, GL-C-008, GL-C-007) | Zigbee LED controller RGB + CCT / RGBW / WWCW / Dimmer (on/off, brightness, color temperature, color xy) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 | **GL-C-006/GL-C-009**<br> (GL-C-006, GL-C-009) | Zigbee LED controller WW/CW Dimmer (on/off, brightness, color temperature) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 | **GL-D-003Z**<br> (GL-D-003Z) | LED RGB + CCT downlight  (on/off, brightness, color temperature, color xy) |  ![gld003z](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gld003z.png) |
@@ -192,5 +192,7 @@
 | **ZM-CSW002-D**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
 |  | **eCozy GmbH**  |   |
 | **1TST-EU**<br> (Thermostat) | Smart heating thermostat (temperature, occupancy, un-/occupied heating, schedule) |  ![ecozy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ecozy.png) |
+|  | **iHORN**  |   |
+| **LH-32ZB**<br> (113D) | Temperature & humidity sensor (temperature and humidity) |  ![LH-32ZB](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/LH-32ZB.png) |
 |  | **ilux**  |   |
 | **900008-WW**<br> (LEColorLight) | Dimmable A60 E27 LED Bulb (on/off, brightness) |  ![lecolorlight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lecolorlight.png) |
