@@ -61,6 +61,8 @@
 | **E1524/E1810**<br> (TRADFRI remote control) | TRADFRI remote control (toggle, arrow left/right click/hold/release, brightness up/down click/hold/release) |  ![TRADFRI.remote.control](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.remote.control.png) |
 | **E1746**<br> (TRADFRI signal repeater) | TRADFRI signal repeater (linkquality) |  ![tradfri.repeater](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tradfri.repeater.png) |
 | **E1525**<br> (TRADFRI motion sensor) | TRADFRI motion sensor (occupancy) |  ![ikea_motion_sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_motion_sensor.png) |
+|  | **ITEAD**  |   |
+|  (BASICZBR3) | BASICZBR3 |  ![basiczbr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/basiczbr3.png) |
 |  | **Immax**  |   |
 | **IM-Z3.0-DIM**<br> (IM-Z3.0-DIM) | LED E14/230V C35 5W TB 440LM ZIGBEE DIM (on/off, brightness) |  ![immax_e14](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/immax_e14.png) |
 |  | **Innr**  |   |
