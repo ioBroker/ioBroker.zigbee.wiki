@@ -44,11 +44,13 @@
 | **HALIGHTDIMWWE27**<br> (FWBulb01) | Active smart bulb white LED (E27) (on/off, brightness) |  ![hive](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hive.png) |
 |  | **IKEA**  |   |
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI Driver 10W, TRADFRI transformer 10W, TRADFRI transformer 30W, TRADFRI Driver 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![lightify-driver](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-driver.png) |
-| **LED1545G12**<br> (TRADFRI bulb E27 WS opal 980lm, TRADFRI bulb E26 WS opal 980lm, TRADFRI bulb E27 WS opal 980lm) | TRADFRI LED bulb E26/E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
+| **LED1836G9**<br> (TRADFRI bulb E27 WW 806lm) | TRADFRI LED bulb E27 806 lumen, dimmable, warm white (on/off, brightness) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
+| **LED1545G12**<br> (TRADFRI bulb E27 WS opal 980lm, TRADFRI bulb E26 WS opal 980lm, TRADFRI bulb E27 WS opal 980lm, TRADFRI bulb E27 WW 806lm) | TRADFRI LED bulb E26/E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
 | **LED1546G12**<br> (TRADFRI bulb E27 WS clear 950lm, TRADFRI bulb E26 WS clear 950lm) | TRADFRI LED bulb E26/E27 950 lumen, dimmable, white spectrum, clear (on/off, brightness, color temperature) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
 | **LED1623G12**<br> (TRADFRI bulb E27 opal 1000lm, TRADFRI bulb E27 W opal 1000lm, TRADFRI bulb E26 opal 1000lm) | TRADFRI LED bulb E27 1000 lumen, dimmable, opal white (on/off, brightness) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
 | **LED1537R6**<br> (TRADFRI bulb GU10 WS 400lm) | TRADFRI LED bulb GU10 400 lumen, dimmable, white spectrum (on/off, brightness, color temperature) |  ![ikea_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_gu10.png) |
 | **LED1650R5**<br> (TRADFRI bulb GU10 W 400lm) | TRADFRI LED bulb GU10 400 lumen, dimmable (on/off, brightness) |  ![ikea_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_gu10.png) |
+| **LED1837R5**<br> (TRADFRI bulb GU10 WW 400lm) | TRADFRI LED bulb GU10 400 lumen, dimmable (on/off, brightness) |  ![ikea_led1837r5](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_led1837r5.png) |
 | **LED1536G5**<br> (TRADFRI bulb E14 WS opal 400lm, TRADFRI bulb E12 WS opal 400lm) | TRADFRI LED bulb E12/E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) |  ![ikea_e14_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_e14_bulb.png) |
 | **LED1624G9**<br> (TRADFRI bulb E27 CWS opal 600lm) | TRADFRI LED bulb E14/E26/E27 600 lumen, dimmable, color, opal white (on/off, brightness, color xy) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
 | **LED1649C5**<br> (TRADFRI bulb E14 W op/ch 400lm) | TRADFRI LED bulb E12/E14/E17 400 lumen, dimmable warm white, chandelier opal (on/off, brightness) |  ![ikea_e14_bulb2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_e14_bulb2.png) |
@@ -59,6 +61,7 @@
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI transformer 10W, TRADFRI transformer 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![ikea_transformer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_transformer.png) |
 | **ICTC-G-1**<br> (TRADFRI wireless dimmer) | TRADFRI wireless dimmer (brightness [0-255] (quick rotate for instant 0/255), action) |  ![tradfri-wireless-dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tradfri-wireless-dimmer.png) |
 | **E1524/E1810**<br> (TRADFRI remote control) | TRADFRI remote control (toggle, arrow left/right click/hold/release, brightness up/down click/hold/release) |  ![TRADFRI.remote.control](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.remote.control.png) |
+| **E1743**<br> (TRADFRI on/off switch) | TRADFRI ON/OFF switch (on, off, brightness up/down/stop) |  ![tradfri.on-off-switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tradfri.on-off-switch.png) |
 | **E1746**<br> (TRADFRI signal repeater) | TRADFRI signal repeater (linkquality) |  ![tradfri.repeater](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tradfri.repeater.png) |
 | **E1525**<br> (TRADFRI motion sensor) | TRADFRI motion sensor (occupancy) |  ![ikea_motion_sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_motion_sensor.png) |
 |  | **ITEAD**  |   |
@@ -70,7 +73,7 @@
 | **BY 185 C**<br> (BY 185 C, BY 285 C) | B22 bulb RGBW (on/off, brightness, color temperature, color xy) |  ![innr4](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr4.png) |
 | **RB 165**<br> (RB 165, RB 175 W, RS 125, RB 178 T, RB 145, PL 110, ST 110, UC 110, DL 110 N, DL 110 W, SL 110 N, SL 110 M, SL 110 W, RS 125, RB 256, RB 265, RF 265, RS 225) | E27 bulb (on/off, brightness) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr1.png) |
 | **RS 128 T**<br> (RS 128 T) | GU10 spot 350 lm, dimmable, white spectrum (on/off, brightness, color temperature) |  ![innr2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr2.png) |
-|  (RS 248 T) | RS 248 T |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
+|  (RS 248 T, RB 148 T) | RS 248 T |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
 | **RB 245**<br> (RB 245) | E14 candle (on/off, brightness) |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
 | **SP 120**<br> (SP 120) | Smart plug (on/off, power measurement) |  ![innr_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_plug.png) |
 |  | **JIAWEN**  |   |
