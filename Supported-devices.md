@@ -47,11 +47,9 @@
 | **HALIGHTDIMWWE27**<br> (FWBulb01) | Active smart bulb white LED (E27) (on/off, brightness) |  ![hive](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hive.png) |
 |  | **IKEA**  |   |
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI Driver 10W, TRADFRI transformer 10W, TRADFRI transformer 30W, TRADFRI Driver 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![lightify-driver](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-driver.png) |
-| **LED1836G9**<br> (TRADFRI bulb E27 WW 806lm) | TRADFRI LED bulb E26/E27 806 lumen, dimmable, warm white (on/off, brightness) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
-| **LED1545G12**<br> (TRADFRI bulb E27 WS opal 980lm, TRADFRI bulb E26 WS opal 980lm, TRADFRI bulb E27 WS opal 980lm, TRADFRI bulb E27 WW 806lm) | TRADFRI LED bulb E26/E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
-| **LED1546G12**<br> (TRADFRI bulb E27 WS clear 950lm, TRADFRI bulb E26 WS clear 950lm) | TRADFRI LED bulb E26/E27 950 lumen, dimmable, white spectrum, clear (on/off, brightness, color temperature) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
+| **LED1545G12**<br> (TRADFRI bulb E27 WS opal 980lm, TRADFRI bulb E26 WS opal 980lm, TRADFRI bulb E27 WS opal 980lm, TRADFRI bulb E27 WW 806lm, TRADFRI bulb E27 WS clear 806lm, TRADFRI bulb E27 WS clear 950lm, TRADFRI bulb E26 WS clear 950lm) | TRADFRI LED bulb E26/E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
 | **LED1842G3**<br> (TRADFRI bulb E27 WW clear 250lm) | TRADFRI LED bulb E27 WW clear 250 lumen, dimmable (on/off, brightness) |  ![TRADFRI.bulb.E27.clear](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.clear.png) |
-| **LED1623G12**<br> (TRADFRI bulb E27 opal 1000lm, TRADFRI bulb E27 W opal 1000lm, TRADFRI bulb E26 opal 1000lm) | TRADFRI LED bulb E27 1000 lumen, dimmable, opal white (on/off, brightness) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
+| **LED1623G12**<br> (TRADFRI bulb E27 opal 1000lm, TRADFRI bulb E27 W opal 1000lm, TRADFRI bulb E26 opal 1000lm, TRADFRI bulb E27 WW 806lm, TRADFRI bulb E27 WS opal 1000lm) | TRADFRI LED bulb E27 1000 lumen, dimmable, opal white (on/off, brightness) |  ![TRADFRI.bulb.E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TRADFRI.bulb.E27.png) |
 | **LED1537R6**<br> (TRADFRI bulb GU10 WS 400lm) | TRADFRI LED bulb GU10 400 lumen, dimmable, white spectrum (on/off, brightness, color temperature) |  ![ikea_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_gu10.png) |
 | **LED1650R5**<br> (TRADFRI bulb GU10 W 400lm, TRADFRI bulb GU10 WW 400lm) | TRADFRI LED bulb GU10 400 lumen, dimmable (on/off, brightness) |  ![ikea_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_gu10.png) |
 | **LED1536G5**<br> (TRADFRI bulb E14 WS opal 400lm, TRADFRI bulb E12 WS opal 400lm) | TRADFRI LED bulb E12/E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) |  ![ikea_e14_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_e14_bulb.png) |
@@ -84,6 +82,7 @@
 | **RS 128 T**<br> (RS 128 T) | GU10 spot 350 lm, dimmable, white spectrum (on/off, brightness, color temperature) |  ![innr2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr2.png) |
 |  (RS 248 T, RB 148 T) | RS 248 T |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
 | **RB 245**<br> (RB 245) | E14 candle (on/off, brightness) |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
+| **RF 263**<br> (RF 263) | E27 filament bulb dimmable (on/off, brightness) |  ![innr_filament1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_filament1.png) |
 | **SP 120**<br> (SP 120) | Smart plug (on/off, power measurement) |  ![innr_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_plug.png) |
 |  | **JIAWEN**  |   |
 | **K2RGBW01**<br> (FB56-ZCW08KU1.1, FB56-ZCW08KU1.2) | Wireless Bulb E27 9W RGBW (on/off, brightness, color temperature, color xy) |  ![jiawen](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/jiawen.png) |
@@ -199,6 +198,8 @@
 | **GDKES-01TZXD**<br> (TS0011) | Smart light switch - 1 gang without neutral wire (on/off) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_1.png) |
 | **GDKES-02TZXD**<br> (TS0012) | Smart light switch - 2 gang without neutral wire (on/off) |  ![tuya_switch_2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_2.png) |
 | **GDKES-03TZXD**<br> (TS0013) | Smart light switch - 3 gang without neutral wire (on/off) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_3.png) |
+| **gq8b1uv**<br> (gq8b1uv) | Zigbee smart dimmer (on/off, brightness) |  ![gq8b1uv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gq8b1uv.png) |
+| **RH3040**<br> (RH3040) | PIR sensor (occupancy) |  ![tuya_pir](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_pir.png) |
 |  | **Xiaomi**  |   |
 | **WXKG01LM**<br> (lumi.sensor_switch) | MiJia wireless switch (single, double, triple, quadruple, many, long, long_release click) |  ![xiaomi_wireless_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/xiaomi_wireless_switch.png) |
 | **WXKG11LM**<br> (lumi.sensor_switch.aq2, lumi.remote.b1acn01) | Aqara wireless switch (single, double click (and triple, quadruple, hold, release depending on model)) |  ![aqara.switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara.switch.png) |
@@ -231,6 +232,7 @@
 | **WXCJKG12LM**<br> (lumi.remote.b486opcn01) | Aqara Opple switch 2 bands (action) |  ![lumi_remote_b486opcn01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_remote_b486opcn01.png) |
 | **WXCJKG13LM**<br> (lumi.remote.b686opcn01) | Aqara Opple switch 3 bands (action) |  ![lumi_remote_b686opcn01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_remote_b686opcn01.png) |
 | **SP-EUC01**<br> (lumi.plug.maeu01) | Aqara EU smart plug (on/off) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
+| **GZCGQ01LM**<br> (lumi.sen_ill.mgl01) | MiJia light intensity sensor (illuminance) |  ![lumi_sen_ill_mgl01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_sen_ill_mgl01.png) |
 |  | **Zemismart**  |   |
 | **ZM-CSW002-D**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
 |  | **eCozy GmbH**  |   |
