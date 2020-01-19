@@ -41,7 +41,7 @@
 |  | **Heiman**  |   |
 | **HS1SA-M**<br> (SMOK_V16, b5db59bfd81e4f1f95dc57fdbba17931, SMOK_YDLV10, SmokeSensor-EM, SmokeSensor-N) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 | **HS1CA-E**<br> (COSensor-EM, COSensor-N) | Smart carbon monoxide sensor (carbon monoxide) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
-| **HS1RC-M**<br> (RC-EM, COSensor-N) | Smart remote controller (action) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
+|  (RC-EM, COSensor-N) | RC-EM |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 | **HS2SK**<br> (SmartPlug) | Smart metering plug (on/off, power measurement) |  ![hs2sk](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs2sk.png) |
 |  | **Hive**  |   |
 | **HALIGHTDIMWWE27**<br> (FWBulb01) | Active smart bulb white LED (E27) (on/off, brightness) |  ![hive](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hive.png) |
@@ -88,9 +88,9 @@
 | **K2RGBW01**<br> (FB56-ZCW08KU1.1, FB56-ZCW08KU1.2) | Wireless Bulb E27 9W RGBW (on/off, brightness, color temperature, color xy) |  ![jiawen](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/jiawen.png) |
 |  | **Konke**  |   |
 | **2AJZ4KPKEY**<br> (3AFE170100510001) | Multi-function button (single, double and long click) |  ![konke_kpkey](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpkey.png) |
-| **2AJZ4KPBS**<br> (3AFE14010402000D) | Motion sensor (occupancy) |  ![konke_kpbs](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpbs.png) |
-| **2AJZ4KPFT**<br> (3AFE140103020000) | Temperature and humidity sensor (temperature and humidity) |  ![konke_kpft](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpft.png) |
-| **2AJZ4KPDR**<br> (3AFE130104020015) | Contact sensor (contact) |  ![konke_kpdr](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpdr.png) |
+| **2AJZ4KPBS**<br> (3AFE14010402000D, 3AFE27010402000D, 3AFE28010402000D) | Motion sensor (occupancy) |  ![konke_kpbs](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpbs.png) |
+| **2AJZ4KPFT**<br> (3AFE140103020000, 3AFE220103020000) | Temperature and humidity sensor (temperature and humidity) |  ![konke_kpft](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpft.png) |
+| **2AJZ4KPDR**<br> (3AFE130104020015, 3AFE270104020015) | Contact sensor (contact) |  ![konke_kpdr](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/konke_kpdr.png) |
 |  | **Ksentry**  |   |
 | **KS-SM001**<br> (Lamp_01) | [Zigbee OnOff Controller](http://ksentry.manufacturer.globalsources.com/si/6008837134660/pdtl/ZigBee-module/1162731630/zigbee-on-off-controller-modules.htm) (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
 |  | **LIVOLO**  |   |
