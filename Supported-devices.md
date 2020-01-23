@@ -30,8 +30,8 @@
 |  | **GE**  |   |
 | **45852GE**<br> (45852) | ZigBee plug-in smart dimmer (on/off, brightness) |  ![ge_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ge_bulb.png) |
 |  | **Gledopto**  |   |
-| **GL-B-008Z**<br> (GL-B-008Z, GL-B-001Z, GL-B-007Z, GL-B-007ZS) | Smart 12W E27 RGB / CCT LED bulb (on/off, brightness, color temperature, color) |  ![gledopto_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_bulb.png) |
-| **GL-C-007/GL-C-008**<br> (GLEDOPTO, GL-C-008, GL-C-007, GL-C-008S) | Zigbee LED controller RGB + CCT or RGBW (on/off, brightness, color temperature or white, color) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
+| **GL-B-008Z**<br> (GL-B-008Z, GL-B-001Z) | Smart 12W E27 RGB / CCT LED bulb (on/off, brightness, color temperature, color) |  ![gledopto_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_bulb.png) |
+| **GL-C-007/GL-C-008**<br> (GLEDOPTO, GL-C-008, GL-C-007) | Zigbee LED controller RGB + CCT or RGBW (on/off, brightness, color temperature or white, color) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 | **GL-C-006**<br> (GL-C-006, GL-C-009) | Zigbee LED controller WW/CW (on/off, brightness, color temperature) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 | **GL-D-003Z**<br> (GL-D-003Z) | LED RGB + CCT downlight  (on/off, brightness, color temperature, color) |  ![gld003z](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gld003z.png) |
 | **GL-G-001Z**<br> (GL-G-001Z, GL-FL-004TZ) | Smart garden lamp (on/off, brightness, color temperature, color) |  ![gledopto_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_spot.png) |
