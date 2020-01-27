@@ -171,7 +171,7 @@
 | **9290019758**<br> (SML002) | Hue motion outdoor sensor (occupancy, temperature, illuminance) |  ![hue_outdoor_motion](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_outdoor_motion.png) |
 | **929002240401**<br> (LOM001) | Hue smart plug - EU (on/off) |  ![philips_hue_lom001](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lom001.png) |
 |  (LWL001) | LWL001 |  ![philips_lwl](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_lwl.png) |
-| **929002241201**<br> (LWV001, LWA004) | Hue white filament Edison E27 LED (on/off, brightness, power-on behavior) |  ![philips_hue_lwv001](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lwv001.png) |
+| **929002241201**<br> (LWV001, LWV001) | Hue white filament Edison E27 LED (on/off, brightness, power-on behavior) |  ![philips_hue_lwv001](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lwv001.png) |
 | **1742930P7**<br> (1742930P7) | Hue outdoor Impress wall lamp (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_1742930P7](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_1742930P7.png) |
 |  | **Sengled**  |   |
 | **E11-G13**<br> (E11-G13) | Element Classic (A19) (on/off, brightness) |  ![sengled](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sengled.png) |
