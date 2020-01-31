@@ -72,7 +72,7 @@
 |  | **ITEAD**  |   |
 | **BASICZBR3**<br> (BASICZBR3) | Zigbee smart switch (on/off) |  ![basiczbr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/basiczbr3.png) |
 |  | **Illuminize**  |   |
-| **511.201**<br> (511.201) | HV LED dimmer (on/off, brightness) |  ![illuminize_511_201](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/illuminize_511_201.png) |
+| **511.201**<br> (511.201) | ZigBee 3.0 Dimm-Aktor mini 1x 230V (on/off, brightness) |  ![illuminize_511_201](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/illuminize_511_201.png) |
 |  | **Immax**  |   |
 | **07005B**<br> (IM-Z3.0-DIM) | Neo SMART LED E14 5W warm white, dimmable, Zigbee 3.0 (on/off, brightness) |  ![immax_e14](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/immax_e14.png) |
 |  | **Innr**  |   |
@@ -125,7 +125,7 @@
 | **AA70155**<br> (LIGHTIFY A19 Tunable White, Classic A60 TW, CLA60 TW OSRAM, TRADFRI bulb E14 WS opal 600lm) | LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **4058075816794**<br> (Ceiling TW OSRAM) | Smart+ Ceiling TW (on/off, brightness, color temperature) |  ![osram_ceiling_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_ceiling_tw.png) |
 | **4052899926110**<br> (Flex RGBW, LIGHTIFY Indoor Flex RGBW, LIGHTIFY Outdoor Flex RGBW) | Flex RGBW (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
-| **4058075036147**<br> (Gardenpole RGBW-Lightify) | Smart+ gardenpole RGBW (on/off, brightness, color temperature, color xy) |  ![osram_gpole](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_gpole.png) |
+| **4058075036147**<br> (Gardenpole RGBW-Lightify) | Smart+ gardenpole 8.7W RGBW (on/off, brightness, color temperature, color xy) |  ![osram_gpole](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_gpole.png) |
 | **AC0363900NJ**<br> (Gardenpole Mini RGBW OSRAM) | Smart+ mini gardenpole RGBW (on/off, brightness, color temperature, color xy) |  ![osram_gpole_mini](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_gpole_mini.png) |
 |  (Gardenspot RGB) | Gardenspot RGB |  ![osram_g_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_g_spot.png) |
 |  (Gardenspot W) | Gardenspot W |  ![osram_g_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_g_spot.png) |
