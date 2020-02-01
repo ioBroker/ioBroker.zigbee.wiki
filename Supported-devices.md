@@ -69,6 +69,7 @@
 | **E1525/E1745**<br> (TRADFRI motion sensor) | TRADFRI motion sensor (occupancy) |  ![ikea_motion_sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_motion_sensor.png) |
 | **E1757**<br> (FYRTUR block-out roller blind, KADRILJ roller blind) | FYRTUR roller blind (open, close, stop, position) |  ![Ikea_fyrtur](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Ikea_fyrtur.png) |
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI Driver 10W, TRADFRI transformer 10W, TRADFRI transformer 30W, TRADFRI Driver 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![ikea_transformer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_transformer.png) |
+| **E1766**<br> (TRADFRI open/close remote) | TRADFRI open/close remote (click) |  ![ikea_open_close_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_open_close_switch.png) |
 |  | **ITEAD**  |   |
 | **BASICZBR3**<br> (BASICZBR3) | Zigbee smart switch (on/off) |  ![basiczbr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/basiczbr3.png) |
 |  | **Illuminize**  |   |
