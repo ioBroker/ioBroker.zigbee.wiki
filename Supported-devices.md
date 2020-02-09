@@ -37,11 +37,11 @@
 | **GL-G-001Z**<br> (GL-G-001Z, GL-FL-004TZ) | Smart garden lamp (on/off, brightness, color temperature, color) |  ![gledopto_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_spot.png) |
 | **GL-S-007Z**<br> (GL-S-007Z) | Smart RGBW GU10 (on/off, brightness, color, white) |  ![gledopto_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_gu10.png) |
 |  | **HORNBACH**  |   |
-|  (VIYU-A60-806-RGBW-10011725) | VIYU-A60-806-RGBW-10011725 |  ![flair_viyu_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flair_viyu_e27_rgbw.png) |
+| **10011725**<br> (VIYU-A60-806-RGBW-10011725) | FLAIR Viyu Smarte LED bulb RGB E27 (on/off, brightness, color temperature, color xy) |  ![flair_viyu_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flair_viyu_e27_rgbw.png) |
 |  | **HUEUC**  |   |
 | **GD-CZ-006**<br> (HOMA2023) | Zigbee LED Driver (on/off, brightness) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
 |  | **Heiman**  |   |
-| **HS1SA-M**<br> (SMOK_V16, b5db59bfd81e4f1f95dc57fdbba17931, SMOK_YDLV10, SmokeSensor-EM, SmokeSensor-N, SmokeSendor-N-3.0) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
+| **HS1SA-M**<br> (SMOK_V16, SMOK_YDLV10, SmokeSensor-EM, SmokeSensor-N, SmokeSendor-N-3.0, b5db59bfd81e4f1f95dc57fdbba17931, 98293058552c49f38ad0748541ee96ba) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 | **HS1CA-E**<br> (COSensor-EM, COSensor-N) | Smart carbon monoxide sensor (carbon monoxide) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 |  (RC-EM, COSensor-N) | RC-EM |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 | **HS2SK**<br> (SmartPlug) | Smart metering plug (on/off, power measurement) |  ![hs2sk](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs2sk.png) |
@@ -135,7 +135,7 @@
 | **AC03641**<br> (Classic A60 W clear - LIGHTIFY) | LIGHTIFY LED Classic A60 clear (on/off, brightness) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **AB401130055**<br> (Surface Light TW) | LIGHTIFY Surface Light LED Tunable White (on/off, brightness, color temperature) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
 | **4052899926158**<br> (Surface Light W  C LIGHTIFY) | LIGHTIFY Surface Light TW (on/off, brightness) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
-| **AC08562**<br> (B40 DIM Z3) | SMART+ Candle E14 Dimmable White (on/off, brightness, color temperature) |  ![lightify-b40tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-b40tw.png) |
+| **AC08562**<br> (B40 DIM Z3) | SMART+ Candle E14 Dimmable White (on/off, brightness) |  ![lightify-b40tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-b40tw.png) |
 | **4058075816718**<br> (Outdoor Lantern W RGBW OSRAM) | SMART+ outdoor wall lantern RGBW (on/off, brightness, color temperature, color xy) |  ![osram_4058075816718](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_4058075816718.png) |
 | **AC0251100NJ/AC0251700NJ**<br> (Lightify Switch Mini) | Smart+ switch mini (circle, up, down and hold/release) |  ![lightify-switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-switch.png) |
 | **AC01353010G**<br> (Motion Sensor-A) | SMART+ Motion Sensor (occupancy, tamper and temperature) |  ![osram_sensorA](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_sensorA.png) |
@@ -149,6 +149,7 @@
 | **50064**<br> (CCT light) | SmartHome led spot (on/off, brightness, color temperature) |  ![paulmann_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_spot.png) |
 | **50043**<br> (Switch Controller ) | SmartHome Zigbee Cephei Switch Controller (on/off) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
 |  | **Philips**  |   |
+| **8718699693985**<br> (ROM001) | Hue smart button (action) |  ![hue-smart-button](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue-smart-button.png) |
 | **8718699688882**<br> (LWO001, LWE002) | Hue white Filament bulb G93 E27 bluetooth (on/off, brightness, power-on behavior) |  ![philips_hue_lwo001](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lwo001.png) |
 | **8718696449691**<br> (LWB010) | Hue White Single bulb B22 (on/off, brightness, power-on behavior) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
 | **7199960PH**<br> (LLC010) | Hue Iris (on/off, brightness, color xy, power-on behavior) |  ![philips_hue_iris](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_iris.png) |
