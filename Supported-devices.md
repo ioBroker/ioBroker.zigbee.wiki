@@ -36,6 +36,8 @@
 | **GL-D-003Z**<br> (GL-D-003Z) | LED RGB + CCT downlight  (on/off, brightness, color temperature, color) |  ![gld003z](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gld003z.png) |
 | **GL-G-001Z**<br> (GL-G-001Z, GL-FL-004TZ) | Smart garden lamp (on/off, brightness, color temperature, color) |  ![gledopto_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_spot.png) |
 | **GL-S-007Z**<br> (GL-S-007Z) | Smart RGBW GU10 (on/off, brightness, color, white) |  ![gledopto_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_gu10.png) |
+|  | **HORNBACH**  |   |
+|  (VIYU-A60-806-RGBW-10011725) | VIYU-A60-806-RGBW-10011725 |  ![flair_viyu_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flair_viyu_e27_rgbw.png) |
 |  | **HUEUC**  |   |
 | **GD-CZ-006**<br> (HOMA2023) | Zigbee LED Driver (on/off, brightness) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
 |  | **Heiman**  |   |
