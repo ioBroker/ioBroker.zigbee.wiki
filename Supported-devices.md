@@ -201,6 +201,7 @@
 | **ZLED-2709**<br> (ZLL-DimmableLigh) | Smart Dimmable LED Bulb (on/off, brightness) |  ![wemo](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/wemo.png) |
 | **ZLED-TUNE9**<br> (ZLL-ColorTempera) | Smart tunable LED bulb (on/off, brightness, color temperature) |  ![trust_tune9](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/trust_tune9.png) |
 | **81809**<br> (ZLL-ExtendedColo) | ERIA colors and white shades smart light bulb A19 (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
+| **ZWLD-100**<br> (WATER_TPV14) | Water leakage detector (water leak) |  ![ZWLD-100](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ZWLD-100.png) |
 | **ZYCT-202**<br> ( ) | Remote control (on, off, stop, up-press, down-press) |  ![gibtmichnochnicht](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gibtmichnochnicht.png) |
 |  | **Tuya**  |   |
 | **TT001ZAV20**<br> (RH3052) | Temperature & humidity sensor (temperature and humidity) |  ![tuya_RH3052](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_RH3052.png) |
