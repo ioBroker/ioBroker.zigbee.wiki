@@ -42,7 +42,7 @@
 |  | **HUEUC**  |   |
 | **GD-CZ-006**<br> (HOMA2023) | Zigbee LED Driver (on/off, brightness) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
 |  | **Heiman**  |   |
-| **HS1SA-M**<br> (SMOK_V16, SMOK_YDLV10, SmokeSensor-EM, SmokeSensor-N, SmokeSendor-N-3.0, b5db59bfd81e4f1f95dc57fdbba17931, 98293058552c49f38ad0748541ee96ba) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
+| **HS1SA-M**<br> (SMOK_V16, SMOK_YDLV10, SmokeSensor-EM, SmokeSensor-N, SmokeSensor-N-3.0, b5db59bfd81e4f1f95dc57fdbba17931, 98293058552c49f38ad0748541ee96ba) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 | **HS1CA-E**<br> (COSensor-EM, COSensor-N) | Smart carbon monoxide sensor (carbon monoxide) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 |  (RC-EM, COSensor-N) | RC-EM |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 | **HS2SK**<br> (SmartPlug) | Smart metering plug (on/off, power measurement) |  ![hs2sk](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs2sk.png) |
