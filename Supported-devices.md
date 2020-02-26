@@ -143,6 +143,7 @@
 | **4058075816718**<br> (Outdoor Lantern W RGBW OSRAM) | SMART+ outdoor wall lantern RGBW (on/off, brightness, color temperature, color xy) |  ![osram_4058075816718](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_4058075816718.png) |
 | **AC0251100NJ/AC0251700NJ**<br> (Lightify Switch Mini) | Smart+ switch mini (circle, up, down and hold/release) |  ![lightify-switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-switch.png) |
 | **AC01353010G**<br> (Motion Sensor-A) | SMART+ Motion Sensor (occupancy, tamper and temperature) |  ![osram_sensorA](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_sensorA.png) |
+| **595UGR22**<br> (Panel TW 595 UGR22) | OSRAM LED panel TW 595 UGR22 (on/off, brightness, color temperature) |  ![FLOALT.panel.WS](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/FLOALT.panel.WS.png) |
 |  | **Paul Neuhaus**  |   |
 |  (NLG-CCT light) | NLG-CCT light |  ![q-inigo_led_ceiling_light](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-inigo_led_ceiling_light.png) |
 |  (NLG-RGBW light) | NLG-RGBW light |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
