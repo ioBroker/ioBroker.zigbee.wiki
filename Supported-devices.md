@@ -7,6 +7,7 @@
 |  | **Bitron**  |   |
 | **AV2010/25**<br> (902010/25) | Video wireless socket (on/off, power measurement) |  ![bitron_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/bitron_plug.png) |
 | **AV2010/32**<br> (902010/32) | Wireless wall thermostat with relay (temperature, heating/cooling system control) |  ![AV2010_32](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/AV2010_32.png) |
+| **AV2010/21A**<br> (902010/21A) | Compact magnetic contact sensor (contact, tamper) |  ![Bitron_AV201021A](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Bitron_AV201021A.png) |
 |  | **Custom devices (DiY)**  |   |
 | **CC2530.ROUTER**<br> (lumi.router) | [CC2530 router](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) (state, description, type, rssi) |  ![lumi_router](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_router.png) |
 | **DNCKATSW001**<br> (DNCKAT_S001) | [DNCKAT single key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
