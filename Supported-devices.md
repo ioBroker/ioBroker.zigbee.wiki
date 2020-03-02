@@ -86,9 +86,10 @@
 |  | **Innr**  |   |
 | **RB 185 C**<br> (RB 185 C, RB 285 C, RB 250 C) | E27 bulb RGBW (on/off, brightness, color temperature, color xy) |  ![innr](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr.png) |
 | **BY 185 C**<br> (BY 185 C, BY 285 C) | B22 bulb RGBW (on/off, brightness, color temperature, color xy) |  ![innr4](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr4.png) |
+| **RS 230 C**<br> (RS 230 C) | GU10 spot 350 lm, dimmable, RGBW (on/off, brightness, color temperature, color xy) |  ![innr_color_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_color_gu10.png) |
 | **RB 165**<br> (RB 165, RB 175 W, RS 125, RB 178 T, RB 145, PL 110, ST 110, UC 110, DL 110 N, DL 110 W, SL 110 N, SL 110 M, SL 110 W, RS 125, RB 245, RB 256, RB 265, RF 265) | E27 bulb (on/off, brightness) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr1.png) |
 | **RS 225**<br> (RS 225) | GU10 Spot (on/off, brightness) |  ![innr2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr2.png) |
-| **RS 128 T**<br> (RS 128 T) | GU10 spot 350 lm, dimmable, white spectrum (on/off, brightness, color temperature) |  ![innr2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr2.png) |
+| **RS 128 T**<br> (RS 128 T, RS 228 T) | GU10 spot 350 lm, dimmable, white spectrum (on/off, brightness, color temperature) |  ![innr2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr2.png) |
 |  (RS 248 T, RB 148 T) | RS 248 T |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
 | **RB 245**<br> (RB 245) | E14 candle (on/off, brightness) |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
 | **RF 263**<br> (RF 263) | E27 filament bulb dimmable (on/off, brightness) |  ![innr_filament1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_filament1.png) |
