@@ -198,7 +198,7 @@
 | **HLD812-Z-SC**<br> (HOMA1008, HOMA1031) | Smart LED driver (on/off, brightness) |  ![smart_led_driver](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart_led_driver.png) |
 |  | **Smart Home Pty**  |   |
 | **HGZB-20-DE**<br> (FNB56-SKT1EHG1.2, FNB56-SKT1JXN1.0) | Power plug (on/off) |  ![smarthomepty_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smarthomepty_plug.png) |
-| **HGZB-07A**<br> (FB56-ZCW11HG1.2) | RGBW Downlight (on/off, brightness, color temperature, color xy) |  ![sylvania_rt](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sylvania_rt.png) |
+| **HGZB-07A**<br> (FB56-ZCW11HG1.2, FB56-ZCW11HG1.4, LXT56-LS27LX1.7) | RGBW Downlight (on/off, brightness, color temperature, color xy) |  ![sylvania_rt](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sylvania_rt.png) |
 |  | **Sunricher**  |   |
 | **ZG9101SAC-HP**<br> (ZG9101SAC-HP) | ZigBee AC phase-cut dimmer (on/off, brightness) |  ![sunricher_dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sunricher_dimmer.png) |
 |  | **Sylvania**  |   |
