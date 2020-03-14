@@ -147,6 +147,8 @@
 | **AC0251100NJ/AC0251700NJ**<br> (Lightify Switch Mini) | Smart+ switch mini (circle, up, down and hold/release) |  ![lightify-switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-switch.png) |
 | **AC01353010G**<br> (Motion Sensor-A) | SMART+ Motion Sensor (occupancy, tamper and temperature) |  ![osram_sensorA](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_sensorA.png) |
 | **595UGR22**<br> (Panel TW 595 UGR22) | OSRAM LED panel TW 595 UGR22 (on/off, brightness, color temperature) |  ![FLOALT.panel.WS](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/FLOALT.panel.WS.png) |
+|  | **Oujiabao**  |   |
+| **CR701-YZ**<br> (OJB-CR701-YZ) | Gas and carbon monoxide alarm (gas and carbon monoxide) |  ![qujiabao_gas](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/qujiabao_gas.png) |
 |  | **Paul Neuhaus**  |   |
 |  (NLG-CCT light) | NLG-CCT light |  ![q-inigo_led_ceiling_light](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-inigo_led_ceiling_light.png) |
 |  (NLG-RGBW light) | NLG-RGBW light |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
@@ -193,6 +195,8 @@
 |  (LWL001) | LWL001 |  ![philips_lwl](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_lwl.png) |
 | **929002241201**<br> (LWV001, LWA004) | Hue white filament Edison E27 LED (on/off, brightness, power-on behavior) |  ![philips_hue_lwv001](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lwv001.png) |
 | **1742930P7**<br> (1742930P7) | Hue outdoor Impress wall lamp (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_1742930P7](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_1742930P7.png) |
+|  | **Schwaiger**  |   |
+|  (ZBT-DIMLight-GLS0800) | ZBT-DIMLight-GLS0800 |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
 |  | **Sengled**  |   |
 | **E11-G13**<br> (E11-G13) | Element Classic (A19) (on/off, brightness) |  ![sengled](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sengled.png) |
 |  | **Shenzhen Homa**  |   |
@@ -224,6 +228,7 @@
 | **GDKES-03TZXD**<br> (TS0013) | Smart light switch - 3 gang without neutral wire (on/off) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_3.png) |
 | **gq8b1uv**<br> (gq8b1uv) | Zigbee smart dimmer (on/off, brightness) |  ![gq8b1uv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gq8b1uv.png) |
 | **RH3040**<br> (RH3040) | PIR sensor (occupancy) |  ![tuya_pir](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_pir.png) |
+| **TS0218**<br> (TS0218) | Button (click) |  ![TS0218](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0218.png) |
 |  | **Xiaomi**  |   |
 | **WXKG01LM**<br> (lumi.sensor_switch) | MiJia wireless switch (single, double, triple, quadruple, many, long, long_release click) |  ![xiaomi_wireless_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/xiaomi_wireless_switch.png) |
 | **WXKG11LM**<br> (lumi.sensor_switch.aq2, lumi.remote.b1acn01) | Aqara wireless switch (single, double click (and triple, quadruple, hold, release depending on model)) |  ![aqara_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_switch.png) |
@@ -257,10 +262,10 @@
 | **WXCJKG11LM**<br> (lumi.remote.b286opcn01) | Aqara Opple switch 1 band (action) |  ![lumi_remote_b286opcn01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_remote_b286opcn01.png) |
 | **WXCJKG12LM**<br> (lumi.remote.b486opcn01) | Aqara Opple switch 2 bands (action) |  ![lumi_remote_b486opcn01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_remote_b486opcn01.png) |
 | **WXCJKG13LM**<br> (lumi.remote.b686opcn01) | Aqara Opple switch 3 bands (action) |  ![lumi_remote_b686opcn01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_remote_b686opcn01.png) |
-| **SP-EUC01**<br> (lumi.plug.maeu01) | Aqara EU smart plug (on/off) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
+| **SP-EUC01**<br> (lumi.plug.maeu01) | Aqara EU smart plug (on/off, power measurements) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **GZCGQ01LM**<br> (lumi.sen_ill.mgl01) | MiJia light intensity sensor (illuminance) |  ![lumi_sen_ill_mgl01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_sen_ill_mgl01.png) |
 |  | **Zemismart**  |   |
-| **ZM-CSW002-D**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
+| **TS0002**<br> (TS0002) | 2 gang switch (white-label: Zemismart, Lonhonso) (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
 |  | **eCozy GmbH**  |   |
 | **1TST-EU**<br> (Thermostat) | Smart heating thermostat (temperature, occupancy, un-/occupied heating, schedule) |  ![ecozy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ecozy.png) |
 |  | **eWeLink**  |   |
