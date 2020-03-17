@@ -48,6 +48,7 @@
 | **HS1CA-E**<br> (COSensor-EM, COSensor-N) | Smart carbon monoxide sensor (carbon monoxide) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 |  (RC-EM, COSensor-N) | RC-EM |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 | **HS2SK**<br> (SmartPlug) | Smart metering plug (on/off, power measurement) |  ![hs2sk](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs2sk.png) |
+| **HS2WD-E**<br> (WarningDevice, WarningDevice-EF-3.0) | Smart siren (warning) |  ![heiman_HS2WD_E](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/heiman_HS2WD_E.png) |
 |  | **Hive**  |   |
 | **HALIGHTDIMWWE27**<br> (FWBulb01) | Active smart bulb white LED (E27) (on/off, brightness) |  ![hive](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hive.png) |
 |  | **IKEA**  |   |
@@ -270,7 +271,7 @@
 | **SP-EUC01**<br> (lumi.plug.maeu01) | Aqara EU smart plug (on/off, power measurements) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **GZCGQ01LM**<br> (lumi.sen_ill.mgl01) | MiJia light intensity sensor (illuminance) |  ![lumi_sen_ill_mgl01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_sen_ill_mgl01.png) |
 |  | **Zemismart**  |   |
-| **TS0002**<br> (TS0002) | 2 gang switch (white-label: Zemismart, Lonhonso) (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
+| **TS0002**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
 |  | **eCozy GmbH**  |   |
 | **1TST-EU**<br> (Thermostat) | Smart heating thermostat (temperature, occupancy, un-/occupied heating, schedule) |  ![ecozy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ecozy.png) |
 |  | **eWeLink**  |   |
