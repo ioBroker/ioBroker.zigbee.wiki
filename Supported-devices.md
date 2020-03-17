@@ -105,6 +105,10 @@
 | **KS-SM001**<br> (Lamp_01) | [Zigbee OnOff Controller](http://ksentry.manufacturer.globalsources.com/si/6008837134660/pdtl/ZigBee-module/1162731630/zigbee-on-off-controller-modules.htm) (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
 |  | **LIVOLO**  |   |
 |  (TI0001) | TI0001 |  ![livolo](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/livolo.png) |
+|  | **LifeControl**  |   |
+| **LifeControl_RGB_Led**<br> (vivi ZLight) | RGB LED lamp (on/off, brightness, color temperature, color xy) |  ![lifecontrol_lamp](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_lamp.png) |
+| **LifeControl_Leak_Sensor**<br> (Leak_Sensor) | Water leak switch (water leak) |  ![lifecontrol_water-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_water-sensor.png) |
+| **LifeControl_Door_Sensor**<br> (Door_Sensor) | Door sensor (contact) |  ![lifecontrol_door-alarm](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_door-alarm.png) |
 |  | **Lingan**  |   |
 | **SA-003-Zigbee**<br> (SA-003-Zigbee) | Zigbee smart plug (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
 |  | **Lonsonho**  |   |
