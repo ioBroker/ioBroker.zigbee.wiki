@@ -38,7 +38,7 @@
 | **GL-C-006**<br> (GL-C-006, GL-C-009) | Zigbee LED controller WW/CW (on/off, brightness, color temperature) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 | **GL-D-003Z**<br> (GL-D-003Z, GL-D-003ZS) | LED RGB + CCT downlight  (on/off, brightness, color temperature, color) |  ![gld003z](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gld003z.png) |
 | **GL-G-001Z**<br> (GL-G-001Z, GL-FL-004TZ) | Smart garden lamp (on/off, brightness, color temperature, color) |  ![gledopto_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_spot.png) |
-| **GL-S-007Z**<br> (GL-S-007Z) | Smart RGBW GU10 (on/off, brightness, color, white) |  ![gledopto_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_gu10.png) |
+| **GL-S-007Z**<br> (GL-S-007Z) | Smart RGB+CCT 5W GU10 (on/off, brightness, color temperature, color) |  ![gledopto_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_gu10.png) |
 |  | **HORNBACH**  |   |
 | **10011725**<br> (VIYU-A60-806-RGBW-10011725) | FLAIR Viyu Smarte LED bulb RGB E27 (on/off, brightness, color temperature, color xy) |  ![flair_viyu_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flair_viyu_e27_rgbw.png) |
 |  | **HUEUC**  |   |
