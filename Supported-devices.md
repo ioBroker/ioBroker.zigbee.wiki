@@ -127,6 +127,7 @@
 | **HGZB-42-UK / HGZB-41 / HGZB-41-UK**<br> (FNB56-ZSW01LX2.0) | Smart switch 1 or 2 gang (on/off) |  ![fnb56zsw01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/fnb56zsw01.png) |
 | **XY12S-15**<br> (FNB56-ZCW25FB1.9) | Smart light controller RGBW (on/off, brightness, color temperature, color xy) |  ![fnb56zsw01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/fnb56zsw01.png) |
 | **HGZB-42-UK / HGZB-41 / HGZB-41-UK**<br> (FNB56-ZSW01LX2.0, FNB56-ZSC01LX1.2) | Smart switch 1 or 2 gang (on/off) |  ![nue_hgzb-02a](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/nue_hgzb-02a.png) |
+| **HGZB-41**<br> (FB56+ZSW1GKJ2.5, LXN-1S27LX1.0) | Smart one gang wall switch (on/off) |  ![nue_switch_single](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/nue_switch_single.png) |
 |  | **ORVIBO**  |   |
 | **CR11S8UZ**<br> (3c4e4fc81ed442efaf69353effcdfc5f) | Smart sticker switch (click, hold, release) |  ![orvibo_cr11s8uz](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/orvibo_cr11s8uz.png) |
 |  | **OSRAM**  |   |
