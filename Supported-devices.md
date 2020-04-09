@@ -83,6 +83,8 @@
 |  | **Illuminize**  |   |
 | **511.201**<br> (511.201) | ZigBee 3.0 Dimm-Aktor mini 1x 230V (on/off, brightness) |  ![illuminize_511_201](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/illuminize_511_201.png) |
 | **511.202**<br> (511.202) | Zigbee 3.0 Schalt-Aktor mini 1x230V, 200W/400W (on/off) |  ![illuminize_511_201](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/illuminize_511_201.png) |
+|  | **Iluminize**  |   |
+| **511.040**<br> (RGBW-CCT) | ZigBee 3.0 LED-controller, 4 channel 5A, RGBW LED (on/off, brightness, color temperature, color xy) |  ![iluminize_511_040](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/iluminize_511_040.png) |
 |  | **Immax**  |   |
 | **07005B**<br> (IM-Z3.0-DIM) | Neo SMART LED E14 5W warm white, dimmable, Zigbee 3.0 (on/off, brightness) |  ![immax_e14](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/immax_e14.png) |
 |  | **Innr**  |   |
