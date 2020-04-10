@@ -113,6 +113,7 @@
 | **LifeControl_RGB_Led**<br> (vivi ZLight) | RGB LED lamp (on/off, brightness, color temperature, color xy) |  ![lifecontrol_lamp](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_lamp.png) |
 | **LifeControl_Leak_Sensor**<br> (Leak_Sensor) | Water leak switch (water leak) |  ![lifecontrol_water-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_water-sensor.png) |
 | **LifeControl_Door_Sensor**<br> (Door_Sensor) | Door sensor (contact) |  ![lifecontrol_door-alarm](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_door-alarm.png) |
+|  (RICI01) | RICI01 |  ![lifecontrol_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_plug.png) |
 |  | **Lingan**  |   |
 | **SA-003-Zigbee**<br> (SA-003-Zigbee) | Zigbee smart plug (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
 |  | **Lonsonho**  |   |
