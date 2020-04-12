@@ -110,14 +110,16 @@
 |  | **LIVOLO**  |   |
 |  (TI0001) | TI0001 |  ![livolo](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/livolo.png) |
 |  | **LifeControl**  |   |
-| **LifeControl_RGB_Led**<br> (vivi ZLight) | RGB LED lamp (on/off, brightness, color temperature, color xy) |  ![lifecontrol_lamp](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_lamp.png) |
-| **LifeControl_Leak_Sensor**<br> (Leak_Sensor) | Water leak switch (water leak) |  ![lifecontrol_water-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_water-sensor.png) |
-| **LifeControl_Door_Sensor**<br> (Door_Sensor) | Door sensor (contact) |  ![lifecontrol_door-alarm](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_door-alarm.png) |
-|  (RICI01) | RICI01 |  ![lifecontrol_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_plug.png) |
+| **MCLH-02**<br> (vivi ZLight) | RGB LED lamp (on/off, brightness, color temperature, color xy) |  ![lifecontrol_lamp](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_lamp.png) |
+| **MCLH-07**<br> (Leak_Sensor) | Water leak switch (water leak) |  ![lifecontrol_water-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_water-sensor.png) |
+| **MCLH-04**<br> (Door_Sensor) | Door sensor (contact) |  ![lifecontrol_door-alarm](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_door-alarm.png) |
+| **MCLH-03**<br> (RICI01) | Power plug (on/off, power measurement) |  ![lifecontrol_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_plug.png) |
 |  | **Lingan**  |   |
 | **SA-003-Zigbee**<br> (SA-003-Zigbee) | Zigbee smart plug (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
 |  | **Lonsonho**  |   |
 | **4000116784070**<br> (Plug_01) | Smart plug EU (on/off) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
+|  | **Moes**  |   |
+| **HY369RT**<br> (kud7u2l) | Radiator valve with thermostat (thermostat, temperature) |  ![moes_trv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_trv.png) |
 |  | **Mueller Licht**  |   |
 | **404000/404005/404012**<br> (ZBT-ExtendedColor, ZBT-DimmableLight) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, color, opal white (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
 | **404006/404008/404004**<br> (ZBT-ColorTemperature) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, opal white (on/off, brightness, color temperature) |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
@@ -293,5 +295,8 @@
 | **ICZB-B1FC60/B3FC64/B2FC95/B2FC125**<br> (ICZB-FC) | Zigbee 3.0 Filament Lamp 60/64/95/125 mm, 806 lumen, dimmable, clear (on/off, brightness, color temperature) |  ![philips_hue_lwv001](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lwv001.png) |
 |  | **iHORN**  |   |
 | **LH-32ZB**<br> (113D) | Temperature & humidity sensor (temperature and humidity) |  ![lh_32Zb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lh_32Zb.png) |
+|  | **icasa**  |   |
+| **ICZB-KPD14S**<br> (ICZB-KPD14S) | Zigbee 3.0 Keypad Pulse 4S (click, action, brightness, scenes) |  ![iczb_kpd14s](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/iczb_kpd14s.png) |
+| **ICZB-KPD18S**<br> (ICZB-KPD18S) | Zigbee 3.0 Keypad Pulse 8S (click, action, brightness, scenes) |  ![iczb_kpd18s](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/iczb_kpd18s.png) |
 |  | **ilux**  |   |
 | **900008-WW**<br> (LEColorLight) | Dimmable A60 E27 LED Bulb (on/off, brightness) |  ![lecolorlight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lecolorlight.png) |
