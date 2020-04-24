@@ -55,9 +55,9 @@
 |  | **IKEA**  |   |
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI Driver 10W, TRADFRI transformer 10W, TRADFRI transformer 30W, TRADFRI Driver 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![lightify-driver](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lightify-driver.png) |
 | **T1820**<br> (LEPTITER Recessed spot light) | LEPTITER Recessed spot light, dimmable, white spectrum (on/off, brightness, color temperature) |  ![ikea_recessed_spot_light](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_recessed_spot_light.png) |
-| **LED1545G12**<br> (TRADFRI bulb E27 WS opal 980lm, TRADFRI bulb E26 WS opal 980lm, TRADFRI bulb E27 WS opal 980lm, TRADFRI bulb E27 WW 806lm, TRADFRI bulb E27 WS clear 806lm, TRADFRI bulb E27 WS clear 950lm, TRADFRI bulb E26 WS clear 950lm) | TRADFRI LED bulb E26/E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) |  ![ikea_bulb_E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_bulb_E27.png) |
+| **LED1545G12**<br> (TRADFRI bulb E27 WS opal 980lm, TRADFRI bulb E26 WS opal 980lm, TRADFRI bulb E27 WS opal 980lm, TRADFRI bulb E27 WW 806lm, TRADFRI bulb E27 WS clear 806lm, TRADFRI bulb E27 WS clear 950lm, TRADFRI bulb E26 WS clear 950lm, TRADFRI bulb E27 WS opal 1000lm) | TRADFRI LED bulb E26/E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) |  ![ikea_bulb_E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_bulb_E27.png) |
 | **LED1842G3**<br> (TRADFRI bulb E27 WW clear 250lm) | TRADFRI LED bulb E27 WW clear 250 lumen, dimmable (on/off, brightness) |  ![ikea_bulb_E27_clear](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_bulb_E27_clear.png) |
-| **LED1623G12**<br> (TRADFRI bulb E27 opal 1000lm, TRADFRI bulb E27 W opal 1000lm, TRADFRI bulb E26 W opal 1000lm, TRADFRI bulb E26 opal 1000lm, TRADFRI bulb E27 WW 806lm, TRADFRI bulb E27 WS opal 1000lm) | TRADFRI LED bulb E27 1000 lumen, dimmable, opal white (on/off, brightness) |  ![ikea_bulb_E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_bulb_E27.png) |
+| **LED1623G12**<br> (TRADFRI bulb E27 opal 1000lm, TRADFRI bulb E27 W opal 1000lm, TRADFRI bulb E26 W opal 1000lm, TRADFRI bulb E26 opal 1000lm, TRADFRI bulb E27 WW 806lm) | TRADFRI LED bulb E27 1000 lumen, dimmable, opal white (on/off, brightness) |  ![ikea_bulb_E27](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_bulb_E27.png) |
 | **LED1537R6**<br> (TRADFRI bulb GU10 WS 400lm) | TRADFRI LED bulb GU10 400 lumen, dimmable, white spectrum (on/off, brightness, color temperature) |  ![ikea_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_gu10.png) |
 | **LED1650R5**<br> (TRADFRI bulb GU10 W 400lm, TRADFRI bulb GU10 WW 400lm) | TRADFRI LED bulb GU10 400 lumen, dimmable (on/off, brightness) |  ![ikea_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_gu10.png) |
 | **LED1536G5**<br> (TRADFRI bulb E14 WS opal 400lm, TRADFRI bulb E12 WS opal 400lm, TRADFRI bulb E14 WS 470lm) | TRADFRI LED bulb E12/E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) |  ![ikea_e14_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_e14_bulb.png) |
@@ -67,6 +67,7 @@
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI transformer 10W, TRADFRI transformer 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![ikea_transformer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_transformer.png) |
 |  (FLOALT panel WS, FLOALT panel WS 30x30, FLOALT panel WS 60x60) | FLOALT panel WS |  ![FLOALT.panel.WS](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/FLOALT.panel.WS.png) |
 | **L1528**<br> (FLOALT panel WS 30x90) | FLOALT LED light panel, dimmable, white spectrum (30x90 cm) (on/off, brightness, color temperature) |  ![FLOALT.panel.WS](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/FLOALT.panel.WS.png) |
+| **T1828**<br> (GUNNARP panel round) | GUNNARP panel round (on/off, brightness, color temperature) |  ![gunnarp_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gunnarp_panel.png) |
 | **E1603/E1702**<br> (TRADFRI control outlet) | TRADFRI control outlet (on/off) |  ![ikea_control_outlet](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_control_outlet.png) |
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI transformer 10W, TRADFRI transformer 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![ikea_transformer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_transformer.png) |
 | **ICTC-G-1**<br> (TRADFRI wireless dimmer) | TRADFRI wireless dimmer (brightness [0-255] (quick rotate for instant 0/255), action) |  ![ikea_wireless_dimmer1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_wireless_dimmer1.png) |
@@ -113,6 +114,8 @@
 | **MCLH-02**<br> (vivi ZLight) | RGB LED lamp (on/off, brightness, color temperature, color xy) |  ![lifecontrol_lamp](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_lamp.png) |
 | **MCLH-07**<br> (Leak_Sensor) | Water leak switch (water leak) |  ![lifecontrol_water-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_water-sensor.png) |
 | **MCLH-04**<br> (Door_Sensor) | Door sensor (contact) |  ![lifecontrol_door-alarm](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_door-alarm.png) |
+|  (VOC_Sensor) | VOC_Sensor |  ![lifecontrol_air-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_air-sensor.png) |
+|  (Motion_Sensor) | Motion_Sensor |  ![lifecontrol_motion-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_motion-sensor.png) |
 | **MCLH-03**<br> (RICI01) | Power plug (on/off, power measurement) |  ![lifecontrol_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_plug.png) |
 |  | **Lingan**  |   |
 | **SA-003-Zigbee**<br> (SA-003-Zigbee) | Zigbee smart plug (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
@@ -134,6 +137,7 @@
 | **XY12S-15**<br> (FNB56-ZCW25FB1.9) | Smart light controller RGBW (on/off, brightness, color temperature, color xy) |  ![fnb56zsw01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/fnb56zsw01.png) |
 | **HGZB-42-UK / HGZB-41 / HGZB-41-UK**<br> (FNB56-ZSW01LX2.0, FNB56-ZSC01LX1.2) | Smart switch 1 or 2 gang (on/off) |  ![nue_hgzb-02a](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/nue_hgzb-02a.png) |
 | **HGZB-41**<br> (FB56+ZSW1GKJ2.5, LXN-1S27LX1.0) | Smart one gang wall switch (on/off) |  ![nue_switch_single](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/nue_switch_single.png) |
+| **HGZB-42**<br> (FNB56-ZSW02LX2.0) | Smart light switch - 2 gang v2.0 (on/off) |  ![tuya_switch_2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_2.png) |
 |  | **ORVIBO**  |   |
 | **CR11S8UZ**<br> (3c4e4fc81ed442efaf69353effcdfc5f) | Smart sticker switch (click, hold, release) |  ![orvibo_cr11s8uz](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/orvibo_cr11s8uz.png) |
 |  | **OSRAM**  |   |
@@ -178,6 +182,7 @@
 | **8718696449691**<br> (LWB010) | Hue White Single bulb B22 (on/off, brightness, power-on behavior) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
 | **9290018195**<br> (LWG001, LWG004) | Hue white GU10 (on/off, brightness, power-on behavior) |  ![philips_hue_gu10_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_gu10_ambiance.png) |
 | **7199960PH**<br> (LLC010) | Hue Iris (on/off, brightness, color xy, power-on behavior) |  ![philips_hue_iris](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_iris.png) |
+| **4090531P7**<br> (LCC001) | Hue Flourish white and color ambiance ceiling light (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_flourish](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_flourish.png) |
 | **7299760PH**<br> (LLC012, LLC011) | Hue Bloom (on/off, brightness, color xy, power-on behavior) |  ![hue_go](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_go.png) |
 | **7146060PH**<br> (LLC020) | Hue Go (on/off, brightness, color temperature, color xy, power-on behavior) |  ![hue_go](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_go.png) |
 | **7602031P7**<br> (LCT026) | Hue Go with Bluetooth (on/off, brightness, color temperature, color xy, power-on behavior) |  ![hue_go](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_go.png) |
@@ -212,6 +217,7 @@
 | **929002241201**<br> (LWV001, LWA004) | Hue white filament Edison E27 LED (on/off, brightness, power-on behavior) |  ![philips_hue_lwv001](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lwv001.png) |
 | **1742930P7**<br> (1742930P7) | Hue outdoor Impress wall lamp (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_1742930P7](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_1742930P7.png) |
 | **915005587401**<br> (LTW017) | Hue white ambiance Adore light (on/off, brightness, color temperature, power-on behavior) |  ![LTW017](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/LTW017.png) |
+| **1746130P7**<br> (1746130P7) | Hue Attract (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_1746130P7](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_1746130P7.png) |
 |  | **Schwaiger**  |   |
 |  (ZBT-DIMLight-GLS0800) | ZBT-DIMLight-GLS0800 |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
 |  | **Sengled**  |   |
@@ -240,7 +246,7 @@
 |  | **Tuya**  |   |
 | **TT001ZAV20**<br> (RH3052) | Temperature & humidity sensor (temperature and humidity) |  ![tuya_RH3052](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_RH3052.png) |
 | **TS0201**<br> (TS0201) | Temperature & humidity sensor with display (temperature and humidity) |  ![tuya_TS0201](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_TS0201.png) |
-| **GDKES-01TZXD**<br> (TS0011) | Smart light switch - 1 gang without neutral wire (on/off) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_1.png) |
+| **GDKES-01TZXD**<br> (TS0011, TS0001) | Smart light switch - 1 gang without neutral wire (on/off) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_1.png) |
 | **GDKES-02TZXD**<br> (TS0012) | Smart light switch - 2 gang without neutral wire (on/off) |  ![tuya_switch_2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_2.png) |
 | **GDKES-03TZXD**<br> (TS0013) | Smart light switch - 3 gang without neutral wire (on/off) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_3.png) |
 | **gq8b1uv**<br> (gq8b1uv) | Zigbee smart dimmer (on/off, brightness) |  ![gq8b1uv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gq8b1uv.png) |
@@ -254,7 +260,7 @@
 | **WXKG03LM**<br> (lumi.sensor_86sw1, lumi.remote.b186acn01) | Aqara single key wireless wall switch (single (and double, hold, release and long click depending on model)) |  ![86sw1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw1.png) |
 | **WXKG02LM**<br> (lumi.sensor_86sw2, lumi.sensor_86sw2.es1, lumi.remote.b286acn01) | Aqara double key wireless wall switch (left, right, both click (and double, long click for left, right and both depending on model)) |  ![86sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw2.png) |
 | **QBKG11LM**<br> (lumi.ctrl_ln1.aq1, lumi.ctrl_ln1) | Aqara single key wired wall switch (on/off, power measurement) |  ![ctrl_ln1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_ln1.png) |
-| **QBKG12LM**<br> (lumi.ctrl_ln2.aq1) | Aqara double key wired wall switch (on/off, power measurement, temperature) |  ![ctrl_ln2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_ln2.png) |
+| **QBKG12LM**<br> (lumi.ctrl_ln2.aq1, lumi.ctrl_ln2) | Aqara double key wired wall switch (on/off, power measurement, temperature) |  ![ctrl_ln2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_ln2.png) |
 | **QBKG04LM**<br> (lumi.ctrl_neutral1) | Aqara single key wired wall switch without neutral wire. Doesn't work as a router and doesn't support power meter (release/hold, on/off) |  ![ctrl_neutral1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral1.png) |
 | **QBKG03LM**<br> (lumi.ctrl_neutral2) | Aqara double key wired wall switch without neutral wire. Doesn't work as a router and doesn't support power meter (release/hold, on/off, temperature) |  ![ctrl_neutral2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral2.png) |
 | **WSDCGQ01LM**<br> (lumi.sens, lumi.sensor_ht) | MiJia temperature & humidity sensor (temperature and humidity) |  ![sensor_ht](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sensor_ht.png) |
