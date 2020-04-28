@@ -114,8 +114,8 @@
 | **MCLH-02**<br> (vivi ZLight) | RGB LED lamp (on/off, brightness, color temperature, color xy) |  ![lifecontrol_lamp](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_lamp.png) |
 | **MCLH-07**<br> (Leak_Sensor) | Water leak switch (water leak) |  ![lifecontrol_water-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_water-sensor.png) |
 | **MCLH-04**<br> (Door_Sensor) | Door sensor (contact) |  ![lifecontrol_door-alarm](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_door-alarm.png) |
-|  (VOC_Sensor) | VOC_Sensor |  ![lifecontrol_air-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_air-sensor.png) |
-|  (Motion_Sensor) | Motion_Sensor |  ![lifecontrol_motion-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_motion-sensor.png) |
+| **MCLH-08**<br> (VOC_Sensor) | Air sensor (voc, eco2, temperature, humidity) |  ![lifecontrol_air-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_air-sensor.png) |
+| **MCLH-05**<br> (Motion_Sensor) | Motion sensor (occupancy) |  ![lifecontrol_motion-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_motion-sensor.png) |
 | **MCLH-03**<br> (RICI01) | Power plug (on/off, power measurement) |  ![lifecontrol_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_plug.png) |
 |  | **Lingan**  |   |
 | **SA-003-Zigbee**<br> (SA-003-Zigbee) | Zigbee smart plug (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
