@@ -104,6 +104,7 @@
 | **RB 245**<br> (RB 245) | E14 candle (on/off, brightness) |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
 | **RF 263**<br> (RF 263) | E27 filament bulb dimmable (on/off, brightness) |  ![innr_filament1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_filament1.png) |
 | **SP 120**<br> (SP 120, SP 220, SP 222, SP 224) | Smart plug (on/off, power measurement) |  ![innr_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_plug.png) |
+| **FL 130 C**<br> (FL 130 C) | Color Flex LED strip (on/off, brightness, color temperature, color xy) |  ![innr_flex_FL130C](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_flex_FL130C.png) |
 |  | **JIAWEN**  |   |
 | **K2RGBW01**<br> (FB56-ZCW08KU1.1, FB56-ZCW08KU1.2) | Wireless Bulb E27 9W RGBW (on/off, brightness, color temperature, color xy) |  ![jiawen](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/jiawen.png) |
 |  | **Konke**  |   |
