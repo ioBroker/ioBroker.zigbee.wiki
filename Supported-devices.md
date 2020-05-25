@@ -306,6 +306,7 @@
 | **RHK08**<br> (TH01) | Temperature and humidity sensor (temperature and humidity) |  ![ewelink_TH01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_TH01.png) |
 | **RHK09**<br> (MS01) | Motion sensor (occupancy) |  ![ewelink_MS01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_MS01.png) |
 |  | **iCasa**  |   |
+| **ICZB-IW11SW**<br> (ICZB-IW11SW) | Zigbee 3.0 AC switch (on/off) |  ![sunricher_dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sunricher_dimmer.png) |
 | **ICZB-B1FC60/B3FC64/B2FC95/B2FC125**<br> (ICZB-FC) | Zigbee 3.0 Filament Lamp 60/64/95/125 mm, 806 lumen, dimmable, clear (on/off, brightness, color temperature) |  ![philips_hue_lwv001](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lwv001.png) |
 |  | **iHORN**  |   |
 | **LH-32ZB**<br> (113D) | Temperature & humidity sensor (temperature and humidity) |  ![lh_32Zb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lh_32Zb.png) |
