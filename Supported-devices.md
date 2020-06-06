@@ -30,6 +30,8 @@
 | **XVV-Mega23M12**<br> (FLS-CT) | ZigBee Light Link wireless electronic ballast color temperature (on/off, brightness, color temperature) |  ![flspp3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flspp3.png) |
 |  | **EDP**  |   |
 | **PLUG EDP RE:DY**<br> (ZB-SmartPlug-1.0.0) | re:dy plug (on/off, power measurement) |  ![edp_redy_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/edp_redy_plug.png) |
+|  | **Essentials Smart Home Solutions**  |   |
+| **GS361A-H04**<br> (eaxp72v ) | Radiator valve with thermostat (thermostat, temperature) |  ![essentials_premium](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/essentials_premium.png) |
 |  | **Eurotronic**  |   |
 | **SPZB0001**<br> (SPZB0001) | Spirit Zigbee wireless heater thermostat (temperature, heating system control) |  ![Eurotronic_Spirit_04](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Eurotronic_Spirit_04.png) |
 |  | **GE**  |   |
@@ -85,6 +87,7 @@
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI Driver 10W, TRADFRI transformer 10W, TRADFRI transformer 30W, TRADFRI Driver 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![ikea_transformer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_transformer.png) |
 | **E1766**<br> (TRADFRI open/close remote) | TRADFRI open/close remote (click) |  ![ikea_open_close_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_open_close_switch.png) |
 | **L1531**<br> (SURTE door WS 38x64) | SURTE door light panel, dimmable, white spectrum (38x64 cm) (on/off, brightness, color temperature) |  ![surte_door_light_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/surte_door_light_panel.png) |
+| **E1744**<br> (SYMFONISK Sound Controller) | SYMFONISK sound controller (volume up/down, play/pause, skip forward/backward) |  ![ikea_SYMFONISK_Sound_Controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_SYMFONISK_Sound_Controller.png) |
 |  | **ITEAD**  |   |
 | **BASICZBR3**<br> (BASICZBR3) | Zigbee smart switch (on/off) |  ![basiczbr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/basiczbr3.png) |
 |  | **Illuminize**  |   |
@@ -161,7 +164,7 @@
 | **4052899926110**<br> (Flex RGBW, LIGHTIFY Indoor Flex RGBW, LIGHTIFY Outdoor Flex RGBW) | Flex RGBW (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **4058075036147**<br> (Gardenpole RGBW-Lightify) | Smart+ gardenpole 8.7W RGBW (on/off, brightness, color temperature, color xy) |  ![osram_gpole](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_gpole.png) |
 | **AC0363900NJ**<br> (Gardenpole Mini RGBW OSRAM) | Smart+ mini gardenpole RGBW (on/off, brightness, color temperature, color xy) |  ![osram_gpole_mini](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_gpole_mini.png) |
-|  (Gardenspot RGB) | Gardenspot RGB |  ![osram_g_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_g_spot.png) |
+| **73699**<br> (Gardenspot RGB) |  Gardenspot LED mini RGB (on/off, brightness, color xy) |  ![osram_g_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_g_spot.png) |
 | **4052899926127**<br> (Gardenspot W) | Lightify mini gardenspot WT (on/off, brightness) |  ![osram_g_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_g_spot.png) |
 | **AC03641**<br> (Classic A60 W clear - LIGHTIFY, A60 DIM Z3) | LIGHTIFY LED Classic A60 clear (on/off, brightness) |  ![osram_lightify](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_lightify.png) |
 | **AB401130055**<br> (Surface Light TW, A60 TW Z3) | LIGHTIFY Surface Light LED Tunable White (on/off, brightness, color temperature) |  ![osram_surface_light_tw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/osram_surface_light_tw.png) |
