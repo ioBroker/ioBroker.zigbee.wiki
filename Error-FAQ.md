@@ -4,6 +4,8 @@
 `zigbee.0	2020-06-07 21:36:07.888	error	(8304) Failed to start Zigbee`
 
 
+wichtig ist **Error: Error while opening serialport**
+
 Adapter stop
 Stick raus
 Stick wieder rein 
