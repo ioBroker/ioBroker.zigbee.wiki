@@ -9,6 +9,8 @@
 | **AV2010/32**<br> (902010/32) | Wireless wall thermostat with relay (temperature, heating/cooling system control) |  ![AV2010_32](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/AV2010_32.png) |
 | **AV2010/21A**<br> (902010/21A) | Compact magnetic contact sensor (contact, tamper) |  ![Bitron_AV201021A](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Bitron_AV201021A.png) |
 | **902010/24**<br> (902010/24) | Optical smoke detector (hardware version v1) (smoke, tamper and battery) |  ![bitron_902010_24](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/bitron_902010_24.png) |
+|  (AV2010/22) | AV2010/22 |  ![bitron_motion](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/bitron_motion.png) |
+| **AV2010/22A**<br> (AV2010/22A) | Wireless motion detector (occupancy) |  ![bitron_motion_a](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/bitron_motion_a.png) |
 |  | **Blitzwolf**  |   |
 | **BW-IS2**<br> (RH3001) | Rechargeable Zigbee contact sensor (contact) |  ![blitzwolf_magnet](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/blitzwolf_magnet.png) |
 |  | **Custom devices (DiY)**  |   |
@@ -102,7 +104,8 @@
 | **RB 185 C**<br> (RB 185 C, RB 285 C, RB 250 C) | E27 bulb RGBW (on/off, brightness, color temperature, color xy) |  ![innr](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr.png) |
 | **BY 185 C**<br> (BY 185 C, BY 285 C) | B22 bulb RGBW (on/off, brightness, color temperature, color xy) |  ![innr4](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr4.png) |
 | **RS 230 C**<br> (RS 230 C) | GU10 spot 350 lm, dimmable, RGBW (on/off, brightness, color temperature, color xy) |  ![innr_color_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_color_gu10.png) |
-| **RB 165**<br> (RB 165, RB 175 W, RS 125, RB 178 T, RB 145, PL 110, ST 110, UC 110, DL 110 N, DL 110 W, SL 110 N, SL 110 M, SL 110 W, RS 125, RB 245, RB 256, RB 265, RF 265) | E27 bulb (on/off, brightness) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr1.png) |
+| **RB 165**<br> (RB 165, RB 175 W, RS 125, RB 145, PL 110, ST 110, UC 110, DL 110 N, DL 110 W, SL 110 N, SL 110 M, SL 110 W, RS 125, RB 245, RB 256, RB 265, RF 265) | E27 bulb (on/off, brightness) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr1.png) |
+| **RB 178 T**<br> (RB 178 T) | Smart bulb tunable white E27 (on/off, brightness, color temperature) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr1.png) |
 | **RS 225**<br> (RS 225) | GU10 Spot (on/off, brightness) |  ![innr2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr2.png) |
 | **RS 128 T**<br> (RS 128 T, RS 228 T) | GU10 spot 350 lm, dimmable, white spectrum (on/off, brightness, color temperature) |  ![innr2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr2.png) |
 | **RB 248 T**<br> (RB 248 T, RB 148 T) | E14 candle with white spectrum (on/off, brightness, color temperature) |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
@@ -121,6 +124,8 @@
 | **KS-SM001**<br> (Lamp_01) | [Zigbee OnOff Controller](http://ksentry.manufacturer.globalsources.com/si/6008837134660/pdtl/ZigBee-module/1162731630/zigbee-on-off-controller-modules.htm) (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
 |  | **LIVOLO**  |   |
 |  (TI0001) | TI0001 |  ![livolo](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/livolo.png) |
+| **TI0001-switch**<br> (TI0001-switch) | New Zigbee Switch [work in progress](https://github.com/Koenkk/zigbee2mqtt/issues/3560) (on/off) |  ![livolo_switch_1g](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/livolo_switch_1g.png) |
+| **TI0001-socket**<br> (TI0001-socket) | New Zigbee Socket [work in progress](https://github.com/Koenkk/zigbee2mqtt/issues/3560) (on/off) |  ![livolo_socket](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/livolo_socket.png) |
 |  | **LifeControl**  |   |
 | **MCLH-02**<br> (vivi ZLight) | RGB LED lamp (on/off, brightness, color temperature, color xy) |  ![lifecontrol_lamp](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_lamp.png) |
 | **MCLH-07**<br> (Leak_Sensor) | Water leak switch (water leak) |  ![lifecontrol_water-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_water-sensor.png) |
@@ -239,7 +244,13 @@
 | **HLD812-Z-SC**<br> (HOMA1008, HOMA1031) | Smart LED driver (on/off, brightness) |  ![smart_led_driver](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart_led_driver.png) |
 |  | **Smart Home Pty**  |   |
 | **HGZB-20-DE**<br> (FNB56-SKT1EHG1.2, FNB56-SKT1JXN1.0) | Power plug (on/off) |  ![smarthomepty_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smarthomepty_plug.png) |
-| **HGZB-07A**<br> (FB56-ZCW11HG1.2, FB56-ZCW11HG1.4, LXT56-LS27LX1.7) | RGBW Downlight (on/off, brightness, color temperature, color xy) |  ![sylvania_rt](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sylvania_rt.png) |
+| **HGZB-07A**<br> (FB56-ZCW11HG1.2, LXT56-LS27LX1.7) | RGBW Downlight (on/off, brightness, color temperature, color xy) |  ![sylvania_rt](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sylvania_rt.png) |
+| **HGZB-07A**<br> (FB56-ZCW11HG1.4, ZB-CT01) | RGBW Downlight (on/off, brightness, color temperature, color xy) |  ![smarthomepty_remote](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smarthomepty_remote.png) |
+|  | **Smart9**  |   |
+| **S9TSZGB_1**<br> (TS0041) | Touch switch (1 button) (action) |  ![smart9_s9tszgb-1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart9_s9tszgb-1.png) |
+| **S9TSZGB_3**<br> (TS0043) | Touch switch (3 button) (action) |  ![smart9_s9tszgb-3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart9_s9tszgb-3.png) |
+|  | **SmartThings**  |   |
+| **STS-IRM-250**<br> (motionv4, motionv5) | Motion sensor (2016 model) (occupancy and temperature) |  ![smartthings_motion](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smartthings_motion.png) |
 |  | **Sunricher**  |   |
 | **ZG9101SAC-HP**<br> (ZG9101SAC-HP) | ZigBee AC phase-cut dimmer (on/off, brightness) |  ![sunricher_dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sunricher_dimmer.png) |
 |  | **Sylvania**  |   |
