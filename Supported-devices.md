@@ -234,7 +234,8 @@
 |  (LWL001) | LWL001 |  ![philips_lwl](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_lwl.png) |
 | **929002241201**<br> (LWV001, LWA004) | Hue white filament Edison E27 LED (on/off, brightness, power-on behavior) |  ![philips_hue_lwv001](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lwv001.png) |
 | **1742930P7**<br> (1742930P7) | Hue outdoor Impress wall lamp (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_1742930P7](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_1742930P7.png) |
-| **915005587401**<br> (LTW017) | Hue white ambiance Adore light (on/off, brightness, color temperature, power-on behavior) |  ![LTW017](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/LTW017.png) |
+| **915005587401**<br> (LTW017) | Hue white ambiance Adore light (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_ltc021](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ltc021.png) |
+| **3435011P7**<br> (LTC021) | Hue white ambiance bathroom ceiling light Adore (on/off, brightness, color temperature, power-on behavior) |  ![LTW017](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/LTW017.png) |
 | **1746130P7**<br> (1746130P7) | Hue Attract (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_1746130P7](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_1746130P7.png) |
 |  | **Schwaiger**  |   |
 |  (ZBT-DIMLight-GLS0800) | ZBT-DIMLight-GLS0800 |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
