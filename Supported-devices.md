@@ -219,6 +219,8 @@
 | **3216331P5**<br> (LTC015, LTC011) | Hue white ambiance Aurelle rectangle panel light (on/off, brightness, color temperature, power-on behavior) |  ![LTC015](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/LTC015.png) |
 | **4080248P9**<br> (4080248P9) | Hue Signe floor light (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_signe_floor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_signe_floor.png) |
 | **4080148P9**<br> (4080148P9) | Hue Signe table light (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_signe_table](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_signe_table.png) |
+|  (5062231P7) | 5062231P7 |  ![philips_hue_argenta_2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_argenta_2.png) |
+|  (5062431P7) | 5062431P7 |  ![philips_hue_argenta_4](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_argenta_4.png) |
 | **3216231P5**<br> (LTC014) | Hue white ambiance Aurelle rectangle panel light (on/off, brightness, color temperature, power-on behavior) |  ![LTC014](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/LTC014.png) |
 | **915005733701**<br> (LCT024) | Hue White and color ambiance Play Lightbar (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lightbar](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lightbar.png) |
 |  (LPT001) | LPT001 |  ![philips_hue_bloom](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_bloom.png) |
