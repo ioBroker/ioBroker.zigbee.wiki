@@ -12,3 +12,11 @@ Stick wieder rein
 Adapter start
 
 ----------------------------------------------------
+
+`zigbee.0	2020-06-20 22:01:15.881	error	at rejected (/opt/iobroker/node_modules/zigbee-herdsman/dist/controller/model/endpoint.js:6:65)`
+`zigbee.0	2020-06-20 22:01:15.881	error	at Generator.throw (<anonymous>)`
+`zigbee.0	2020-06-20 22:01:15.881	error	at Endpoint.<anonymous> (/opt/iobroker/node_modules/zigbee-herdsman/dist/controller/model/endpoint.js:365:23)`
+`zigbee.0	2020-06-20 22:01:15.881	error	(3941) Error on send command to 0x7cb03eaa00a99422. Error: Error: Command 0x7cb03eaa00a99422/3 genOnOff.on({}, {"timeout":10000,"disableResponse":false,"disableDefaultResponse":false,"direction":0,"s`
+
+
+Keine Verbindung zum Gerät oder Gerät antwortet nicht
