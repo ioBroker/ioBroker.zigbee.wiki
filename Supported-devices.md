@@ -48,6 +48,7 @@
 | **GL-D-003Z**<br> (GL-D-003Z, GL-D-003ZS) | LED RGB + CCT downlight (on/off, brightness, color temperature, color xy) |  ![gld003z](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gld003z.png) |
 | **GL-G-001Z**<br> (GL-G-001Z, GL-FL-004TZ) | Smart garden lamp (on/off, brightness, color temperature, color xy) |  ![gledopto_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_spot.png) |
 | **GL-S-007Z**<br> (GL-S-007Z) | Smart RGB+CCT 5W GU10 (on/off, brightness, color temperature, color xy) |  ![gledopto_gu10](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto_gu10.png) |
+| **GL-W-001Z**<br> (GL-W-001Z) | Zigbee ON/OFF Wall Switch (on/off) |  ![nue_switch_single](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/nue_switch_single.png) |
 |  | **GreenPower**  |   |
 | **GreenPower_On_Off_Switch**<br> (GreenPower_2) | On/off switch (action) |  ![ctrl_neutral2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral2.png) |
 |  | **HORNBACH**  |   |
@@ -274,7 +275,7 @@
 | **TS0201**<br> (TS0201) | Temperature & humidity sensor with display (temperature and humidity) |  ![tuya_TS0201](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_TS0201.png) |
 | **GDKES-01TZXD**<br> (TS0011, TS0001) | Smart light switch - 1 gang without neutral wire (on/off) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_1.png) |
 | **GDKES-02TZXD**<br> (TS0012) | Smart light switch - 2 gang without neutral wire (on/off) |  ![tuya_switch_2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_2.png) |
-| **GDKES-03TZXD**<br> (TS0013) | Smart light switch - 3 gang without neutral wire (on/off) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_3.png) |
+| **GDKES-03TZXD**<br> (TS0013, TS0003) | Smart light switch - 3 gang without neutral wire (on/off) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_3.png) |
 | **gq8b1uv**<br> (gq8b1uv) | Zigbee smart dimmer (on/off, brightness) |  ![gq8b1uv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gq8b1uv.png) |
 | **RH3040**<br> (RH3040) | PIR sensor (occupancy) |  ![tuya_pir](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_pir.png) |
 | **TS0218**<br> (TS0218) | Button (click) |  ![TS0218](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0218.png) |
