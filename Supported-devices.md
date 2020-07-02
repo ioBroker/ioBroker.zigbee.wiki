@@ -13,6 +13,8 @@
 | **AV2010/22A**<br> (AV2010/22A) | Wireless motion detector (occupancy) |  ![bitron_motion_a](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/bitron_motion_a.png) |
 |  | **Blitzwolf**  |   |
 | **BW-IS2**<br> (RH3001) | Rechargeable Zigbee contact sensor (contact) |  ![blitzwolf_magnet](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/blitzwolf_magnet.png) |
+|  | **Busch Jaeger**  |   |
+| **6735/6736/6737**<br> (RM01) | Zigbee Light Link power supply/relay/dimmer (on/off and level control for 6715) |  ![gira_4_buttons](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gira_4_buttons.png) |
 |  | **Custom devices (DiY)**  |   |
 | **CC2530.ROUTER**<br> (lumi.router) | [CC2530 router](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) (state, description, type, rssi) |  ![lumi_router](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_router.png) |
 | **DNCKATSW001**<br> (DNCKAT_S001) | [DNCKAT single key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (on/off) |  ![diy](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/diy.png) |
