@@ -317,6 +317,8 @@
 | **WXCJKG13LM**<br> (lumi.remote.b686opcn01) | Aqara Opple switch 3 bands (action) |  ![lumi_remote_b686opcn01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_remote_b686opcn01.png) |
 | **SP-EUC01**<br> (lumi.plug.maeu01) | Aqara EU smart plug (on/off, power measurements) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **GZCGQ01LM**<br> (lumi.sen_ill.mgl01) | MiJia light intensity sensor (illuminance) |  ![lumi_sen_ill_mgl01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_sen_ill_mgl01.png) |
+|  | **ZK-EU-2U**  |   |
+| **ZK-EU-2U**<br> (TS0112) | ZigBee3.0 dual USB wireless socket plug (on/off) |  ![moes_ts0112](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_ts0112.png) |
 |  | **Zemismart**  |   |
 | **TS0002**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
 |  | **eCozy GmbH**  |   |
