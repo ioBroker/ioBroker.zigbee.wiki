@@ -30,7 +30,7 @@
 |  | **Danalock**  |   |
 | **V3-BTZB**<br> (V3-BTZB) | BT/ZB smartlock (lock/unlock, battery) |  ![danalock_v3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/danalock_v3.png) |
 |  | **Dresden Elektronik**  |   |
-| **Mega23M12**<br> (FLS-PP3) | ZigBee Light Link wireless electronic ballast (on/off, brightness, color temperature, color xy) |  ![flspp3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flspp3.png) |
+| **Mega23M12**<br> (FLS-PP3, FLS-PP-IP) | ZigBee Light Link wireless electronic ballast (on/off, brightness, color temperature, color xy) |  ![flspp3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flspp3.png) |
 | **XVV-Mega23M12**<br> (FLS-CT) | ZigBee Light Link wireless electronic ballast color temperature (on/off, brightness, color temperature) |  ![flspp3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flspp3.png) |
 |  | **EDP**  |   |
 | **PLUG EDP RE:DY**<br> (ZB-SmartPlug-1.0.0) | re:dy plug (on/off, power measurement) |  ![edp_redy_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/edp_redy_plug.png) |
@@ -283,6 +283,7 @@
 | **RH3040**<br> (RH3040) | PIR sensor (occupancy) |  ![tuya_pir](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_pir.png) |
 | **TS0218**<br> (TS0218) | Button (click) |  ![TS0218](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0218.png) |
 | **S9ZGBRC01**<br> (TS0215) | Smart remote controller (action) |  ![TS0215](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0215.png) |
+|  (owvfni3) | owvfni3 |  ![owvfni3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/owvfni3.png) |
 |  | **Xiaomi**  |   |
 | **WXKG01LM**<br> (lumi.sensor_switch) | MiJia wireless switch (single, double, triple, quadruple, many, long, long_release click) |  ![xiaomi_wireless_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/xiaomi_wireless_switch.png) |
 | **WXKG11LM**<br> (lumi.sensor_switch.aq2, lumi.remote.b1acn01) | Aqara wireless switch (single, double click (and triple, quadruple, hold, release depending on model)) |  ![aqara_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_switch.png) |
@@ -320,6 +321,7 @@
 | **GZCGQ01LM**<br> (lumi.sen_ill.mgl01) | MiJia light intensity sensor (illuminance) |  ![lumi_sen_ill_mgl01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_sen_ill_mgl01.png) |
 |  | **ZK-EU-2U**  |   |
 | **ZK-EU-2U**<br> (TS0112) | ZigBee3.0 dual USB wireless socket plug (on/off) |  ![moes_ts0112](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_ts0112.png) |
+| **TS0111**<br> (TS0111) | Socket (on/off) |  ![crts0111](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/crts0111.png) |
 |  | **Zemismart**  |   |
 | **TS0002**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
 |  | **eCozy GmbH**  |   |
