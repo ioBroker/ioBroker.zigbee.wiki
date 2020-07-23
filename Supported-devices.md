@@ -274,7 +274,7 @@
 | **ZCTS-808**<br> (CSW_ADUROLIGHT) | Wireless contact sensor (contact) |  ![sensor_magnet_aq2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sensor_magnet_aq2.png) |
 | **ZLED-2709**<br> (ZLL-DimmableLigh) | Smart Dimmable LED Bulb (on/off, brightness) |  ![wemo](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/wemo.png) |
 | **ZLED-TUNE9**<br> (ZLL-ColorTempera) | Smart tunable LED bulb (on/off, brightness, color temperature) |  ![trust_tune9](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/trust_tune9.png) |
-| **81809**<br> (ZLL-ExtendedColo) | ERIA colors and white shades smart light bulb A19 (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
+| **81809/81813**<br> (ZLL-ExtendedColo) | ERIA colors and white shades smart light bulb A19/BR30 (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
 | **ZWLD-100**<br> (WATER_TPV14) | Water leakage detector (water leak) |  ![ZWLD-100](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ZWLD-100.png) |
 | **ZYCT-202**<br> ( ) | Remote control (on, off, stop, up-press, down-press) |  ![gibtmichnochnicht](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gibtmichnochnicht.png) |
 |  | **Tuya**  |   |
@@ -294,6 +294,7 @@
 | **WXKG12LM**<br> (lumi.sensor_switch.aq3, lumi.sensor_swit) | Aqara wireless switch (with gyroscope) (single, double, shake, hold, release) |  ![aqara_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_switch.png) |
 | **WXKG03LM**<br> (lumi.sensor_86sw1, lumi.remote.b186acn01) | Aqara single key wireless wall switch (single (and double, hold, release and long click depending on model)) |  ![86sw1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw1.png) |
 | **WXKG02LM**<br> (lumi.sensor_86sw2, lumi.sensor_86sw2.es1, lumi.remote.b286acn01) | Aqara double key wireless wall switch (left, right, both click (and double, long click for left, right and both depending on model)) |  ![86sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw2.png) |
+| **WXKG07LM**<br> (lumi.remote.b286acn02) | Aqara D1 double key wireless wall switch (action) |  ![86sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw2.png) |
 | **QBKG11LM**<br> (lumi.ctrl_ln1.aq1, lumi.ctrl_ln1) | Aqara single key wired wall switch (on/off, power measurement) |  ![ctrl_ln1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_ln1.png) |
 | **QBKG12LM**<br> (lumi.ctrl_ln2.aq1, lumi.ctrl_ln2) | Aqara double key wired wall switch (on/off, power measurement, temperature) |  ![ctrl_ln2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_ln2.png) |
 | **QBKG04LM**<br> (lumi.ctrl_neutral1) | Aqara single key wired wall switch without neutral wire. Doesn't work as a router and doesn't support power meter (release/hold, on/off) |  ![ctrl_neutral1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral1.png) |
