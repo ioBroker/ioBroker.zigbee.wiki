@@ -288,6 +288,7 @@
 | **TS0218**<br> (TS0218) | Button (click) |  ![TS0218](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0218.png) |
 | **S9ZGBRC01**<br> (TS0215) | Smart remote controller (action) |  ![TS0215](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0215.png) |
 | **TS0601**<br> (owvfni3, owvfni3 ) | Curtain motor (open, close, stop, position) |  ![owvfni3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/owvfni3.png) |
+| **TS0121**<br> (TS0121) | 10A UK or 16A EU smart plug (on/off) |  ![innr_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_plug.png) |
 |  | **Xiaomi**  |   |
 | **WXKG01LM**<br> (lumi.sensor_switch) | MiJia wireless switch (single, double, triple, quadruple, many, long, long_release click) |  ![xiaomi_wireless_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/xiaomi_wireless_switch.png) |
 | **WXKG11LM**<br> (lumi.sensor_switch.aq2, lumi.remote.b1acn01) | Aqara wireless switch (single, double click (and triple, quadruple, hold, release depending on model)) |  ![aqara_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_switch.png) |
