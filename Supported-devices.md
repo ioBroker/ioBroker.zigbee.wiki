@@ -92,7 +92,7 @@
 | **E1525/E1745**<br> (TRADFRI motion sensor) | TRADFRI motion sensor (occupancy) |  ![ikea_motion_sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_motion_sensor.png) |
 | **E1757**<br> (FYRTUR block-out roller blind, KADRILJ roller blind) | FYRTUR roller blind (open, close, stop, position) |  ![Ikea_fyrtur](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Ikea_fyrtur.png) |
 | **ICPSHC24-10EU-IL-1**<br> (TRADFRI Driver 10W, TRADFRI transformer 10W, TRADFRI transformer 30W, TRADFRI Driver 30W) | TRADFRI driver for wireless control (10 watt) (on/off, brightness) |  ![ikea_transformer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_transformer.png) |
-| **E1766**<br> (TRADFRI open/close remote) | TRADFRI open/close remote (click) |  ![ikea_open_close_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_open_close_switch.png) |
+| **E1766**<br> (TRADFRI open/close remote) | TRADFRI open/close remote (click, action) |  ![ikea_open_close_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_open_close_switch.png) |
 | **L1531**<br> (SURTE door WS 38x64) | SURTE door light panel, dimmable, white spectrum (38x64 cm) (on/off, brightness, color temperature) |  ![surte_door_light_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/surte_door_light_panel.png) |
 | **E1744**<br> (SYMFONISK Sound Controller) | SYMFONISK sound controller (volume up/down, play/pause, skip forward/backward) |  ![ikea_SYMFONISK_Sound_Controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_SYMFONISK_Sound_Controller.png) |
 |  | **ITEAD**  |   |
