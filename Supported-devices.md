@@ -259,7 +259,7 @@
 | **LWG004**<br> (LWG004) | Hue white GU10 bluetooth (on/off, brightness, power-on behavior) |  ![philips_hue_gu10_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_gu10_ambiance.png) |
 | **7199960PH**<br> (LLC010) | Hue Iris (on/off, brightness, color xy, power-on behavior) |  ![philips_hue_iris](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_iris.png) |
 | **4090531P7**<br> (LCC001) | Hue Flourish white and color ambiance ceiling light (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_flourish](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_flourish.png) |
-| **7299760PH**<br> (LLC012, LLC011) | Hue Bloom (on/off, brightness, color xy, power-on behavior) |  ![hue_go](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_go.png) |
+| **7299760PH**<br> (LLC012, LLC011) | Hue Bloom (on/off, brightness, color xy, power-on behavior) |  ![philips_hue_bloom](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_bloom.png) |
 | **7146060PH**<br> (LLC020) | Hue Go (on/off, brightness, color temperature, color xy, power-on behavior) |  ![hue_go](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_go.png) |
 | **7602031P7**<br> (LCT026) | Hue Go with Bluetooth (on/off, brightness, color temperature, color xy, power-on behavior) |  ![hue_go](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_go.png) |
 | **7299355PH**<br> (LST001) | Hue white and color ambiance LightStrip (on/off, brightness, color xy, power-on behavior) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
