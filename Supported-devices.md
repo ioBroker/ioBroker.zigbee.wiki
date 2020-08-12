@@ -180,6 +180,8 @@
 | **TI0001-switch**<br> (TI0001-switch) | New Zigbee Switch [work in progress](https://github.com/Koenkk/zigbee2mqtt/issues/3560) (on/off) |  ![livolo_switch_1g](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/livolo_switch_1g.png) |
 | **TI0001-socket**<br> (TI0001-socket) | New Zigbee Socket [work in progress](https://github.com/Koenkk/zigbee2mqtt/issues/3560) (on/off) |  ![livolo_socket](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/livolo_socket.png) |
 |  | **Lonsonho**  |   |
+| **X711A**<br> (X711A) | 1 gang switch (on/off) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_1.png) |
+| **X712A**<br> (X712A) | 2 gang switch (on/off) |  ![tuya_switch_2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_2.png) |
 | **TS0001**<br> (TS0001) | undefined (on/off) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_1.png) |
 | **4000116784070**<br> (Plug_01) | Smart plug EU (on/off) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **TS0041**<br> (TS0041) | undefined (action) |  ![smart9_s9tszgb-1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart9_s9tszgb-1.png) |
