@@ -60,6 +60,7 @@
 | **GL-C-008-1ID**<br> (GL-C-008) | Zigbee LED controller RGB + CCT (1 ID) (on/off, brightness, color temperature, color xy) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 | **GL-C-007-1ID**<br> (GL-C-007-1ID) | Zigbee LED controller RGBW (1 ID) (on/off, brightness, color temperature, color xy) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 | **GL-C-008S**<br> (GL-C-008S) | Zigbee LED controller RGB + CCT plus model (on/off, brightness, color temperature, color xy) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
+| **GL-C-007-2ID**<br> (GL-C-007-2ID) | Zigbee LED controller RGBW (2 ID) (on/off, brightness, color temperature, color xy) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 | **GL-C-008-2ID**<br> (GL-C-008-2ID) | Zigbee LED controller RGB + CCT (2 ID) (on/off, brightness, color temperature, color xy) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 | **GL-C-009**<br> (GL-C-009) | Zigbee LED controller dimmer (on/off, brightness) |  ![gledopto](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gledopto.png) |
 | **GL-D-003Z**<br> (GL-D-003Z) | LED RGB + CCT downlight (on/off, brightness, color temperature, color xy) |  ![gld003z](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gld003z.png) |
