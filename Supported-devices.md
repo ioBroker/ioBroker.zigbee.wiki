@@ -187,6 +187,7 @@
 |  | **Lonsonho**  |   |
 | **X711A**<br> (X711A) | 1 gang switch (on/off) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_1.png) |
 | **X712A**<br> (X712A) | 2 gang switch (on/off) |  ![tuya_switch_2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_2.png) |
+| **X713A**<br> (X713A) | 3 gang switch (on/off) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_3.png) |
 | **4000116784070**<br> (Plug_01) | Smart plug EU (on/off) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **TS0041**<br> (TS0041) | undefined (action) |  ![smart9_s9tszgb-1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart9_s9tszgb-1.png) |
 |  | **Moes**  |   |
