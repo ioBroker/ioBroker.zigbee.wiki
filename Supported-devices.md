@@ -20,6 +20,7 @@
 |  | **Busch-Jaeger**  |   |
 | **6735/6736/6737**<br> (RM01, RB01) | Zigbee Light Link power supply/relay/dimmer (on/off and level control for 6715) |  ![gira_4_buttons](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gira_4_buttons.png) |
 |  | **CR Smart Home**  |   |
+| **TS0001**<br> (TS0001) | Valve control (on/off) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_1.png) |
 | **TS0218**<br> (TS0218) | Button (click) |  ![TS0218](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0218.png) |
 | **TS0111**<br> (TS0111) | Socket (on/off) |  ![crts0111](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/crts0111.png) |
 |  | **Custom devices (DiY)**  |   |
@@ -186,7 +187,6 @@
 |  | **Lonsonho**  |   |
 | **X711A**<br> (X711A) | 1 gang switch (on/off) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_1.png) |
 | **X712A**<br> (X712A) | 2 gang switch (on/off) |  ![tuya_switch_2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_2.png) |
-| **TS0001**<br> (TS0001) | undefined (on/off) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_1.png) |
 | **4000116784070**<br> (Plug_01) | Smart plug EU (on/off) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **TS0041**<br> (TS0041) | undefined (action) |  ![smart9_s9tszgb-1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart9_s9tszgb-1.png) |
 |  | **Moes**  |   |
@@ -252,9 +252,9 @@
 | **50049**<br> (RGBW light, 500.49) | SmartHome Yourled RGB Controller (on/off, brightness, color temperature, color xy) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
 | **50064**<br> (CCT light) | SmartHome led spot (on/off, brightness, color temperature) |  ![paulmann_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_spot.png) |
 | **371000001**<br> (371000001) | SmartHome led spot tuneable white (on/off, brightness, color temperature) |  ![paulmann_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_spot.png) |
+| **371000002**<br> (371000002) | Amaris LED panels (on/off, brightness, color temperature, color xy) |  ![paulmann_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_spot.png) |
 | **50043**<br> (Switch Controller ) | SmartHome Zigbee Cephei Switch Controller (on/off) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
 | **798.15**<br> (500.45) | SmartHome Zigbee Pendulum Light Aptare (on/off, brightness) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
-| **798.09**<br> (371000002) | LED panel Amaris 595x595mm 35W matt white (on/off, brightness, color temperature, color xy) |  ![Paulmann_79809](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Paulmann_79809.png) |
 | **500.67**<br> (RemoteControl ) | RGB remote control (action) |  ![Paulmann_50067](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Paulmann_50067.png) |
 |  | **Philips**  |   |
 | **8718699693985**<br> (ROM001) | Hue smart button (action) |  ![hue-smart-button](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue-smart-button.png) |
@@ -392,7 +392,7 @@
 | **WXCJKG11LM**<br> (lumi.remote.b286opcn01) | Aqara Opple switch 1 band (action) |  ![lumi_remote_b286opcn01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_remote_b286opcn01.png) |
 | **WXCJKG12LM**<br> (lumi.remote.b486opcn01) | Aqara Opple switch 2 bands (action) |  ![lumi_remote_b486opcn01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_remote_b486opcn01.png) |
 | **WXCJKG13LM**<br> (lumi.remote.b686opcn01) | Aqara Opple switch 3 bands (action) |  ![lumi_remote_b686opcn01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_remote_b686opcn01.png) |
-| **SP-EUC01**<br> (lumi.plug.maeu01) | Aqara EU smart plug (on/off, power measurements) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
+| **SP-EUC01**<br> (lumi.plug.maeu01) | Aqara EU smart plug (on/off, power measurements (depends on firmware)) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **GZCGQ01LM**<br> (lumi.sen_ill.mgl01) | MiJia light intensity sensor (illuminance) |  ![lumi_sen_ill_mgl01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_sen_ill_mgl01.png) |
 |  | **Zemismart**  |   |
 | **ZM-L03E-Z**<br> (TS0003) | Smart light switch - 3 gang with neutral wire (on/off) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_3.png) |
