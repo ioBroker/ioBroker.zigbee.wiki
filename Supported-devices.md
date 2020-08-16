@@ -13,6 +13,7 @@
 | **AV2010/32**<br> (902010/32) | Wireless wall thermostat with relay (temperature, heating/cooling system control) |  ![AV2010_32](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/AV2010_32.png) |
 | **AV2010/21A**<br> (902010/21A) | Compact magnetic contact sensor (contact, tamper) |  ![Bitron_AV201021A](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Bitron_AV201021A.png) |
 | **902010/24**<br> (902010/24) | Optical smoke detector (hardware version v1) (smoke, tamper and battery) |  ![bitron_902010_24](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/bitron_902010_24.png) |
+| **AV2010/22**<br> (902010/22) | Wireless motion detector (occupancy) |  ![bitron_motion](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/bitron_motion.png) |
 | **AV2010/22A**<br> (AV2010/22A) | Wireless motion detector (occupancy) |  ![bitron_motion_a](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/bitron_motion_a.png) |
 |  | **BlitzWolf**  |   |
 | **BW-IS2**<br> (RH3001) | Rechargeable Zigbee contact sensor (contact) |  ![blitzwolf_magnet](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/blitzwolf_magnet.png) |
@@ -248,6 +249,9 @@
 | **595UGR22**<br> (Panel TW 595 UGR22) | OSRAM LED panel TW 595 UGR22 (on/off, brightness, color temperature) |  ![FLOALT.panel.WS](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/FLOALT.panel.WS.png) |
 |  | **Oujiabao**  |   |
 | **CR701-YZ**<br> (OJB-CR701-YZ) | Gas and carbon monoxide alarm (gas and carbon monoxide) |  ![qujiabao_gas](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/qujiabao_gas.png) |
+|  | **Paul Neuhaus**  |   |
+| **NLG-CCT light**<br> (NLG-CCT light) | Various color temperature lights (e.g. 100.424.11) (on/off, brightness, color temperature) |  ![q-inigo_led_ceiling_light](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-inigo_led_ceiling_light.png) |
+| **NLG-RGBW light**<br> (NLG-RGBW light) | Various RGBW lights (e.g. 100.110.39, 100.111.57) (on/off, brightness, color temperature, color xy) |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
 |  | **Paulmann**  |   |
 | **500.48**<br> (500.48) | SmartHome Zigbee YourLED dim/switch controller max. 60 W (on/off, brightness) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
 | **50049**<br> (RGBW light, 500.49) | SmartHome Yourled RGB Controller (on/off, brightness, color temperature, color xy) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
