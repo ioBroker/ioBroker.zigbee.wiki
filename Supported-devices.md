@@ -251,7 +251,7 @@
 | **CR701-YZ**<br> (OJB-CR701-YZ) | Gas and carbon monoxide alarm (gas and carbon monoxide) |  ![qujiabao_gas](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/qujiabao_gas.png) |
 |  | **Paul Neuhaus**  |   |
 | **NLG-CCT light**<br> (NLG-CCT light) | Various color temperature lights (e.g. 100.424.11) (on/off, brightness, color temperature) |  ![q-inigo_led_ceiling_light](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-inigo_led_ceiling_light.png) |
-| **NLG-RGBW light**<br> (NLG-RGBW light) | Various RGBW lights (e.g. 100.110.39, 100.111.57) (on/off, brightness, color temperature, color xy) |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
+| **NLG-RGBW light**<br> (NLG-RGBW light) | Various RGBW lights (e.g. 100.111.57) (on/off, brightness, color temperature, color xy) |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
 |  | **Paulmann**  |   |
 | **500.48**<br> (500.48) | SmartHome Zigbee YourLED dim/switch controller max. 60 W (on/off, brightness) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
 | **50049**<br> (RGBW light, 500.49) | SmartHome Yourled RGB Controller (on/off, brightness, color temperature, color xy) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
