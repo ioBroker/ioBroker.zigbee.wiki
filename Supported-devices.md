@@ -162,7 +162,7 @@
 | **SP 222**<br> (SP 222) | Smart plug (on/off) |  ![innr_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_plug.png) |
 | **SP 224**<br> (SP 224) | Smart plug (on/off) |  ![innr_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_plug.png) |
 | **FL 130 C**<br> (FL 130 C) | Color Flex LED strip (on/off, brightness, color temperature, color xy) |  ![innr_flex_FL130C](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_flex_FL130C.png) |
-| **OSL 130 C**<br> (OSL 130 C) | Outdoor smart spot colour, 230lm/spot, RGBW (on/off, brightness, color temperature, color xy) |  ![innr_osl130c](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_osl130c.png) |
+| **OSL 130 C**<br> (OSL 130 C) | Outdoor smart spot colour, 230lm/spot, RGBW (on/off, brightness, color temperature, color xy) |  ![innr_flex_FL130C](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_flex_FL130C.png) |
 |  | **Insta**  |   |
 | **InstaRemote**<br> ( Remote) | ZigBee Light Link wall transmitter (action) |  ![gira_4_buttons](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gira_4_buttons.png) |
 |  | **JIAWEN**  |   |
