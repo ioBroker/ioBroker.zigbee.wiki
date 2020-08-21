@@ -23,6 +23,7 @@
 |  | **CR Smart Home**  |   |
 | **TS0001**<br> (TS0001) | Valve control (on/off) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_1.png) |
 | **TS0218**<br> (TS0218) | Button (click) |  ![TS0218](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0218.png) |
+| **TS0203**<br> (TS0203) | Door sensor (contact) |  ![ts0203](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ts0203.png) |
 | **TS0111**<br> (TS0111) | Socket (on/off) |  ![crts0111](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/crts0111.png) |
 |  | **Custom devices (DiY)**  |   |
 | **CC2530.ROUTER**<br> (lumi.router) | [CC2530 router](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) (state, description, type, rssi) |  ![lumi_router](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_router.png) |
