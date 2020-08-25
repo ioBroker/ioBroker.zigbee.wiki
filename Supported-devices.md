@@ -15,6 +15,8 @@
 | **902010/24**<br> (902010/24) | Optical smoke detector (hardware version v1) (smoke, tamper and battery) |  ![bitron_902010_24](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/bitron_902010_24.png) |
 | **AV2010/22**<br> (902010/22) | Wireless motion detector (occupancy) |  ![bitron_motion](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/bitron_motion.png) |
 | **AV2010/22A**<br> (AV2010/22A) | Wireless motion detector (occupancy) |  ![bitron_motion_a](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/bitron_motion_a.png) |
+|  | **Blaupunkt**  |   |
+| **SCM-S1**<br> (SCM-2_00.00.03.15, SCM-R_00.00.03.15TC, SCM_00.00.03.14TC, SCM_00.00.03.05TC) | Roller shutter (open/close) |  ![Ikea_fyrtur](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Ikea_fyrtur.png) |
 |  | **BlitzWolf**  |   |
 | **BW-IS2**<br> (RH3001) | Rechargeable Zigbee contact sensor (contact) |  ![blitzwolf_magnet](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/blitzwolf_magnet.png) |
 | **BW-IS3**<br> (5j6ifxj) | Rechargeable Zigbee PIR motion sensor (occupancy) |  ![BW-IS3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/BW-IS3.png) |
