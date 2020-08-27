@@ -202,7 +202,7 @@
 |  | **Müller Licht**  |   |
 | **404000/404005/404012**<br> (ZBT-ExtendedColor) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, color, opal white (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
 | **404006/404008/404004**<br> (ZBT-ColorTemperature) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, opal white (on/off, brightness, color temperature) |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
-| **MLI-404011**<br> (ZBT-Remote-ALL-RGBW) | Tint remote control (toggle, brightness, other buttons are not supported yet!) |  ![zbt_remote](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_remote.png) |
+| **MLI-404011**<br> (ZBT-Remote-ALL-RGBW) | Tint remote control (action; multi-group actions are not supported yet!) |  ![zbt_remote](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_remote.png) |
 | **44435**<br> (RGBW Lighting) | Tint LED Stripe, color, opal white (on/off, brightness, color temperature, color xy) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **404028**<br> (RGB-CCT) | Tint LED Panel, color, opal white (on/off, brightness, color temperature, color xy) |  ![zbt_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_led_panel.png) |
 | **404021**<br> (tint Smart Switch) | Tint smart switch (on/off) |  ![zbt_smart_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_smart_switch.png) |
@@ -357,7 +357,7 @@
 | **ZLED-2709**<br> (ZLL-DimmableLigh) | Smart Dimmable LED Bulb (on/off, brightness) |  ![wemo](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/wemo.png) |
 | **ZLED-TUNE9**<br> (ZLL-ColorTempera, ZLL-ColorTemperature) | Smart tunable LED bulb (on/off, brightness, color temperature) |  ![trust_tune9](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/trust_tune9.png) |
 | **ZWLD-100**<br> (WATER_TPV14) | Water leakage detector (water leak) |  ![ZWLD-100](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ZWLD-100.png) |
-| **ZYCT-202**<br> ( ) | Remote control (on, off, stop, up-press, down-press) |  ![gibtmichnochnicht](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gibtmichnochnicht.png) |
+| **ZYCT-202**<br> ( , ZLL-NonColorController) | Remote control (on, off, stop, up-press, down-press) |  ![gibtmichnochnicht](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gibtmichnochnicht.png) |
 |  | **TuYa**  |   |
 | **TT001ZAV20**<br> (RH3052) | Temperature & humidity sensor (temperature and humidity) |  ![tuya_RH3052](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_RH3052.png) |
 | **TS0201**<br> (TS0201) | Temperature & humidity sensor with display (temperature and humidity) |  ![tuya_TS0201](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_TS0201.png) |
@@ -367,7 +367,6 @@
 | **gq8b1uv**<br> (gq8b1uv) | Zigbee smart dimmer (on/off, brightness) |  ![gq8b1uv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gq8b1uv.png) |
 | **RH3040**<br> (RH3040) | PIR sensor (occupancy) |  ![tuya_pir](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_pir.png) |
 | **TS0601_curtain**<br> (owvfni3 , owvfni3) | Curtain motor (open, close, stop, position) |  ![owvfni3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/owvfni3.png) |
-| **TS0121**<br> (TS0121) | 10A UK or 16A EU smart plug (on/off) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **TS0601_thermostat**<br> (kud7u2l) | Radiator valve with thermostat (thermostat, temperature) |  ![moes_trv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_trv.png) |
 | **TS0002**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
 |  | **Xiaomi**  |   |
