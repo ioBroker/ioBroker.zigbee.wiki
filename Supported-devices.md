@@ -366,7 +366,7 @@
 | **TS0013**<br> (TS0013) | Smart light switch - 3 gang without neutral wire (on/off) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_3.png) |
 | **gq8b1uv**<br> (gq8b1uv) | Zigbee smart dimmer (on/off, brightness) |  ![gq8b1uv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gq8b1uv.png) |
 | **RH3040**<br> (RH3040) | PIR sensor (occupancy) |  ![tuya_pir](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_pir.png) |
-| **TS0601_curtain**<br> (owvfni3 , owvfni3) | Curtain motor (open, close, stop, position) |  ![owvfni3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/owvfni3.png) |
+| **TS0601_curtain**<br> (owvfni3 , owvfni3, aabybja) | Curtain motor (open, close, stop, position) |  ![owvfni3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/owvfni3.png) |
 | **TS0601_thermostat**<br> (kud7u2l) | Radiator valve with thermostat (thermostat, temperature) |  ![moes_trv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_trv.png) |
 | **TS0002**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
 |  | **Xiaomi**  |   |
@@ -406,7 +406,7 @@
 | **SP-EUC01**<br> (lumi.plug.maeu01) | Aqara EU smart plug (on/off, power measurements (depends on firmware)) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **GZCGQ01LM**<br> (lumi.sen_ill.mgl01) | MiJia light intensity sensor (illuminance) |  ![lumi_sen_ill_mgl01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_sen_ill_mgl01.png) |
 |  | **YSRSAI**  |   |
-| **ZB-CT01**<br> (ZB-CT01) | Zigbee LED controller (WW/CW) (on/off, brightness, color temperature) |  ![smarthomepty_remote](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smarthomepty_remote.png) |
+| **ZB-CT01**<br> (ZB-CT01) | Zigbee LED controller (WW/CW) (on/off, brightness, color temperature, color xy) |  ![smarthomepty_remote](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smarthomepty_remote.png) |
 |  | **Zemismart**  |   |
 | **ZM-L03E-Z**<br> (TS0003) | Smart light switch - 3 gang with neutral wire (on/off) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_3.png) |
 |  | **eCozy**  |   |
