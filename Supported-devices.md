@@ -269,6 +269,7 @@
 | **371000001**<br> (371000001) | SmartHome led spot tuneable white (on/off, brightness, color temperature) |  ![paulmann_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_spot.png) |
 | **371000002**<br> (371000002) | Amaris LED panels (on/off, brightness, color temperature, color xy) |  ![paulmann_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_spot.png) |
 | **50043**<br> (Switch Controller ) | SmartHome Zigbee Cephei Switch Controller (on/off) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
+| **50044/50045**<br> (Dimmablelight ) | SmartHome Zigbee Dimmer or LED-stripe (on/off, brightness) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
 | **798.15**<br> (500.45) | SmartHome Zigbee Pendulum Light Aptare (on/off, brightness) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
 | **500.67**<br> (RemoteControl ) | RGB remote control (action) |  ![Paulmann_50067](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Paulmann_50067.png) |
 |  | **Philips**  |   |
