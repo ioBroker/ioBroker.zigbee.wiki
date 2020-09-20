@@ -167,6 +167,7 @@
 | **SP 224**<br> (SP 224) | Smart plug (on/off) |  ![innr_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_plug.png) |
 | **FL 130 C**<br> (FL 130 C) | Color Flex LED strip (on/off, brightness, color temperature, color xy) |  ![innr_flex_FL130C](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_flex_FL130C.png) |
 | **OSL 130 C**<br> (OSL 130 C) | Outdoor smart spot colour, 230lm/spot, RGBW (on/off, brightness, color temperature, color xy) |  ![innr_osl130c](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_osl130c.png) |
+| **FL 140 C**<br> (FL 140 C) | Color Flex LED strip 4m 1200lm (on/off, brightness, color temperature, color xy) |  ![innr_flex_FL140C](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_flex_FL140C.png) |
 |  | **Insta**  |   |
 | **InstaRemote**<br> ( Remote) | ZigBee Light Link wall transmitter (action) |  ![gira_4_buttons](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gira_4_buttons.png) |
 |  | **JIAWEN**  |   |
@@ -308,7 +309,7 @@
 | **5062431P7**<br> (5062431P7) | Hue white and color ambience Argenta spot (4 spots) (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_argenta_4](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_argenta_4.png) |
 | **3216231P5**<br> (LTC014) | Hue white ambiance Aurelle rectangle panel light (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_ltc014](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ltc014.png) |
 | **4034031P7**<br> (LTC002) | Hue Fair (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_ltc002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ltc002.png) |
-| **915005733701**<br> (LCT024) | Hue White and color ambiance Play Lightbar (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lightbar](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lightbar.png) |
+| **915005733701**<br> (LCT024, 440400982841) | Hue White and color ambiance Play Lightbar (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lightbar](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lightbar.png) |
 | **8718696548738**<br> (LTW010, LTW001, LTW004) | Hue white ambiance E26/E27 (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ambiance.png) |
 | **9290011998B**<br> (LTW015) | Hue white ambiance E26 (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ambiance.png) |
 | **8718696695203**<br> (LTW012) | Hue white ambiance E14 (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_e14_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_e14_ambiance.png) |
@@ -374,7 +375,7 @@
 | **gq8b1uv**<br> (gq8b1uv) | Zigbee smart dimmer (on/off, brightness) |  ![gq8b1uv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gq8b1uv.png) |
 | **RH3040**<br> (RH3040) | PIR sensor (occupancy) |  ![tuya_pir](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_pir.png) |
 | **TS0601_curtain**<br> (owvfni3 , owvfni3, aabybja) | Curtain motor (open, close, stop, position) |  ![owvfni3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/owvfni3.png) |
-| **TS0121_plug**<br> (TS0121) | 10A UK or 16A EU smart plug (on/off) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
+| **TS0121_plug**<br> (TS0121) | 10A UK or 16A EU smart plug (on/off, power measurements) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **TS0601_thermostat**<br> (kud7u2l) | Radiator valve with thermostat (thermostat, temperature) |  ![moes_trv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_trv.png) |
 | **TS0002**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
 |  | **Xiaomi**  |   |
@@ -382,6 +383,7 @@
 | **WXKG11LM**<br> (lumi.sensor_switch.aq2, lumi.remote.b1acn01) | Aqara wireless switch (single, double click (and triple, quadruple, hold, release depending on model)) |  ![aqara_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_switch.png) |
 | **WXKG12LM**<br> (lumi.sensor_switch.aq3, lumi.sensor_swit) | Aqara wireless switch (with gyroscope) (single, double, shake, hold, release) |  ![aqara_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_switch.png) |
 | **WXKG03LM**<br> (lumi.sensor_86sw1, lumi.remote.b186acn01) | Aqara single key wireless wall switch (single (and double, hold, release and long click depending on model)) |  ![86sw1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw1.png) |
+| **WXKG06LM**<br> (lumi.remote.b186acn02) | Aqara D1 single key wireless wall switch (action) |  ![86sw1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw1.png) |
 | **WXKG02LM**<br> (lumi.sensor_86sw2, lumi.sensor_86sw2.es1, lumi.remote.b286acn01) | Aqara double key wireless wall switch (left, right, both click (and double, long click for left, right and both depending on model)) |  ![86sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw2.png) |
 | **WXKG07LM**<br> (lumi.remote.b286acn02) | Aqara D1 double key wireless wall switch (action) |  ![86sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/86sw2.png) |
 | **QBKG11LM**<br> (lumi.ctrl_ln1.aq1, lumi.ctrl_ln1) | Aqara single key wired wall switch (on/off, power measurement) |  ![ctrl_ln1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_ln1.png) |
