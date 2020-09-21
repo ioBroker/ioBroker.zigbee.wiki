@@ -202,6 +202,7 @@
 | **TS0041**<br> (TS0041) | undefined (action) |  ![smart9_s9tszgb-1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart9_s9tszgb-1.png) |
 | **TS0043**<br> (TS0043) | undefined (action) |  ![smart9_ts0043](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart9_ts0043.png) |
 |  | **Moes**  |   |
+| **BHT-002-GCLZB**<br> (BHT-002-GCLZB) | Room thermostat water/gas boiler (thermostat, temperature) |  ![Moes_Wall_Thermostat](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Moes_Wall_Thermostat.png) |
 | **ZK-EU-2U**<br> (TS0112) | ZigBee3.0 dual USB wireless socket plug (on/off) |  ![moes_ts0112](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_ts0112.png) |
 |  | **Müller Licht**  |   |
 | **404000/404005/404012**<br> (ZBT-ExtendedColor) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, color, opal white (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
