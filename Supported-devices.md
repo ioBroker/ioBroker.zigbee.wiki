@@ -332,7 +332,7 @@
 | **SNZB-04**<br> (DS01) | Contact sensor (contact) |  ![ewelink_DS01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_DS01.png) |
 | **SNZB-01**<br> (WB01) | Wireless button (single, double, long) |  ![ewelink_WB01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_WB01.png) |
 | **SNZB-02**<br> (TH01) | Temperature and humidity sensor (temperature and humidity) |  ![ewelink_TH01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_TH01.png) |
-| **SNZB-03**<br> (MS01) | Motion sensor (occupancy) |  ![ewelink_MS01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_MS01.png) |
+| **SNZB-03**<br> (MS01, MSO1) | Motion sensor (occupancy) |  ![ewelink_MS01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_MS01.png) |
 |  | **Sengled**  |   |
 | **E11-G13**<br> (E11-G13) | Element Classic (A19) (on/off, brightness) |  ![sengled](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sengled.png) |
 |  | **Shenzhen Homa**  |   |
@@ -379,6 +379,8 @@
 | **TS0121_plug**<br> (TS0121) | 10A UK or 16A EU smart plug (on/off, power measurements) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **TS0601_thermostat**<br> (kud7u2l) | Radiator valve with thermostat (thermostat, temperature) |  ![moes_trv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_trv.png) |
 | **TS0002**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
+|  | **Tuya**  |   |
+| **TS0207_repeater**<br> (TS0207_repeater) | Repeater (linkquality) |  ![tuya_rb280](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_rb280.png) |
 |  | **Xiaomi**  |   |
 | **WXKG01LM**<br> (lumi.sensor_switch) | MiJia wireless switch (single, double, triple, quadruple, many, long, long_release click) |  ![xiaomi_wireless_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/xiaomi_wireless_switch.png) |
 | **WXKG11LM**<br> (lumi.sensor_switch.aq2, lumi.remote.b1acn01) | Aqara wireless switch (single, double click (and triple, quadruple, hold, release depending on model)) |  ![aqara_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_switch.png) |
