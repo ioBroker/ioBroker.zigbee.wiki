@@ -269,10 +269,10 @@
 | **50049**<br> (RGBW light, 500.49) | SmartHome Yourled RGB Controller (on/off, brightness, color temperature, color xy) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
 | **50064**<br> (CCT light) | SmartHome led spot (on/off, brightness, color temperature) |  ![paulmann_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_spot.png) |
 | **371000001**<br> (371000001) | SmartHome led spot tuneable white (on/off, brightness, color temperature) |  ![paulmann_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_spot.png) |
-| **371000002**<br> (371000002) | Amaris LED panels (on/off, brightness, color temperature, color xy) |  ![paulmann_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_spot.png) |
 | **50043**<br> (Switch Controller ) | SmartHome Zigbee Cephei Switch Controller (on/off) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
 | **50044/50045**<br> (Dimmablelight ) | SmartHome Zigbee Dimmer or LED-stripe (on/off, brightness) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
 | **798.15**<br> (500.45) | SmartHome Zigbee Pendulum Light Aptare (on/off, brightness) |  ![dimmablelight](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/dimmablelight.png) |
+| **371000002**<br> (371000002) | Amaris LED panels (on/off, brightness, color temperature, color xy) |  ![Paulmann_79809](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Paulmann_79809.png) |
 | **500.67**<br> (RemoteControl ) | RGB remote control (action) |  ![Paulmann_50067](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Paulmann_50067.png) |
 |  | **Philips**  |   |
 | **8718699693985**<br> (ROM001) | Hue smart button (action) |  ![hue-smart-button](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue-smart-button.png) |
@@ -327,6 +327,8 @@
 | **915005587401**<br> (LTW017) | Hue white ambiance Adore light (on/off, brightness, color temperature, power-on behavior) |  ![LTW017](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/LTW017.png) |
 | **3435011P7**<br> (LTC021) | Hue white ambiance bathroom ceiling light Adore (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_ltc021](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ltc021.png) |
 | **1746130P7**<br> (1746130P7) | Hue Attract (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_1746130P7](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_1746130P7.png) |
+|  | **ROBB**  |   |
+| **ROB_200-010-0**<br> (Motor Controller, ROB_200-010-0) | Zigbee curtain motor controller (open, close, stop, position) |  ![sunricher_dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sunricher_dimmer.png) |
 |  | **SONOFF**  |   |
 | **BASICZBR3**<br> (BASICZBR3) | Zigbee smart switch (on/off) |  ![basiczbr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/basiczbr3.png) |
 | **SNZB-04**<br> (DS01) | Contact sensor (contact) |  ![ewelink_DS01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_DS01.png) |
@@ -393,6 +395,7 @@
 | **QBKG12LM**<br> (lumi.ctrl_ln2.aq1, lumi.ctrl_ln2) | Aqara double key wired wall switch (on/off, power measurement, temperature) |  ![ctrl_ln2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_ln2.png) |
 | **QBKG04LM**<br> (lumi.ctrl_neutral1) | Aqara single key wired wall switch without neutral wire. Doesn't work as a router and doesn't support power meter (release/hold, on/off) |  ![ctrl_neutral1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral1.png) |
 | **QBKG21LM**<br> (lumi.switch.b1lacn02) | Aqara D1 single gang smart wall switch (no neutral wire) (on/off, action) |  ![ctrl_neutral1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral1.png) |
+| **QBKG24LM**<br> (lumi.switch.b2nacn02) | Aqara D1 2 gang smart wall switch (with neutral wire) (on/off, power measurement) |  ![ctrl_neutral2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral2.png) |
 | **QBKG03LM**<br> (lumi.ctrl_neutral2) | Aqara double key wired wall switch without neutral wire. Doesn't work as a router and doesn't support power meter (release/hold, on/off, temperature) |  ![ctrl_neutral2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral2.png) |
 | **WSDCGQ01LM**<br> (lumi.sens, lumi.sensor_ht) | MiJia temperature & humidity sensor (temperature and humidity) |  ![sensor_ht](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sensor_ht.png) |
 | **WSDCGQ11LM**<br> (lumi.weather) | Aqara temperature, humidity and pressure sensor (temperature, humidity and pressure) |  ![aqara_temperature_sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/aqara_temperature_sensor.png) |
