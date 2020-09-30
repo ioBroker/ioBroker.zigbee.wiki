@@ -337,6 +337,8 @@
 | **SNZB-01**<br> (WB01) | Wireless button (single, double, long) |  ![ewelink_WB01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_WB01.png) |
 | **SNZB-02**<br> (TH01) | Temperature and humidity sensor (temperature and humidity) |  ![ewelink_TH01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_TH01.png) |
 | **SNZB-03**<br> (MS01, MSO1) | Motion sensor (occupancy) |  ![ewelink_MS01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_MS01.png) |
+|  | **Samotech**  |   |
+| **SM309**<br> (SM309) | ZigBee dimmer 400W (on/off, brightness) |  ![sm309](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sm309.png) |
 |  | **Sengled**  |   |
 | **E11-G13**<br> (E11-G13) | Element Classic (A19) (on/off, brightness) |  ![sengled](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sengled.png) |
 |  | **Shenzhen Homa**  |   |
