@@ -44,6 +44,7 @@
 | **DIYRuZ_R8_8**<br> (DIYRuZ_R8_8) | [DiY 8 Relays + 8 switches](https://modkam.ru/?p=1638) (on/off) |  ![DIYRuZ_R8_8](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/DIYRuZ_R8_8.png) |
 | **DIYRuZ_FreePad**<br> (DIYRuZ_FreePad) | [DiY 8/12/20 button keypad](http://modkam.ru/?p=1114) (single, double, triple, quadruple, many, hold/release) |  ![DIYRuZ_FreePad](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/DIYRuZ_FreePad.png) |
 | **DIYRuZ_Geiger**<br> (DIYRuZ_Geiger) | [DiY Geiger counter](https://modkam.ru/?p=1591) (radioactive pulses perminute) |  ![DIYRuZ_Geiger](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/DIYRuZ_Geiger.png) |
+| **DIYRuZ_Flower**<br> (DIYRuZ_Flower) | [Flower sensor](http://modkam.ru/?p=1700) (temperature, humidity, illuminance, soil_moisture, pressure, battery) |  ![DIYRuZ_Flower](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/DIYRuZ_Flower.png) |
 |  | **Danalock**  |   |
 | **V3-BTZB**<br> (V3-BTZB) | BT/ZB smartlock (lock/unlock, battery) |  ![danalock_v3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/danalock_v3.png) |
 |  | **Dresden Elektronik**  |   |
