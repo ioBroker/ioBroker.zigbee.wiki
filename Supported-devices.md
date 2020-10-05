@@ -202,8 +202,8 @@
 | **TS0041**<br> (TS0041) | undefined (action) |  ![smart9_s9tszgb-1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart9_s9tszgb-1.png) |
 | **TS0043**<br> (TS0043) | undefined (action) |  ![smart9_ts0043](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart9_ts0043.png) |
 |  | **Moes**  |   |
-| **BHT-002-GCLZB**<br> (BHT-002-GCLZB) | Room thermostat water/gas boiler (thermostat, temperature) |  ![Moes_Wall_Thermostat](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Moes_Wall_Thermostat.png) |
-| **ZK-EU-2U**<br> (TS0112) | ZigBee3.0 dual USB wireless socket plug (on/off) |  ![moes_ts0112](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_ts0112.png) |
+| **BHT-002-GCLZB**<br> (BHT-002-GCLZB) | Moes BHT series Thermostat (thermostat, temperature) |  ![Moes_Wall_Thermostat](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Moes_Wall_Thermostat.png) |
+| **ZK-EU-2U**<br> (TS0112) | Zigbee 3.0 dual USB wireless socket plug (on/off) |  ![moes_ts0112](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_ts0112.png) |
 |  | **Müller Licht**  |   |
 | **404000/404005/404012**<br> (ZBT-ExtendedColor) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, color, opal white (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
 | **404006/404008/404004**<br> (ZBT-ColorTemperature) | Tint LED bulb GU10/E14/E27 350/470/806 lumen, dimmable, opal white (on/off, brightness, color temperature) |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr3.png) |
@@ -303,6 +303,8 @@
 | **9290002579A**<br> (LCT002, LCT011) | Hue white and color ambiance BR30 (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lct002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lct002.png) |
 | **8718696485880**<br> (LCT003) | Hue white and color ambiance GU10 (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_gu10_color](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_gu10_color.png) |
 | **929001953101**<br> (LCG002) | Hue White and Color Ambiance GU10 (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_gu10_color_bt](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_gu10_color_bt.png) |
+| **5055131P7**<br> (5055131P7) | Hue Centura White (square) (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_centura_square](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_centura_square.png) |
+| **5055148P7**<br> (5055148P7) | Hue Centura Aluminium (square) (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_centura_square](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_centura_square.png) |
 | **3261030P7**<br> (LTC001) | Hue Being (on/off, brightness, color temperature, power-on behavior) |  ![philips_white_ambiance_being](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_white_ambiance_being.png) |
 | **3216331P5**<br> (LTC015) | Hue white ambiance Aurelle rectangle panel light (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_ltc015](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ltc015.png) |
 | **4096730U7**<br> (LTC011) | Hue Cher ceiling light (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_ltc015](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ltc015.png) |
@@ -381,7 +383,7 @@
 | **TS0013**<br> (TS0013) | Smart light switch - 3 gang without neutral wire (on/off) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_3.png) |
 | **gq8b1uv**<br> (gq8b1uv) | Zigbee smart dimmer (on/off, brightness) |  ![gq8b1uv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gq8b1uv.png) |
 | **RH3040**<br> (RH3040) | PIR sensor (occupancy) |  ![tuya_pir](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_pir.png) |
-| **TS0601_curtain**<br> (owvfni3 , owvfni3, aabybja) | Curtain motor (open, close, stop, position) |  ![owvfni3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/owvfni3.png) |
+| **TS0601_curtain**<br> (owvfni3 , owvfni3, aabybja, u1rkty3) | Curtain motor (open, close, stop, position) |  ![owvfni3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/owvfni3.png) |
 | **TS0121_plug**<br> (TS0121) | 10A UK or 16A EU smart plug (on/off, power measurements) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **TS0601_thermostat**<br> (kud7u2l) | Radiator valve with thermostat (thermostat, temperature) |  ![moes_trv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_trv.png) |
 | **TS0002**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
