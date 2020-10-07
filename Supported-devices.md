@@ -54,6 +54,8 @@
 | **PLUG EDP RE:DY**<br> (ZB-SmartPlug-1.0.0) | re:dy plug (on/off, power measurement) |  ![edp_redy_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/edp_redy_plug.png) |
 |  | **Eurotronic**  |   |
 | **SPZB0001**<br> (SPZB0001) | Spirit Zigbee wireless heater thermostat (temperature, heating system control) |  ![Eurotronic_Spirit_04](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Eurotronic_Spirit_04.png) |
+|  | **Feibit**  |   |
+| **SGA01ZB**<br> (FNB56-GAS05FB1.4) | Combustible gas sensor (gas) |  ![SGMHM-I1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/SGMHM-I1.png) |
 |  | **GE**  |   |
 | **45852GE**<br> (45852) | ZigBee plug-in smart dimmer (on/off, brightness) |  ![ge_bulb](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ge_bulb.png) |
 |  | **Gledopto**  |   |
