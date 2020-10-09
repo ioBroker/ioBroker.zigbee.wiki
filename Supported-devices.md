@@ -441,6 +441,7 @@
 |  | **eWeLink**  |   |
 | **SA-003-Zigbee**<br> (SA-003-Zigbee) | Zigbee smart plug (on/off) |  ![lamp_01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lamp_01.png) |
 |  | **iCasa**  |   |
+| **ICZB-R11D**<br> (ICZB-R11D) | Zigbee AC dimmer (on/off, brightness) |  ![icasa_iczb-r11d](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/icasa_iczb-r11d.png) |
 | **ICZB-IW11D**<br> (ICZB-IW11D) | ZigBee AC dimmer (on/off, brightness) |  ![sunricher_dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sunricher_dimmer.png) |
 | **ICZB-IW11SW**<br> (ICZB-IW11SW) | Zigbee 3.0 AC switch (on/off) |  ![sunricher_dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sunricher_dimmer.png) |
 | **ICZB-B1FC60/B3FC64/B2FC95/B2FC125**<br> (ICZB-FC) | Zigbee 3.0 Filament Lamp 60/64/95/125 mm, 806 lumen, dimmable, clear (on/off, brightness, color temperature) |  ![philips_hue_lwv001](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lwv001.png) |
