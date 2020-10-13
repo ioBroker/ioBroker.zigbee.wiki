@@ -85,7 +85,7 @@
 | **HS3SA**<br> (SmokeSensor-N, SmokeSensor-EF-3.0) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 | **HS1SA**<br> (SMOK_V16, b5db59bfd81e4f1f95dc57fdbba17931, 98293058552c49f38ad0748541ee96ba, SMOK_YDLV10, SmokeSensor-EM, FB56-SMF02HM1.4, SmokeSensor-N-3.0) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 | **HS1CA-E**<br> (COSensor-EM, COSensor-N) | Smart carbon monoxide sensor (carbon monoxide) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
-| **HS2SK**<br> (SmartPlug, SmartPlug-N) | Smart metering plug (on/off, power measurement) |  ![hs2sk](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs2sk.png) |
+| **HS2SK**<br> (SmartPlug) | Smart metering plug (on/off, power measurement) |  ![hs2sk](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs2sk.png) |
 | **HS2WD-E**<br> (WarningDevice, WarningDevice-EF-3.0, SRHMP-I1) | Smart siren (warning) |  ![heiman_HS2WD_E](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/heiman_HS2WD_E.png) |
 | **SGMHM-I1**<br> (SGMHM-I1) | Combustible gas sensor (gas) |  ![SGMHM-I1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/SGMHM-I1.png) |
 |  | **HORNBACH**  |   |
@@ -118,7 +118,7 @@
 | **L1528**<br> (FLOALT panel WS 30x90) | FLOALT LED light panel, dimmable, white spectrum (30x90 cm) (on/off, brightness, color temperature) |  ![FLOALT.panel.WS](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/FLOALT.panel.WS.png) |
 | **T1828**<br> (GUNNARP panel round) | GUNNARP panel round (on/off, brightness, color temperature) |  ![gunnarp_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gunnarp_panel.png) |
 | **E1603/E1702**<br> (TRADFRI control outlet) | TRADFRI control outlet (on/off) |  ![ikea_control_outlet](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_control_outlet.png) |
-| **ICTC-G-1**<br> (TRADFRI wireless dimmer) | TRADFRI wireless dimmer (brightness [0-255] (quick rotate for instant 0/255), action) |  ![ikea_wireless_dimmer1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_wireless_dimmer1.png) |
+| **ICTC-G-1**<br> (TRADFRI wireless dimmer) | TRADFRI wireless dimmer (action) |  ![ikea_wireless_dimmer1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_wireless_dimmer1.png) |
 | **E1524/E1810**<br> (TRADFRI remote control) | TRADFRI remote control (toggle, arrow left/right click/hold/release, brightness up/down click/hold/release) |  ![ikea_remote_control1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_remote_control1.png) |
 | **E1743**<br> (TRADFRI on/off switch) | TRADFRI ON/OFF switch (on, off, brightness up/down/stop) |  ![ikea_on-off-switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_on-off-switch.png) |
 | **E1746**<br> (TRADFRI signal repeater) | TRADFRI signal repeater (linkquality) |  ![ikea_repeater](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ikea_repeater.png) |
