@@ -3,7 +3,7 @@
 |  Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 |  | **AduroSmart**  |   |
-| **81809/81813**<br> (ZLL-ExtendedColo) | ERIA colors and white shades smart light bulb A19/BR30 (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
+| **81809/81813**<br> (ZLL-ExtendedColo, ZLL-ExtendedColor) | ERIA colors and white shades smart light bulb A19/BR30 (on/off, brightness, color temperature, color xy) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
 |  | **Airam**  |   |
 | **4713407**<br> (ZBT-DimmableLight) | LED OP A60 ZB 9W/827 E27 (on/off, brightness) |  ![zbt_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zbt_e27_rgbw.png) |
 |  | **Belkin**  |   |
@@ -18,7 +18,7 @@
 |  | **Blaupunkt**  |   |
 | **SCM-S1**<br> (SCM-2_00.00.03.15, SCM-R_00.00.03.15TC, SCM_00.00.03.14TC, SCM_00.00.03.05TC) | Roller shutter (open/close) |  ![Ikea_fyrtur](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Ikea_fyrtur.png) |
 |  | **BlitzWolf**  |   |
-| **BW-IS2**<br> (RH3001) | Rechargeable Zigbee contact sensor (contact) |  ![blitzwolf_magnet](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/blitzwolf_magnet.png) |
+| **BW-IS2**<br> (RH3001) | undefined (contact) |  ![blitzwolf_magnet](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/blitzwolf_magnet.png) |
 | **BW-IS3**<br> (5j6ifxj) | Rechargeable Zigbee PIR motion sensor (occupancy) |  ![BW-IS3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/BW-IS3.png) |
 |  | **Busch-Jaeger**  |   |
 | **6735/6736/6737**<br> (RM01, RB01) | Zigbee Light Link power supply/relay/dimmer (on/off and level control for 6715) |  ![gira_4_buttons](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gira_4_buttons.png) |
@@ -89,6 +89,7 @@
 | **HS2WD-E**<br> (WarningDevice, WarningDevice-EF-3.0, SRHMP-I1) | Smart siren (warning) |  ![heiman_HS2WD_E](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/heiman_HS2WD_E.png) |
 | **SGMHM-I1**<br> (SGMHM-I1) | Combustible gas sensor (gas) |  ![SGMHM-I1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/SGMHM-I1.png) |
 |  | **HORNBACH**  |   |
+| **10011722**<br> (VIYU-C35-470-CCT-10011722) | FLAIR Viyu Smarte LED candle E14 (on/off, brightness, color temperature) |  ![flair_viyu_e14_candle](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flair_viyu_e14_candle.png) |
 | **10011725**<br> (VIYU-A60-806-RGBW-10011725) | FLAIR Viyu Smarte LED bulb RGB E27 (on/off, brightness, color temperature, color xy) |  ![flair_viyu_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flair_viyu_e27_rgbw.png) |
 |  | **Hive**  |   |
 | **HALIGHTDIMWWE27**<br> (FWBulb01) | Active smart bulb white LED (E27) (on/off, brightness) |  ![hive](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hive.png) |
@@ -173,7 +174,7 @@
 | **OSL 130 C**<br> (OSL 130 C) | Outdoor smart spot colour, 230lm/spot, RGBW (on/off, brightness, color temperature, color xy) |  ![innr_osl130c](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_osl130c.png) |
 | **FL 140 C**<br> (FL 140 C) | Color Flex LED strip 4m 1200lm (on/off, brightness, color temperature, color xy) |  ![innr_flex_FL140C](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/innr_flex_FL140C.png) |
 |  | **Insta**  |   |
-| **InstaRemote**<br> ( Remote) | ZigBee Light Link wall transmitter (action) |  ![gira_4_buttons](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gira_4_buttons.png) |
+| **InstaRemote**<br> ( Remote) | ZigBee Light Link wall/handheld transmitter (action) |  ![gira_4_buttons](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gira_4_buttons.png) |
 |  | **JIAWEN**  |   |
 | **K2RGBW01**<br> (FB56-ZCW08KU1.1, FB56-ZCW08KU1.0) | Wireless Bulb E27 9W RGBW (on/off, brightness, color temperature, color xy) |  ![jiawen](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/jiawen.png) |
 |  | **Konke**  |   |
@@ -314,8 +315,8 @@
 | **4096730U7**<br> (LTC011) | Hue Cher ceiling light (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_ltc015](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ltc015.png) |
 | **4080248P9**<br> (4080248P9) | Hue Signe floor light (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_signe_floor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_signe_floor.png) |
 | **4080148P9**<br> (4080148P9) | Hue Signe table light (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_signe_table](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_signe_table.png) |
-| **5062231P7**<br> (5062231P7) | Hue white and color ambience Argenta spot (2 spots) (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_argenta_2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_argenta_2.png) |
-| **5062431P7**<br> (5062431P7) | Hue white and color ambience Argenta spot (4 spots) (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_argenta_4](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_argenta_4.png) |
+| **5062231P7**<br> (5062231P7) | Hue white and color ambience Argenta spot white (2 spots) (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_argenta_2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_argenta_2.png) |
+| **5062431P7**<br> (5062431P7) | Hue white and color ambience Argenta spot white (4 spots) (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_argenta_4](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_argenta_4.png) |
 | **3216231P5**<br> (LTC014) | Hue white ambiance Aurelle rectangle panel light (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_ltc014](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ltc014.png) |
 | **4034031P7**<br> (LTC002) | Hue Fair (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_ltc002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_ltc002.png) |
 | **915005733701**<br> (LCT024, 440400982841) | Hue White and color ambiance Play Lightbar (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lightbar](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lightbar.png) |
@@ -388,10 +389,12 @@
 | **gq8b1uv**<br> (gq8b1uv) | Zigbee smart dimmer (on/off, brightness) |  ![gq8b1uv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gq8b1uv.png) |
 | **RH3040**<br> (RH3040) | PIR sensor (occupancy) |  ![tuya_pir](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_pir.png) |
 | **TS0215A**<br> (TS0215A) | SOS button (action) |  ![TS0215A](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0215A.png) |
-| **TS0601_curtain**<br> (owvfni3 , owvfni3, aabybja, u1rkty3) | Curtain motor (open, close, stop, position) |  ![owvfni3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/owvfni3.png) |
+| **TS0601_curtain**<br> (owvfni3 , owvfni3, u1rkty3, aabybja) | Curtain motor (open, close, stop, position) |  ![owvfni3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/owvfni3.png) |
 | **TS0121_plug**<br> (TS0121) | 10A UK or 16A EU smart plug (on/off, power measurements) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **TS0601_thermostat**<br> (kud7u2l) | Radiator valve with thermostat (thermostat, temperature) |  ![moes_trv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_trv.png) |
+| **TS0216**<br> (TS0216) | Sound and flash siren (alarm) |  ![TS0216](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0216.png) |
 | **TS0002**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
+| **HY08WE**<br> (HY08WE) | Wall-mount thermostat (thermostat, temperature) |  ![HY08WE](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/HY08WE.png) |
 |  | **Tuya**  |   |
 | **TS0207_repeater**<br> (TS0207_repeater) | Repeater (linkquality) |  ![tuya_rb280](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_rb280.png) |
 |  | **Xiaomi**  |   |
