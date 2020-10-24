@@ -391,6 +391,7 @@
 | **TS0215A**<br> (TS0215A) | SOS button (action) |  ![TS0215A](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0215A.png) |
 | **TS0601_curtain**<br> (owvfni3 , owvfni3, u1rkty3, aabybja) | Curtain motor (open, close, stop, position) |  ![owvfni3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/owvfni3.png) |
 | **TS0121_plug**<br> (TS0121) | 10A UK or 16A EU smart plug (on/off, power measurements) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
+| **TS0121_switch**<br> (TS0121_switch) | Smart light switch module (1 gang) (on/off) |  ![TS0121_switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0121_switch.png) |
 | **TS0601_thermostat**<br> (kud7u2l) | Radiator valve with thermostat (thermostat, temperature) |  ![moes_trv](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/moes_trv.png) |
 | **TS0216**<br> (TS0216) | Sound and flash siren (alarm) |  ![TS0216](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0216.png) |
 | **TS0002**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
