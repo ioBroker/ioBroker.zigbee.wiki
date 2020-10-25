@@ -271,6 +271,7 @@
 | **NLG-RGBW light**<br> (NLG-RGBW light) | Various RGBW lights (e.g. 100.111.57) (on/off, brightness, color temperature, color xy) |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
 |  | **Paulmann**  |   |
 | **500.48**<br> (500.48) | SmartHome Zigbee YourLED dim/switch controller max. 60 W (on/off, brightness) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
+| **500.47**<br> (500.47) | SmartHome Zigbee MaxLED RGBW controller max. 72W 24V DC (on/off, brightness, color temperature, color xy) |  ![paulmann_rgbw_globe](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_globe.png) |
 | **50049**<br> (RGBW light, 500.49) | SmartHome Yourled RGB Controller (on/off, brightness, color temperature, color xy) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
 | **50064**<br> (CCT light) | SmartHome led spot (on/off, brightness, color temperature) |  ![paulmann_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_spot.png) |
 | **371000001**<br> (371000001) | SmartHome led spot tuneable white (on/off, brightness, color temperature) |  ![paulmann_spot](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_spot.png) |
@@ -282,6 +283,8 @@
 |  | **Philips**  |   |
 | **8718699693985**<br> (ROM001) | Hue smart button (action) |  ![hue-smart-button](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue-smart-button.png) |
 | **8718699688882**<br> (LWO001) | Hue white Filament bulb G93 E27 bluetooth (on/off, brightness, power-on behavior) |  ![philips_hue_lwo001](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lwo001.png) |
+| **8718696170625**<br> (1744530P7, 1744630P7, 1744430P7, 1744730P7) | Hue Fuzo outdoor wall light (on/off, brightness, power-on behavior) |  ![philips_hue_fuzo](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_fuzo.png) |
+| **17435/30/P7**<br> (1743530P7, 1743530V7) | Hue Discover white and color ambiance flood light (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_discover](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_discover.png) |
 | **9290020399**<br> (LWE002) | Hue white E14 (on/off, brightness, power-on behavior) |  ![philips_hue_e14_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_e14_ambiance.png) |
 | **9290012573A**<br> (LCT001, LCT007, LCT010, LCT012, LCT014, LCT015, LCT016, LCT021) | Hue white and color ambiance E26/E27/E14 (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_color](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_color.png) |
 | **4090331P9**<br> (LCP001, LCP002, 4090331P9_01, 4090331P9_02) | Hue Ensis (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_ensis](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_ensis.png) |
@@ -363,6 +366,7 @@
 | **STS-IRM-251**<br> (motionv5) | Motion sensor (2017 model) (occupancy and temperature) |  ![smartthings_motion](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smartthings_motion.png) |
 |  | **Sunricher**  |   |
 | **ZG9101SAC-HP**<br> (ZG9101SAC-HP) | ZigBee AC phase-cut dimmer (on/off, brightness) |  ![sunricher_dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sunricher_dimmer.png) |
+| **ZG9101SAC-HP-Switch**<br> (ON/OFF, ZIGBEE-SWITCH) | Zigbee AC in wall switch (on/off) |  ![sunricher_dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sunricher_dimmer.png) |
 |  | **Sylvania**  |   |
 | **73742**<br> (LIGHTIFY RT Tunable White) | LIGHTIFY LED adjustable white RT 5/6 (on/off, brightness, color temperature) |  ![sylvania_rt](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sylvania_rt.png) |
 | **73740**<br> (LIGHTIFY BR Tunable White) | LIGHTIFY LED adjustable white BR30 (on/off, brightness, color temperature) |  ![sylvania_br](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sylvania_br.png) |
