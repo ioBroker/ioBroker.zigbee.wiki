@@ -306,6 +306,7 @@
 | **4023330P7**<br> (LTP002) | Hue white ambiance suspension Amaze (on/off, brightness, color temperature, power-on behavior) |  ![philips_amaze](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_amaze.png) |
 | **3261331P7**<br> (LTC003) | Hue white ambiance Still (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_still_ceiling](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_still_ceiling.png) |
 | **9290022169**<br> (LTA001) | Hue white ambiance E27 with Bluetooth (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_e27_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_e27_ambiance.png) |
+| **9290023349**<br> (LWA009) | Hue white A67 bulb E26 with Bluetooth (1600 Lumen) (on/off, brightness, power-on behavior) |  ![philips_hue_e27_ambiance](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_e27_ambiance.png) |
 | **9290022166**<br> (LCA001, LCA002, LCA003) | Hue white and color ambiance E26/E27 (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_color](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_color.png) |
 | **8718696167991**<br> (LCF002) | Hue Calla outdoor (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_calla_out](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_calla_out.png) |
 | **9290002579A**<br> (LCT002, LCT011) | Hue white and color ambiance BR30 (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lct002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lct002.png) |
@@ -350,6 +351,8 @@
 | **SNZB-03**<br> (MS01, MSO1) | Motion sensor (occupancy) |  ![ewelink_MS01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_MS01.png) |
 |  | **Samotech**  |   |
 | **SM309**<br> (SM309) | ZigBee dimmer 400W (on/off, brightness) |  ![sm309](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sm309.png) |
+|  | **Schwaiger**  |   |
+| **ZHS-15**<br> (SPW35Z-D0) | Power socket on/off with power consumption monitoring (on/off, power measurement) |  ![ZHS15](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ZHS15.png) |
 |  | **Sengled**  |   |
 | **E11-G13**<br> (E11-G13) | Element Classic (A19) (on/off, brightness) |  ![sengled](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sengled.png) |
 |  | **Shenzhen Homa**  |   |
