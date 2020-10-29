@@ -302,6 +302,7 @@
 | **8718699703424**<br> (LCL001) | Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **433714**<br> (LWB004) | Hue Lux A19 bulb E27 (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
 | **9290011370**<br> (LWB006, LWB014) | Hue white A60 bulb E27 (on/off, brightness, power-on behavior) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
+| **17436/30/P7**<br> (1743630P7, 1743630V7) | Hue Welcome white flood light (on/off, brightness, power-on behavior) |  ![philips_1743x_30_P7](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_1743x_30_P7.png) |
 | **8718699673147**<br> (LWA001) | Hue white A60 bulb E27 bluetooth (on/off, brightness, power-on behavior) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
 | **4023330P7**<br> (LTP002) | Hue white ambiance suspension Amaze (on/off, brightness, color temperature, power-on behavior) |  ![philips_amaze](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_amaze.png) |
 | **3261331P7**<br> (LTC003) | Hue white ambiance Still (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_still_ceiling](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_still_ceiling.png) |
@@ -389,6 +390,7 @@
 | **ZWLD-100**<br> (WATER_TPV14) | Water leakage detector (water leak) |  ![ZWLD-100](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ZWLD-100.png) |
 | **ZYCT-202**<br> ( , ZLL-NonColorController) | Remote control (on, off, stop, up-press, down-press) |  ![gibtmichnochnicht](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/gibtmichnochnicht.png) |
 |  | **TuYa**  |   |
+| **TYZS1L**<br> (TS0503A) | Led strip controller HSB (on/off, color (hue/saturation)) |  ![tuya_tyzs1l](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_tyzs1l.png) |
 | **TT001ZAV20**<br> (RH3052) | Temperature & humidity sensor (temperature and humidity) |  ![tuya_RH3052](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_RH3052.png) |
 | **TS0201**<br> (TS0201) | Temperature & humidity sensor with display (temperature and humidity) |  ![tuya_TS0201](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_TS0201.png) |
 | **TS0011**<br> (TS0011) | Smart light switch - 1 gang without neutral wire (on/off) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_1.png) |
