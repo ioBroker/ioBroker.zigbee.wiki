@@ -205,6 +205,7 @@
 | **X713A**<br> (X713A) | 3 gang switch (on/off) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_3.png) |
 | **4000116784070**<br> (Plug_01) | Smart plug EU (on/off) |  ![lonsonho_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lonsonho_plug.png) |
 | **TS0041**<br> (TS0041) | undefined (action) |  ![smart9_s9tszgb-1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart9_s9tszgb-1.png) |
+| **TS0042**<br> (TS0042) | undefined (action) |  ![tuya_TS0042](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_TS0042.png) |
 | **TS0043**<br> (TS0043) | undefined (action) |  ![smart9_ts0043](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smart9_ts0043.png) |
 |  | **Moes**  |   |
 | **BHT-002-GCLZB**<br> (BHT-002-GCLZB) | Moes BHT series Thermostat (thermostat, temperature) |  ![Moes_Wall_Thermostat](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/Moes_Wall_Thermostat.png) |
