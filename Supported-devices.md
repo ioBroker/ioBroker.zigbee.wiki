@@ -298,7 +298,7 @@
 | **7602031P7**<br> (LCT026) | Hue Go with Bluetooth (on/off, brightness, color temperature, color xy, power-on behavior) |  ![hue_go](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hue_go.png) |
 | **7299355PH**<br> (LST001) | Hue white and color ambiance LightStrip (on/off, brightness, color xy, power-on behavior) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **915005106701**<br> (LST002) | Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
-| **9290018187B**<br> (LST003, LST004) | Hue white and color ambiance LightStrip Outdoor (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
+| **9290018187B**<br> (LST003, LST004) | Hue white and color ambiance LightStrip outdoor (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **8718699703424**<br> (LCL001) | Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_lst002.png) |
 | **433714**<br> (LWB004) | Hue Lux A19 bulb E27 (on/off, brightness, color temperature, power-on behavior) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
 | **9290011370**<br> (LWB006, LWB014) | Hue white A60 bulb E27 (on/off, brightness, power-on behavior) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_white.png) |
@@ -406,6 +406,7 @@
 | **TS0216**<br> (TS0216) | Sound and flash siren (alarm) |  ![TS0216](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS0216.png) |
 | **TS0002**<br> (TS0002) | 2 gang switch (on/off) |  ![zemismart_sw2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/zemismart_sw2.png) |
 | **HY08WE**<br> (HY08WE) | Wall-mount thermostat (thermostat, temperature) |  ![HY08WE](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/HY08WE.png) |
+| **TS011F**<br> (TS011F) | Socket module (on/off) |  ![TS011F](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/TS011F.png) |
 |  | **Tuya**  |   |
 | **TS0207_repeater**<br> (TS0207_repeater) | Repeater (linkquality) |  ![tuya_rb280](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_rb280.png) |
 |  | **Xiaomi**  |   |
