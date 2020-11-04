@@ -195,6 +195,8 @@
 | **MCLH-08**<br> (VOC_Sensor) | Air sensor (voc, eco2, temperature, humidity) |  ![lifecontrol_air-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_air-sensor.png) |
 | **MCLH-05**<br> (Motion_Sensor) | Motion sensor (occupancy) |  ![lifecontrol_motion-sensor](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_motion-sensor.png) |
 | **MCLH-03**<br> (RICI01) | Power plug (on/off, power measurement) |  ![lifecontrol_plug](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lifecontrol_plug.png) |
+|  | **Linkind**  |   |
+| **ZS232000178**<br> (ZBT-DIMSwitch-D0001) | 1-key remote control (action) |  ![ZS232000178](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ZS232000178.png) |
 |  | **Livolo**  |   |
 | **TI0001**<br> (TI0001          ) | Zigbee switch (1 and 2 gang) [work in progress](https://github.com/Koenkk/zigbee2mqtt/issues/592) (on/off) |  ![livolo](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/livolo.png) |
 | **TI0001-switch**<br> (TI0001-switch) | New Zigbee Switch [work in progress](https://github.com/Koenkk/zigbee2mqtt/issues/3560) (on/off) |  ![livolo_switch_1g](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/livolo_switch_1g.png) |
