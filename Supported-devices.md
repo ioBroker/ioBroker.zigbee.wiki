@@ -88,6 +88,7 @@
 | **HS2SK**<br> (SmartPlug) | Smart metering plug (on/off, power measurement) |  ![hs2sk](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs2sk.png) |
 | **HS2WD-E**<br> (WarningDevice, WarningDevice-EF-3.0, SRHMP-I1) | Smart siren (warning) |  ![heiman_HS2WD_E](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/heiman_HS2WD_E.png) |
 | **SGMHM-I1**<br> (SGMHM-I1) | Combustible gas sensor (gas) |  ![SGMHM-I1](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/SGMHM-I1.png) |
+| **HS1-WL-E**<br> (WaterSensor-EM) | Water leakage sensor (water leak) |  ![HS1-WL-E](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/HS1-WL-E.png) |
 |  | **HORNBACH**  |   |
 | **10011722**<br> (VIYU-C35-470-CCT-10011722) | FLAIR Viyu Smarte LED candle E14 (on/off, brightness, color temperature) |  ![flair_viyu_e14_candle](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flair_viyu_e14_candle.png) |
 | **10011725**<br> (VIYU-A60-806-RGBW-10011725) | FLAIR Viyu Smarte LED bulb RGB E27 (on/off, brightness, color temperature, color xy) |  ![flair_viyu_e27_rgbw](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/flair_viyu_e27_rgbw.png) |
