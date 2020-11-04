@@ -83,7 +83,7 @@
 | **GreenPower_On_Off_Switch**<br> (GreenPower_2) | On/off switch (action) |  ![ctrl_neutral2](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ctrl_neutral2.png) |
 |  | **HEIMAN**  |   |
 | **HS3SA**<br> (SmokeSensor-N, SmokeSensor-EF-3.0) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
-| **HS1SA**<br> (SMOK_V16, b5db59bfd81e4f1f95dc57fdbba17931, 98293058552c49f38ad0748541ee96ba, SMOK_YDLV10, SmokeSensor-EM, FB56-SMF02HM1.4, SmokeSensor-N-3.0) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
+| **HS1SA**<br> (SMOK_V16, SMOK_V15, b5db59bfd81e4f1f95dc57fdbba17931, 98293058552c49f38ad0748541ee96ba, SMOK_YDLV10, SmokeSensor-EM, FB56-SMF02HM1.4, SmokeSensor-N-3.0) | Smoke detector (smoke) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 | **HS1CA-E**<br> (COSensor-EM, COSensor-N) | Smart carbon monoxide sensor (carbon monoxide) |  ![hs1sa](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs1sa.png) |
 | **HS2SK**<br> (SmartPlug) | Smart metering plug (on/off, power measurement) |  ![hs2sk](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/hs2sk.png) |
 | **HS2WD-E**<br> (WarningDevice, WarningDevice-EF-3.0, SRHMP-I1) | Smart siren (warning) |  ![heiman_HS2WD_E](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/heiman_HS2WD_E.png) |
