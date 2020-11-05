@@ -273,6 +273,7 @@
 | **NLG-TW light**<br> (Neuhaus NLG-TW light, NLG-TW light) | Various tunable white lights (e.g. 8195-55) (on/off, brightness, color temperature) |  ![q-inigo_led_ceiling_light](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-inigo_led_ceiling_light.png) |
 | **NLG-CCT light**<br> (NLG-CCT light) | Various color temperature lights (e.g. 100.424.11) (on/off, brightness, color temperature) |  ![q-inigo_led_ceiling_light](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-inigo_led_ceiling_light.png) |
 | **NLG-RGBW light**<br> (NLG-RGBW light) | Various RGBW lights (e.g. 100.111.57) (on/off, brightness, color temperature, color xy) |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
+| **NLG-RGB-TW light**<br> (NLG-RGB-TW light) | Various RGB + tunable white lights (e.g. 100.470.92) (on/off, brightness, color temperature, color xy) |  ![q-flag_led_panel](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/q-flag_led_panel.png) |
 |  | **Paulmann**  |   |
 | **500.48**<br> (500.48) | SmartHome Zigbee YourLED dim/switch controller max. 60 W (on/off, brightness) |  ![paulmann_rgbw_controller](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_controller.png) |
 | **500.47**<br> (500.47) | SmartHome Zigbee MaxLED RGBW controller max. 72W 24V DC (on/off, brightness, color temperature, color xy) |  ![paulmann_rgbw_globe](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/paulmann_rgbw_globe.png) |
@@ -348,6 +349,7 @@
 | **1746130P7**<br> (1746130P7) | Hue Attract (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_1746130P7](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_1746130P7.png) |
 |  | **ROBB**  |   |
 | **ROB_200-010-0**<br> (Motor Controller, ROB_200-010-0) | Zigbee curtain motor controller (open, close, stop, position) |  ![sunricher_dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sunricher_dimmer.png) |
+| **ROB_200-007-0**<br> (ZG2833K8_EU05) | Zigbee 8 button wall switch (action) |  ![iczb_kpd14s](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/iczb_kpd14s.png) |
 |  | **SONOFF**  |   |
 | **BASICZBR3**<br> (BASICZBR3) | Zigbee smart switch (on/off) |  ![basiczbr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/basiczbr3.png) |
 | **SNZB-04**<br> (DS01) | Contact sensor (contact) |  ![ewelink_DS01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_DS01.png) |
@@ -453,6 +455,7 @@
 | **GZCGQ01LM**<br> (lumi.sen_ill.mgl01) | MiJia light intensity sensor (illuminance) |  ![lumi_sen_ill_mgl01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/lumi_sen_ill_mgl01.png) |
 |  | **YSRSAI**  |   |
 | **ZB-CT01**<br> (ZB-CT01) | Zigbee LED controller (WW/CW) (on/off, brightness, color temperature, color xy) |  ![smarthomepty_remote](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/smarthomepty_remote.png) |
+| **YSR-MINI-01**<br> (ZB-CL01, ZB-CL03, FB56-ZCW20FB1.2) | Zigbee LED controller (RGB+CCT) (on/off, brightness, color temperature, color xy) |  ![nue_hgzb-02a](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/nue_hgzb-02a.png) |
 |  | **Zemismart**  |   |
 | **ZM-L03E-Z**<br> (TS0003) | Smart light switch - 3 gang with neutral wire (on/off) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/tuya_switch_3.png) |
 |  | **eCozy**  |   |
