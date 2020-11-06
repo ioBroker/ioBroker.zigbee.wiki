@@ -350,7 +350,7 @@
 | **1746130P7**<br> (1746130P7) | Hue Attract (on/off, brightness, color temperature, color xy, power-on behavior) |  ![philips_hue_1746130P7](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/philips_hue_1746130P7.png) |
 |  | **ROBB**  |   |
 | **ROB_200-010-0**<br> (Motor Controller, ROB_200-010-0) | Zigbee curtain motor controller (open, close, stop, position) |  ![sunricher_dimmer](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/sunricher_dimmer.png) |
-| **ROB_200-007-0**<br> (ZG2833K8_EU05) | Zigbee 8 button wall switch (action) |  ![iczb_kpd14s](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/iczb_kpd14s.png) |
+| **ROB_200-007-0**<br> (ZG2833K8_EU05) | Zigbee 8 button wall switch (action) |  ![rob_200_4switch](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/rob_200_4switch.png) |
 |  | **SONOFF**  |   |
 | **BASICZBR3**<br> (BASICZBR3) | Zigbee smart switch (on/off) |  ![basiczbr3](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/basiczbr3.png) |
 | **SNZB-04**<br> (DS01) | Contact sensor (contact) |  ![ewelink_DS01](https://github.com/ioBroker/ioBroker.zigbee/blob/master/admin/img/ewelink_DS01.png) |
