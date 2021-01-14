@@ -3,10 +3,10 @@
 With the recent updates in the zigbee-herdsman-converters project, the converters have learned a new trick - exposes.
 
 ## What are exposes and why are they good for us
-through exposes the converters can tell a client (i.e. the iobroker.zigbee adapter) which functionalities a device can offer. This definition includes additional data which enables the client to set up its own actions automatically based on the provided information. This means that a device which is _exposing_ all its functions can be supported by the zigbee adapter with no code change in the adapter itself.
+Using exposes the converters can tell a client (i.e. the iobroker.zigbee adapter) which functionalities a device can offer. This definition includes additional data which enables the client to set up its own actions automatically based on the provided information. This means that a device which is _exposing_ all its functions can be supported by the zigbee adapter with no code change in the adapter itself.
 
 ## How are they defined
-The definitions for each device in the zigbee-herdsman-converters are placed in the file devices.js. 
+The definitions for each device in the zigbee-herdsman-converters are placed device description contained in the file devices.js. 
 
 ```
     {
@@ -28,14 +28,26 @@ The code above describes a specific Curtain/blind switch. The hardware is identi
 
 _model_, _vendor_ and _description_ are made available to the client for information.
 
-_fromZigbee_ and _toZigbee contain references to the converters used to convert zigbee datagrams into standard Key/Value pairs for or vice versa for further processing. Without these converters, the zigbee adapter cannot communicate with the device outside the developer tab.
+_fromZigbee_ and _toZigbee_ contain references to the converters used to convert zigbee datagrams into standard Key/Value pairs for or vice versa for further processing. Without these converters, the zigbee adapter cannot communicate with the device outside the developer tab.
 
 _exposes_ is what this page is about.
 
-**Note**: Some devices, especially lights and lamps will lack _fromZigbee_, _toZigbee_ and _exposes_ definitions. Instead, they feature a single _extends_ entry. In this case, the extended entry already provides fitting converters and exposes for the device. When implementing a light device in the zigbee-herdsman-converters, extending a well defined preset is preferred over copying entries.
+**Note**: Some devices, especially lights and lamps will lack _fromZigbee_, _toZigbee_ and _exposes_ definitions. Instead, they feature a single _extends_ entry. In this case, the extended entry already provides fitting converters and exposes for the device. When implementing a light device in the zigbee-herdsman-converters, extending a preset is preferred over copying entries.
 
-The exposes reference to a number of functions defined in the file lib/exposes.
+The exposes reference to a number of functions defined in the file lib/exposes. There are a number of "generic" expose types (binary,  composite,  enum, numeric, text), a number of complex types (climate, cover, light, switch) as well as a large number of detailed presets. 
+Presets should be used rather than generic types wherever feasible. 
+Most presets only require the name of the preset (`e.conver_position()`) with no parameters, where type exposes need to be set with the correct number of parameters (`exposes.enum('backlight_mode', exposes.access.ALL, ['LOW', 'MEDIUM', 'HIGH']),`). As default, all type based exposes require as first parameter the name of the state to be exposed to the client and as second parameter the access to this state (options being exposes.access.STATE, exposes.access.SET, exposes.access.STATE_SET, expose.access.STATE_GET, expose.access.ALL). 
+Note that the type _enum_ also requires definition of the different selections. These will be made available as selections in the respective iobroker state as well. 
+Complex types require additional parameters to define the features available for this device. These need to match the options given in the expose definition and usually are defined this form: `exposes: [e.switch().withEndpoint('top'), e.switch().withEndpoint('bottom')],
+`
 
 ## How are they used
 
+The exposes define which states will be available for a device as well as details to the state including a unit, limits or selection options. The zigbee adapter generates these states automatically for any device which does not contain a local state definition. This offers the chance of supporting base functionality for a device without any device specific code changes in the zigbee adapter.
+
 ## What do i do if a device exposes a feature but no states are generated for this feature.
+
+Most exposes defined by the zigbee-herdsman-converters should automatically lead to states being generated in the zigbee adapter. In the unlikely case that no states are generated, it is advised to create an issue listing
+- which device is affected
+- the exposes from the device descriptions which do not generate states
+- expected behaviour of the device.
