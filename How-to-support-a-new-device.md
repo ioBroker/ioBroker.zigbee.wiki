@@ -42,7 +42,7 @@ The log should contain 'message received' events from the device which usually i
 At this point, you can either choose to attempt to implement the device yourself. All the necessary detail information is included in the documentation. Errors you make cannot damage anything - as a worst case, you can remove the zigbee-herdsman-converters project and reinstall the zigbee adapter to get back to the previous version. If you succeed with this, you can then commit your changes to the zigbee-herdsman-converters project.
 
 
-**Note:** The documentation on the zigbee2mqtt.io page does not explicitly explain how to handle the exposes, yet exposes will become the main characteristic through which most new devices will be handled in the zigbee adapter. Reading through the documentation on exposes is well worth the time if you intend to implement the device yourself.
+**Note:** The documentation on the zigbee2mqtt.io page does not explicitly explain how to handle the exposes, yet exposes will become the main characteristic through which most new devices will be handled in the zigbee adapter. Reading through the [documentation on exposes](https://github.com/ioBroker/ioBroker.zigbee/wiki/Exposes-for-device-integration) is well worth the time if you intend to implement the device yourself.
 
 If you choose not to do this you can post the results as details to a device support request issue. Depending on the scope of data and the type of device there is a decent chance that a developer will pick this information up and attempt to commit this to the zigbee-herdsman-converters project.
 
