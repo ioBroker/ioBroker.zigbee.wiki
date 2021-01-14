@@ -1,7 +1,3 @@
-**WIP - this page is under construction - the information is incomplete.**
-
-With the recent updates in the zigbee-herdsman-converters project, the converters have learned a new trick - exposes.
-
 ## What are exposes and why are they good for us
 Using exposes the converters can tell a client (i.e. the iobroker.zigbee adapter) which functionalities a device can offer. This definition includes additional data which enables the client to set up its own actions automatically based on the provided information. This means that a device which is _exposing_ all its functions can be supported by the zigbee adapter with no code change in the adapter itself.
 
