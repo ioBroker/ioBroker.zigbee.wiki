@@ -43,5 +43,6 @@ Go through the list below. Stop if the device is recognised and works or if the 
 - Check 2: Am i running the current Stable version or newer ? Yes => continue. No => Install current Stable version. Continue if the device is not recognised
 - Check 3: Am i running the current Latest version or newer ? Yes => continue. No => Install current Latest version. Continue if the device is not recognised
 - Check 4: Am i running the current GitHub version or newer ? Yes => continue. No => Decide: Am i willing to beta-test the GitHub version ? If not, stop here. Else install current Stable version. Continue if the device is not recognised
+- Check 5: Is the latest Herdsman Version used by the zigbee Adapter ? if not: wait. It may take a few days before the latest version is used.
 - If you reach here and the device is not recognised (does not provide any states), decide: Do i want to put work into it, follow [this document](https://github.com/ioBroker/ioBroker.zigbee/wiki/How-to-support-a-new-device). 
 - If you reach here and the device is recognised but does not work as expected, open an issue to discuss the situation.
