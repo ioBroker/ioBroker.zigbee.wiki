@@ -27,7 +27,7 @@ Once you have determined the current situation, 4 options remain:
 
 | Entry | Source | Value |
 | --- | --- | --- |
-| Device supported in zigbee2mqtt | [zigbee2mqtt](https://www.zigbee2mqtt.io/information/supported_devices.html)|
+| Device supported in zigbee2mqtt (and with that in the zigbee-herdsman-converters | [zigbee2mqtt](https://www.zigbee2mqtt.io/information/supported_devices.html)|
 | Current Stable Version | [ioBroker Website](http://download.iobroker.net/list.html) | |
 | Current Latest Version | [ioBroker Website](http://download.iobroker.net/list.html) | |
 | Current Github Version | [package.json](https://github.com/ioBroker/ioBroker.zigbee/blob/master/package.json) - version entry | |
