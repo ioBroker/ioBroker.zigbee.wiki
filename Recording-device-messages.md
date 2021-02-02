@@ -1,4 +1,4 @@
-# Recording device messages#
+# Recording device messages
 
 Due to various reasons, the ioBroker may offer states for devices which are not updated or which will not generate any response by the device itself. Debugging this behaviour usually requires access to the device. As the devices available to the developers are limited, they need to rely on assistance from device owners to obtain the required information. This page is supposed to provide a step by step description on how to record the required messages.
 
