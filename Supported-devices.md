@@ -220,9 +220,9 @@ Currently **437**(355 described in adapter) devices are supported.
 |  | **Linkind**  |   |
 | **ZS232000178**<br> (ZBT-DIMSwitch-D0001) | 1-key remote control (undefined) |  ![ZS232000178](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/ZS232000178.png) |
 |  | **Livolo**  |   |
-| **TI0001**<br> (TI0001          ) | Zigbee switch (1 and 2 gang) [work in progress](https://github.com/Koenkk/zigbee2mqtt/issues/592) (undefined) |  ![livolo](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/livolo.png) |
-| **TI0001-switch**<br> (TI0001-switch) | New Zigbee Switch [work in progress](https://github.com/Koenkk/zigbee2mqtt/issues/3560) (undefined) |  ![livolo_switch_1g](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/livolo_switch_1g.png) |
-| **TI0001-socket**<br> (TI0001-socket) | New Zigbee Socket [work in progress](https://github.com/Koenkk/zigbee2mqtt/issues/3560) (undefined) |  ![livolo_socket](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/livolo_socket.png) |
+| **TI0001**<br> (TI0001          ) | Zigbee switch (1 and 2 gang) (undefined) |  ![livolo](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/livolo.png) |
+| **TI0001-switch**<br> (TI0001-switch) | Zigbee switch 1 gang (undefined) |  ![livolo_switch_1g](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/livolo_switch_1g.png) |
+| **TI0001-socket**<br> (TI0001-socket) | Zigbee socket (undefined) |  ![livolo_socket](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/livolo_socket.png) |
 |  | **Lonsonho**  |   |
 | **X711A**<br> (X711A) | 1 gang switch (undefined) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/tuya_switch_1.png) |
 | **X712A**<br> (X712A) | 2 gang switch (undefined) |  ![tuya_switch_2](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/tuya_switch_2.png) |
@@ -313,7 +313,7 @@ Currently **437**(355 described in adapter) devices are supported.
 | **8718696170625**<br> (1744530P7, 1744630P7, 1744430P7, 1744730P7) | Hue Fuzo outdoor wall light (undefined) |  ![philips_hue_fuzo](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_fuzo.png) |
 | **17435/30/P7**<br> (1743530P7, 1743530V7) | Hue Discover white and color ambiance flood light (undefined) |  ![philips_hue_discover](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_discover.png) |
 | **9290020399**<br> (LWE002) | Hue white E14 (undefined) |  ![philips_hue_e14_ambiance](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_e14_ambiance.png) |
-| **9290012573A**<br> (LCT001, LCT007, LCT010, LCT012, LCT014, LCT015, LCT016, LCT021) | Hue white and color ambiance E26/E27/E14 (undefined) |  ![philips_hue_color_](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_color_.png) |
+| **9290012573A**<br> (LCT001, LCT007, LCT010, LCT012, LCT014, LCT015, LCT016, LCT021) | Hue white and color ambiance E26/E27/E14 (undefined) |  ![philips_hue_color](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_color.png) |
 | **4090331P9**<br> (LCP001, LCP002, 4090331P9_01, 4090331P9_02) | Hue Ensis (undefined) |  ![philips_ensis](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_ensis.png) |
 | **8718696449691**<br> (LWB010) | Hue White Single bulb B22 (undefined) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_white.png) |
 | **9290018195**<br> (LWG001) | Hue white GU10 (undefined) |  ![philips_hue_gu10_ambiance](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_gu10_ambiance.png) |
@@ -360,7 +360,7 @@ Currently **437**(355 described in adapter) devices are supported.
 | **929001953301**<br> (LTG002) | Hue white ambiance GU10 with Bluetooth (undefined) |  ![philips_hue_gu10_ambiance](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_gu10_ambiance.png) |
 | **929002375901**<br> (929002375901) | Hue Bloom with Bluetooth (White) (undefined) |  ![philips_hue_bloom](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_bloom.png) |
 | **929002376001**<br> (929002376001) | Hue Bloom with Bluetooth (Black) (undefined) |  ![philips_hue_bloom](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_bloom.png) |
-| **324131092621**<br> (RWL020, RWL021) | Hue dimmer switch (undefined) |  ![philips_hue_rwl021](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_rwl021.png) |
+| **324131092621**<br> (RWL020, RWL021, RWL022) | Hue dimmer switch (undefined) |  ![philips_hue_rwl021](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_rwl021.png) |
 | **9290012607**<br> (SML001) | Hue motion sensor (undefined) |  ![sensor_philipshue](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/sensor_philipshue.png) |
 | **9290019758**<br> (SML002) | Hue motion outdoor sensor (undefined) |  ![hue_outdoor_motion](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/hue_outdoor_motion.png) |
 | **929002240401**<br> (LOM001) | Hue smart plug - EU (undefined) |  ![philips_hue_lom001](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_lom001.png) |
@@ -426,8 +426,8 @@ Currently **437**(355 described in adapter) devices are supported.
 | **TS0207_repeater**<br> (TS0207_repeater) | Repeater (undefined) |  ![tuya_rb280](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/tuya_rb280.png) |
 | **TT001ZAV20**<br> (RH3052) | Temperature & humidity sensor (undefined) |  ![tuya_RH3052](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/tuya_RH3052.png) |
 | **TS0201**<br> (TS0201, SNTZ003) | Temperature & humidity sensor with display (undefined) |  ![tuya_TS0201](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/tuya_TS0201.png) |
-| **TS0011**<br> (TS0011) | Smart light switch - 1 gang without neutral wire (undefined) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/tuya_switch_1.png) |
-| **TS0012**<br> (TS0012) | Smart light switch - 2 gang without neutral wire (undefined) |  ![tuya_switch_2](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/tuya_switch_2.png) |
+| **TS0011**<br> (TS0011) | Smart light switch - 1 gang (undefined) |  ![tuya_switch_1](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/tuya_switch_1.png) |
+| **TS0012**<br> (TS0012) | Smart light switch - 2 gang (undefined) |  ![tuya_switch_2](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/tuya_switch_2.png) |
 | **TS0013**<br> (TS0013) | Smart light switch - 3 gang without neutral wire (undefined) |  ![tuya_switch_3](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/tuya_switch_3.png) |
 | **gq8b1uv**<br> (gq8b1uv) | Zigbee smart dimmer (undefined) |  ![gq8b1uv](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/gq8b1uv.png) |
 | **RH3040**<br> (RH3040) | PIR sensor (undefined) |  ![tuya_pir](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/tuya_pir.png) |
