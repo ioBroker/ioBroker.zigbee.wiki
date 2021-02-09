@@ -315,7 +315,7 @@ Currently **437**(355 described in adapter) devices are supported.
 | **9290020399**<br> (LWE002) | Hue white E14 (undefined) |  ![philips_hue_e14_ambiance](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_e14_ambiance.png) |
 | **9290012573A**<br> (LCT001, LCT007, LCT010, LCT012, LCT014, LCT015, LCT016, LCT021) | Hue white and color ambiance E26/E27/E14 (undefined) |  ![philips_hue_color](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_color.png) |
 | **4090331P9**<br> (LCP001, LCP002, 4090331P9_01, 4090331P9_02) | Hue Ensis (undefined) |  ![philips_ensis](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_ensis.png) |
-| **8718696449691**<br> (LWB010) | Hue White Single bulb B22 (undefined) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_white.png) |
+| **8718696449691**<br> (LWB010) | Hue White A60 Single bulb E27/B22 (undefined) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_white.png) |
 | **9290018195**<br> (LWG001) | Hue white GU10 (undefined) |  ![philips_hue_gu10_ambiance](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_gu10_ambiance.png) |
 | **LWG004**<br> (LWG004) | Hue white GU10 bluetooth (undefined) |  ![philips_hue_gu10_ambiance](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_gu10_ambiance.png) |
 | **7199960PH**<br> (LLC010) | Hue Iris (undefined) |  ![philips_hue_iris](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_iris.png) |
@@ -328,7 +328,7 @@ Currently **437**(355 described in adapter) devices are supported.
 | **9290018187B**<br> (LST003, LST004) | Hue white and color ambiance LightStrip outdoor (undefined) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_lst002.png) |
 | **8718699703424**<br> (LCL001) | Hue white and color ambiance LightStrip plus (undefined) |  ![philips_hue_lst002](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_lst002.png) |
 | **433714**<br> (LWB004) | Hue Lux A19 bulb E27 (undefined) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_white.png) |
-| **9290011370**<br> (LWB006, LWB014) | Hue white A60 bulb E27 (undefined) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_white.png) |
+| **9290011370**<br> (LWB006, LWB014) | Hue white A60 bulb E27/B22 (undefined) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_white.png) |
 | **17436/30/P7**<br> (1743630P7, 1743630V7) | Hue Welcome white flood light (undefined) |  ![philips_1743x_30_P7](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_1743x_30_P7.png) |
 | **8718699673147**<br> (LWA001) | Hue white A60 bulb E27 bluetooth (undefined) |  ![philips_hue_white](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_hue_white.png) |
 | **4023330P7**<br> (LTP002) | Hue white ambiance suspension Amaze (undefined) |  ![philips_amaze](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/philips_amaze.png) |
