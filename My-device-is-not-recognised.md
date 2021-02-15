@@ -1,7 +1,11 @@
 # How to deal with devices which are not recognised (correctly)
 
 
-You have a device which is not recognised correctly by the Adapter. At this point, you need to find answers to a few questions.
+You have a device which is not recognised correctly by the Adapter. This could mean that it generates no states at all, and a 'device not supported' error message is available in the ioBroker log file. Alternatively, the device may lack certain expected states or offer states which are not filled with values or do not generate any change at the device when changed.
+
+Basically - the device is recognised by zigbee but does not function as expected.
+
+At this point, you need to find answers to a few questions.
 
 ## Information gathering
 
