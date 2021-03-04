@@ -71,7 +71,7 @@ Currently **1290**(355 described in adapter) devices are supported.
 | **902010/24**<br> (902010/24) | Optical smoke detector (hardware version v1) (undefined) |  ![bitron_902010_24](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/bitron_902010_24.png) |
 | **902010/29**<br> (902010/29) | Zigbee outdoor siren (undefined) |  ![bitron_902010_29](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/bitron_902010_29.png) |
 | **AV2010/24A**<br> (902010/24A) | Optical smoke detector (hardware version v2) (undefined) |  ![bitron_AV2010_24A](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/bitron_AV2010_24A.png) |
-| **AV2010/22**<br> (902010/22) | Wireless motion detector (undefined) |  ![bitron_motion](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/bitron_motion.png) |
+| **AV2010/22**<br> (902010/22, IR_00.00.03.12TC) | Wireless motion detector (undefined) |  ![bitron_motion](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/bitron_motion.png) |
 | **AV2010/22A**<br> (AV2010/22A) | Wireless motion detector (undefined) |  ![bitron_motion_a](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/bitron_motion_a.png) |
 | **AV2010/34 (⭐EXP)**<br> (AV2010/34) | 4-Touch single click buttons (undefined) |  ![AV2010/34](https://www.zigbee2mqtt.io/images/devices/AV2010/34.jpg) |
 | **AV2010/26 (⭐EXP)**<br> (902010/26) | Wireless socket and brightness regulator (undefined) |  ![AV2010/26](https://www.zigbee2mqtt.io/images/devices/AV2010/26.jpg) |
@@ -499,7 +499,6 @@ Currently **1290**(355 described in adapter) devices are supported.
 | **SL 110 W**<br> (SL 110 W) | Spot Flex wide (undefined) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr1.png) |
 | **RB 245**<br> (RB 245) | E14 candle (undefined) |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr3.png) |
 | **RB 265**<br> (RB 265) | E27 bulb (undefined) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr1.png) |
-| **RF 265**<br> (RF 265) | E27 bulb filament clear (undefined) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr1.png) |
 | **RB 178 T**<br> (RB 178 T) | Smart bulb tunable white E27 (undefined) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr1.png) |
 | **RB 278 T**<br> (RB 278 T) | Smart bulb tunable white E27 (undefined) |  ![innr1](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr1.png) |
 | **RS 225**<br> (RS 225) | GU10 Spot (undefined) |  ![innr2](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr2.png) |
@@ -508,7 +507,9 @@ Currently **1290**(355 described in adapter) devices are supported.
 | **RS 229 T**<br> (RS 229 T) | GU10 spot 350 lm, dimmable, white spectrum (undefined) |  ![innr2](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr2.png) |
 | **RB 248 T**<br> (RB 248 T) | E14 candle with white spectrum (undefined) |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr3.png) |
 | **RB 148 T**<br> (RB 148 T) | E14 candle with white spectrum (undefined) |  ![innr3](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr3.png) |
+| **RF 261**<br> (RF 261) | E27 filament bulb dimmable (undefined) |  ![innr_filament1](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr_filament1.png) |
 | **RF 263**<br> (RF 263) | E27 filament bulb dimmable (undefined) |  ![innr_filament1](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr_filament1.png) |
+| **RF 265**<br> (RF 265) | E27 bulb filament clear (undefined) |  ![innr_filament1](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr_filament1.png) |
 | **SP 120**<br> (SP 120) | Smart plug (undefined) |  ![innr_plug](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr_plug.png) |
 | **SP 220**<br> (SP 220) | Smart plug (undefined) |  ![innr_plug](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr_plug.png) |
 | **SP 222**<br> (SP 222) | Smart plug (undefined) |  ![innr_plug](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/innr_plug.png) |
@@ -523,7 +524,6 @@ Currently **1290**(355 described in adapter) devices are supported.
 | **BY 178 T (⭐EXP)**<br> (BY 178 T) | Smart bulb tunable white B22 (undefined) |  ![BY 178 T](https://www.zigbee2mqtt.io/images/devices/BY 178 T.jpg) |
 | **RS 122 (⭐EXP)**<br> (RS 122) | GU10 spot (undefined) |  ![RS 122](https://www.zigbee2mqtt.io/images/devices/RS 122.jpg) |
 | **RS 226 (⭐EXP)**<br> (RS 226) | GU10 Spot (undefined) |  ![RS 226](https://www.zigbee2mqtt.io/images/devices/RS 226.jpg) |
-| **RF 261 (⭐EXP)**<br> (RF 261) | E27 filament bulb dimmable (undefined) |  ![RF 261](https://www.zigbee2mqtt.io/images/devices/RF 261.jpg) |
 | **RF 264 (⭐EXP)**<br> (RF 264) | E27 filament bulb dimmable (undefined) |  ![RF 264](https://www.zigbee2mqtt.io/images/devices/RF 264.jpg) |
 | **BY 165 (⭐EXP)**<br> (BY 165, BY 265) | B22 bulb dimmable (undefined) |  ![BY 165](https://www.zigbee2mqtt.io/images/devices/BY 165.jpg) |
 | **PL 115 (⭐EXP)**<br> (PL 115) | Puck Light (undefined) |  ![PL 115](https://www.zigbee2mqtt.io/images/devices/PL 115.jpg) |
@@ -797,7 +797,7 @@ Currently **1290**(355 described in adapter) devices are supported.
 | **R20W2Z (⭐EXP)**<br> (9ea4d5d8778d4f7089ac06a3969e784b, 83b9b27d5ffb4830bf35be5b1023623e) | In wall switch - 2 gang (undefined) |  ![R20W2Z](https://www.zigbee2mqtt.io/images/devices/R20W2Z.jpg) |
 | **SN10ZW (⭐EXP)**<br> (131c854783bc45c9b2ac58088d09571c) | Occupancy sensor (undefined) |  ![SN10ZW](https://www.zigbee2mqtt.io/images/devices/SN10ZW.jpg) |
 | **SW21 (⭐EXP)**<br> (da2edf1ded0d44e1815d06f45ce02029) | Water leakage sensor (undefined) |  ![SW21](https://www.zigbee2mqtt.io/images/devices/SW21.jpg) |
-| **SW30 (⭐EXP)**<br> (b7e305eb329f497384e966fe3fb0ac69) | Water leakage sensor (undefined) |  ![SW30](https://www.zigbee2mqtt.io/images/devices/SW30.jpg) |
+| **SW30 (⭐EXP)**<br> (b7e305eb329f497384e966fe3fb0ac69, MultIR) | Water leakage sensor (undefined) |  ![SW30](https://www.zigbee2mqtt.io/images/devices/SW30.jpg) |
 | **SE21 (⭐EXP)**<br> (72bd56c539ca4c7fba73a9be0ae0d19f) | Smart emergency button (undefined) |  ![SE21](https://www.zigbee2mqtt.io/images/devices/SE21.jpg) |
 | **AM25 (⭐EXP)**<br> (2a103244da0b406fa51410c692f79ead) | Smart blind controller (undefined) |  ![AM25](https://www.zigbee2mqtt.io/images/devices/AM25.jpg) |
 |  | **OSRAM**  |   |
