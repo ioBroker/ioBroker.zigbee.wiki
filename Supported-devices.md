@@ -985,7 +985,7 @@ Currently **1297**(355 described in adapter) devices are supported.
 | **5996511U5 (⭐EXP)**<br> (LCD001) | Hue white and color ambiance 4" retrofit recessed downlight (undefined) |  ![5996511U5](https://www.zigbee2mqtt.io/images/devices/5996511U5.jpg) |
 | **5996611U5 (⭐EXP)**<br> (LCD002) | Hue white and color ambiance 5/6" retrofit recessed downlight (undefined) |  ![5996611U5](https://www.zigbee2mqtt.io/images/devices/5996611U5.jpg) |
 | **4090130P7 (⭐EXP)**<br> (LCW001) | Hue Sana (undefined) |  ![4090130P7](https://www.zigbee2mqtt.io/images/devices/4090130P7.jpg) |
-| **4090230P9 (⭐EXP)**<br> (LCW002) | Hue Liane (undefined) |  ![4090230P9](https://www.zigbee2mqtt.io/images/devices/4090230P9.jpg) |
+| **4090230P9 (⭐EXP)**<br> (LCW002, 4090230P9) | Hue Liane (undefined) |  ![4090230P9](https://www.zigbee2mqtt.io/images/devices/4090230P9.jpg) |
 | **3261030P6 (⭐EXP)**<br> (3261030P6) | Hue Being black (undefined) |  ![3261030P6](https://www.zigbee2mqtt.io/images/devices/3261030P6.jpg) |
 | **3261031P6 (⭐EXP)**<br> (3261031P6) | Hue Being white (undefined) |  ![3261031P6](https://www.zigbee2mqtt.io/images/devices/3261031P6.jpg) |
 | **3261048P6 (⭐EXP)**<br> (3261048P6) | Hue Being aluminium (undefined) |  ![3261048P6](https://www.zigbee2mqtt.io/images/devices/3261048P6.jpg) |
