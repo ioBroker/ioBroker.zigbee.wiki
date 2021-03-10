@@ -347,7 +347,7 @@ Currently **1297**(355 described in adapter) devices are supported.
 | **SGMHM-I1**<br> (SGMHM-I1) | Combustible gas sensor (undefined) |  ![SGMHM-I1](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/SGMHM-I1.png) |
 | **HS1-WL-E**<br> (WaterSensor-EM) | Water leakage sensor (undefined) |  ![HS1-WL-E](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/img/HS1-WL-E.png) |
 | **HS1CA-M (⭐EXP)**<br> (CO_V15, CO_YDLV10, CO_V16) | Smart carbon monoxide sensor (undefined) |  ![HS1CA-M](https://www.zigbee2mqtt.io/images/devices/HS1CA-M.jpg) |
-| **HS3MS (⭐EXP)**<br> (PIRSensor-N, PIRSensor-EM, PIRSensor-EF-3.0) | Smart motion sensor (undefined) |  ![HS3MS](https://www.zigbee2mqtt.io/images/devices/HS3MS.jpg) |
+| **HS3MS (⭐EXP)**<br> (PIRSensor-N, PIRSensor-EM, PIRSensor-EF-3.0, PIR_TPV13) | Smart motion sensor (undefined) |  ![HS3MS](https://www.zigbee2mqtt.io/images/devices/HS3MS.jpg) |
 | **HS2SK_nxp (⭐EXP)**<br> (HS2SK_nxp) | Smart metering plug (undefined) |  ![HS2SK_nxp](https://www.zigbee2mqtt.io/images/devices/HS2SK_nxp.jpg) |
 | **HS3CG (⭐EXP)**<br> (GASSensor-N) | Combustible gas sensor (undefined) |  ![HS3CG](https://www.zigbee2mqtt.io/images/devices/HS3CG.jpg) |
 | **HS1CG-M (⭐EXP)**<br> (GASSensor-EN) | Combustible gas sensor (undefined) |  ![HS1CG-M](https://www.zigbee2mqtt.io/images/devices/HS1CG-M.jpg) |
