@@ -49,7 +49,8 @@ If you choose not to do this you can post the results as details to a device sup
 
 ## The device is supported by the zigbee-herdsman-project and not explicitly defined in the zigbee adapter
 
-This case is similar to the above. The key difference is presence of ``` No converter available for '_device name_' with cluster '_some cluster_' ``` messages. If these messages exist the device is sending data which the zigbee-herdsman-converters cannot or do not handle. For these messages, refer to the paragraph about handling devices which are not supported by the project, and only look to the specific messages.
+This case is similar to the above. Due to modifications to both the zigbee-herdsman-converters and the iobroker.zigbee source in early 2021, this should no longer occur for _standard_ devices. 
+The key difference is presence of ``` No converter available for '_device name_' with cluster '_some cluster_' ``` messages. If these messages exist the device is sending data which the zigbee-herdsman-converters cannot or do not handle. For these messages, refer to the paragraph about handling devices which are not supported by the project, and only look to the specific messages.
 If these messages do not appear but you are still missing states to use the device the device either needs to be defined explicitly in the zigbee adapter because it offers functions which cannot easily be handled by the "expose" mechanic, or the respective expose is not handled correctly.
 
 Both cases require a more in depth programming knowledge, so the safe bet would be to post a device support issue with the information gained from the analysis.
