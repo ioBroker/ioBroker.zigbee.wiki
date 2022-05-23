@@ -7,7 +7,7 @@ At this stage, we need to distinguish between 2 cases. Identification which of t
 New devices fall into one of two categories:
 
 ### Devices which are similar to once already implemented:
-In this case, it is worth to test if simply adding the device identifier (Zigbee Model and Hardware identifier) as fingerprint in node-modules/zigbee-herdsman-converters/devices.js. If this already succeeds, the only required remaining tasks are: Fork the zigbee-herdsman-converters project, modify the devices.js file, generate a pull request against zigbee-herdsman-converters.
+In this case, it is worth to test if simply adding the device identifier (Zigbee Model and Hardware identifier) as fingerprint in node-modules/zigbee-herdsman-converters/devices.js. (for older converters versions) or the respective manufacturer file in node-modules/zigbee-herdsman-converters/devices. If this already succeeds, the only required remaining tasks are: Fork the zigbee-herdsman-converters project, apply the above modification and generate a pull request against zigbee-herdsman-converters.
 
 ### Devices which are completely new or have no likely candidate for a copy:
 In this case it is required to follow the [documentation](https://www.zigbee2mqtt.io/how_tos/how_to_support_new_devices.html) for implementing new devices. Note that when using this documentation with ioBroker, a number of steps are required as preparation. Additionally, it is possible to perform some additional actions to speed up the process.
