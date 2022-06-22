@@ -1,4 +1,5 @@
 since adapter version 1.7.5 we have an automatism for loading missing icons.
+
 when you see in Log this message after adapter start
 ![grafik](https://user-images.githubusercontent.com/6681528/174999902-bc83514c-7633-4ff5-b0e5-35e03abfe65d.png)
 
