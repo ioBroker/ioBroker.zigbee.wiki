@@ -47,3 +47,13 @@ Most exposes defined by the zigbee-herdsman-converters should automatically lead
 - which device is affected
 - the exposes from the device descriptions which do not generate states
 - expected behaviour of the device.
+
+
+## How are they used in adapter
+![grafik](https://github.com/ioBroker/ioBroker.zigbee/assets/6681528/5a0e5f6f-4e52-40ca-b781-642130478af6)
+then look in tree for new objects
+
+clean old objects with 
+![grafik](https://github.com/ioBroker/ioBroker.zigbee/assets/6681528/6782a484-c3b8-4b07-b824-4e2bf76ba298)
+
+
