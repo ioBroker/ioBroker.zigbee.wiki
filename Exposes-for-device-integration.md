@@ -51,7 +51,7 @@ Most exposes defined by the zigbee-herdsman-converters should automatically lead
 
 ## How are they used in adapter
 ![grafik](https://github.com/ioBroker/ioBroker.zigbee/assets/6681528/5a0e5f6f-4e52-40ca-b781-642130478af6)
-then look in tree for new objects
+then look in tree for new objects.Edit your scripts to use the new objects
 
 clean old objects with 
 ![grafik](https://github.com/ioBroker/ioBroker.zigbee/assets/6681528/6782a484-c3b8-4b07-b824-4e2bf76ba298)
