@@ -1,9 +1,8 @@
-you can check the sended information from device
+you can check the communication with any device without setting the entire adapter into debug mode:
 
-add the ieee number in to zigbee.0.info.debugmessages (like a4c138af98263863)
+- add the ieee number in to zigbee.0.info.debugmessages (like a4c138af98263863 - usually, the last 8 digits are enough, but entering the full ieee ensures that just one device will match). Multiple ieee can be entered if separated by a `;`
 
-open the protokoll
- an look for ELEVATED messages. There are 4 messages:
+- open the protokol and look for ELEVATED messages. There are 4 messages:
 
 ```
 zigbee.0 | 2024-08-16 15:44:13.883 | warn | ELEVATED publishToState: value generated '102' from device xxxxxxxxxxxxxxxx for 'Link quality'
