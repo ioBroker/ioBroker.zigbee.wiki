@@ -10,9 +10,9 @@ ELEVATED I00 bis I06 (möglicherweise) signalisieren Ereignisse, die generiert w
 
 Beispiel:
 ```
-2025-02-26 14:44:57.896  - �[33mwarn�[39m: zigbee.0 (1289) ELEVATED I00: Zigbee Event of Type commandMove from device "0x28dba7fffe85ca78", incoming event: {"type":"commandMove","device":"0x28dba7fffe85ca78","endpoint":1,"data":{"movemode":1,"rate":255},"linkquality":168,"groupID":0,"cluster":"genLevelCtrl"}`
-`2025-02-26 14:44:57.901  - �[33mwarn�[39m: zigbee.0 (1289) ELEVATED I01: message received '{"linkquality":168}' from device 28dba7fffe85ca78 type 'E2123'`
-`2025-02-26 14:44:57.902  - �[33mwarn�[39m: zigbee.0 (1289) ELEVATED I02: value generated '168' from device 28dba7fffe85ca78 for 'Link quality'
+2025-02-26 14:44:57.896  - �[33mwarn�[39m: zigbee.0 (1289) ELEVATED I00: Zigbee Event of Type commandMove from device "0x28dba7fffe85ca78", incoming event: {"type":"commandMove","device":"0x28dba7fffe85ca78","endpoint":1,"data":{"movemode":1,"rate":255},"linkquality":168,"groupID":0,"cluster":"genLevelCtrl"}
+2025-02-26 14:44:57.901  - �[33mwarn�[39m: zigbee.0 (1289) ELEVATED I01: message received '{"linkquality":168}' from device 28dba7fffe85ca78 type 'E2123'
+2025-02-26 14:44:57.902  - �[33mwarn�[39m: zigbee.0 (1289) ELEVATED I02: value generated '168' from device 28dba7fffe85ca78 for 'Link quality'
 ```
 
 - I00: Eingehende Nachricht vom Gerät, incl. Cluster und Payload für den Konverter
