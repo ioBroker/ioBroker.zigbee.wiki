@@ -13,8 +13,6 @@ Die Gerätedefinition im Zigbee-Adapter definiert die Zustände, die ein Gerät 
 
 ## Beispielcode
 
-## Example code
-
 devices.js:
 
 ```
