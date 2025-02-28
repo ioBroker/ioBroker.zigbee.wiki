@@ -1,4 +1,4 @@
-### So reparieren Sie die Gerätedefinition, um die alten Gerätezustände von vor V2.0.1 beizubehalten
+# So reparieren Sie die Gerätedefinition, um die alten Gerätezustände von vor V2.0.1 beizubehalten
 
 ## Kontext
 
