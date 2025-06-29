@@ -31,8 +31,8 @@ Example:
 2025-02-26 21:10:34.171  - warn: zigbee.2 (1149) ELEVATED O05: convert result {"state":{"state":"ON"}} for device 0xccccccfffee3ef17
 ```
 
-O01: State change detected, includes new value, ack flag, state ID and source of the change
-O02: Link: state -> device and Model
-O03: Publish to Converter triggered
-O04, O04.0: Converter selection plus value conversion for sending data to the device
-O05: Payload sent to the device.
+- O01: State change detected, includes new value, ack flag, state ID and source of the change
+- O02: Link: state -> device and Model
+- O03: Publish to Converter triggered
+- O04, O04.0: Converter selection plus value conversion for sending data to the device
+- O05: Payload sent to the device.
