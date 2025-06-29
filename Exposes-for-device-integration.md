@@ -37,11 +37,12 @@ Note that the type _enum_ also requires definition of the different selections. 
 Complex types require additional parameters to define the features available for this device. These need to match the options given in the expose definition and usually are defined this form: `exposes: [e.switch().withEndpoint('top'), e.switch().withEndpoint('bottom')],
 `
 
-## How are they used
+## How are they used - pre Adapter version 2.0
 
 The exposes define which states will be available for a device as well as details to the state including a unit, limits or selection options. The zigbee adapter generates these states automatically for any device which does not contain a local state definition. This offers the chance of supporting base functionality for a device without any device specific code changes in the zigbee adapter.
 
-## What do i do if a device exposes a feature but no states are generated for this feature.
+
+### What do i do if a device exposes a feature but no states are generated for this feature.
 
 Most exposes defined by the zigbee-herdsman-converters should automatically lead to states being generated in the zigbee adapter. In the unlikely case that no states are generated, it is advised to create an issue listing
 - which device is affected
@@ -49,7 +50,7 @@ Most exposes defined by the zigbee-herdsman-converters should automatically lead
 - expected behaviour of the device.
 
 
-## How are they used in adapter
+### How are they used in adapter
 ![grafik](https://github.com/ioBroker/ioBroker.zigbee/assets/6681528/4f253236-5432-4e80-8ce5-e9d7ebb4a95b)![grafik](https://github.com/ioBroker/ioBroker.zigbee/assets/6681528/67aebe89-2981-48f8-8921-f2d9ef58c355)
 
 
@@ -59,4 +60,16 @@ then look in tree for new objects.Edit your scripts to use the new objects
 clean old objects with 
 ![grafik](https://github.com/ioBroker/ioBroker.zigbee/assets/6681528/6782a484-c3b8-4b07-b824-4e2bf76ba298)
 
+## How are they used - Adapter version 2.0 and newer
+
+Exposes are used as default for **all** devices. 
+
+### Access to legacy device definitions
+
+It is possible to use the new *local overrides* functionality described in the readme and adapter documentation, but use of this functionality is considered experimental. It links the converters to the existing legacy device definitions in the zigbee Adapter code. This code is considered abandoned as of Jun 2025. Changes will not be made by the adapter developers on this code. Changes authored and tested by uses with access to specific devices may be integrated if a PR is made. 
+The suggested method of retaining the legacy device definition configuration is to use the respective converter as an external converter.
+
+### What to do when changing device definition
+
+After installation of the Adapter version 2.0 or newer, the Adapter will color orphaned states orange in the object tree to mark them as no longer being actively managed (changes will not be sent to the device, and device changes will not feed into these states). This is done at any adapter start - any change to the local overrides will trigger this function as well. The option to remove orphaned states is displayed as long as there is at least one orphaned state within the object tree. See the in depth documentation for details.
 
