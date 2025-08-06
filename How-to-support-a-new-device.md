@@ -14,12 +14,13 @@ In this case it is required to follow the [documentation](https://www.zigbee2mqt
 
 #### Preparation
 - enable the 'zigbee herdsman debug info' in the configuration of the zigbee adapter.
-- activate the debug log for the zigbee instance to be used for the test
+- ~~activate the debug log for the zigbee instance to be used for the test~~ (see device specific debug in test part 1)
 - wait for the zigbee adapter to restart.
 - delete the current log file
 #### Test Part 1
 - pair the device
 - check the Device card for _ieee Address_, _input clusters_, _output clusters_ and _endpoints_
+- activate the device specific debug (bug icon on the flipped device tile)
 - Try to operate the device 'at the device', if this is possible. When doing this, keep track of what you did and when to be able to cross-reference that with the logs later
 #### Test Part 2
 - navigate to the developer tab on the zigbee adapter configuration
