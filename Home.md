@@ -1,4 +1,4 @@
-# Welcome to the ioBroker.zigbee 
+# Welcome to the ioBroker.zigbee Wiki
 
 ![](https://github.com/ioBroker/ioBroker.zigbee/raw/master/admin/zigbee.png)
 
