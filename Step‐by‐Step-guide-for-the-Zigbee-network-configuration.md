@@ -32,7 +32,7 @@ The remaining settings are optional.
 ### USB Coordinator
 The port for USB Coordinators is less easily determined. This also changes by OS:
 1. connect the coordinator the system using the USB extension cord
-2. reload the configuration page to fill the USB Selector
+2. reload the configuration page to fill the USB Selector (Note: Unfortunately, the Adapter versions 3.2.3 to 3.3.0 include a bug which prevents the adapter to fill the port selection while the zigbee subsystem is not running. This will be fixed in 3.3.1 and newer)
 #### Linux
 3. verify software compatibility and availability of a serial port. Options for that are (all entered in a terminal on the ioBroker server):
 - verify that it was detected by entering `lsusb` and checking the available devices.
