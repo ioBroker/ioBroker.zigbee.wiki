@@ -28,7 +28,7 @@ Key items in the configuration are verified against an existing coordinator back
 
 With all settings set, the zigbee subsystem can be configured for automatic start at adapter start.
 
-A step-by-step guide on how to best configure the adapter is available here.
+A step-by-step guide on how to best configure the adapter is available [here](https://github.com/ioBroker/ioBroker.zigbee/wiki/Step%E2%80%90by%E2%80%90Step-guide-for-the-Zigbee-network-configuration).
 ### Advanced configuration
 
 A number of options exist to fine tune the adapter behaviour
