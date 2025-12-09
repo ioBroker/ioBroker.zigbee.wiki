@@ -220,7 +220,8 @@ The next steps should be done in 'batches', going through the list of devices pa
 
 Repeat this until all router devices have either been migrated to the `target instance` or are known to not automatically migrate.
 
-Now go through the EndDevices. Repeat the process, but ensure that the devices are awake before they are removed from the `source network`. Since the Adapter 3.3.x supports opening the network on a router device, it may be a good idea to select a fitting router device to open the `target instance` at when trying to move the EndDevices. Also - any EndDevice which does not automatically go into pairing mode should immediately be reset and paired to the `target instance`.
+Now go through the EndDevices. Repeat the process, but ensure that the devices are awake before attempting to remove them from the `source instance`. If a device will not gracefully leave the adapter when it is awake, it is ok to force delete the device. In this case, the device will need to be reset manually anyway.
+Since the Adapter 3.3.x supports opening the network on a router device, it may be a good idea to select a fitting router device to open the `target instance` at when trying to move the EndDevices. Also - any EndDevice which does not automatically go into pairing mode should immediately be reset and paired to the `target instance`.
 
 Once all devices have been removed from the `source instance`, this instance can be deleted from the host. It is no longer needed.
 
