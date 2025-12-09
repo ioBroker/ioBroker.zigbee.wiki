@@ -198,7 +198,7 @@ There are two cases where this may not work:
 In any case, the log from `Test and Verification` should provide information on the network status and, if applicable, why it refuses to start.
 
 ### Moving a network to a coordinator of a different type / Shifting to new encryption settings (ExtPanID, PanID)
-This task usually requires all devices to be removed from the old network and then paired to the new network. This can be tricky for devices which are difficult to access. There is a workaround which seems to work for about 95% of all router devices and about 50% of all EndDevices. It takes advantage of the fact that router devices will go into pairing mode immediately after being removed from a network. In order to make use of this fact, both the old and the new network must be active at the same time, and the new network needs to be in pairing mode, ready to accept the device which just entered pairing mode.
+This task usually requires all devices to be removed from the old network and then paired to the new network. This can be tricky for devices which are difficult to access. There is a workaround which seems to work for about 95% of all router devices and about 50% of all EndDevices. It takes advantage of the fact that router devices will go into pairing mode immediately after being removed from a network. In order to make use of this fact, both the old and the new network must be active at the same time, and the new network needs to be in pairing mode, ready to accept the device which just entered pairing mode. Note that this usually works even if both zigbee instances are set to the same channel.
 
 1. Add another instance of the zigbee Adapter to the current host.
 2. Start this instance, but do not configure it (yet)
