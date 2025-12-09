@@ -5,6 +5,11 @@
 -- For LAN Coordinators, it is connected to the network and the Webinterface is accessible.
 -- For USB Coordinators, it is available together with a decent USB extension cable (> 20 cm long)
 
+## Hardware configuration UI
+<img width="951" height="1162" alt="Screenshot 2025-12-09 at 22 08 45" src="https://github.com/user-attachments/assets/9a8ca036-43bb-44dd-b678-f6f310014915" />
+
+
+
 ## Determine Port and Type
 ### Lan Coordinator
 The web interface for most LAN Coordinators provides the settings to be used with Zigbee2mqtt on the interface. Fortunately, these settings are identical to the settings used in the zigbee adapter. An example is shown here:
@@ -95,30 +100,61 @@ Starting with the adapter version 3.0, the zigbee adapter pre-fills the network 
 ## Channel selection
 The zigbee channel should be set to one of the ZLL compatible channels (11,15,20,25). The adapter supports this by adding a little yellow triangle to the channel selector if a channel outside of this scope is selected.
 For the initial start the selected channel does not matter, as it is used only to scan the channels in order to determine the best channel for the network.
-##Configuration verification
+
+##Configuration verification##
+
+In order to verify that the configuration is correct, first the port needs to be checked that it can be accessed. 
+Clicking this button <img width="96" height="37" alt="TestConnect" valign="middle" src="https://github.com/user-attachments/assets/b20783bb-e0d9-4673-83c2-52ef85f49f06" /> trigger an attempt to open and connect to the configured port. On Linux and MacOS, this button does this for both USB and LAN Coordinators. On Windows, this unfortunately only works for LAN coordinators. Note that this test only verifies that the port exists and can be read from and written to. No real connection attempt is made. The area below shows the resulting output. Below is an example with first an error and then a successful attempt.
+```
+reading access rights for /dev/ttyUsb0
+Error: unable to access /dev/ttyUsb0 : ENOENT: no such file or directory, access '/dev/ttyUsb0'
+reading access rights for /dev/ttyUSB0
+read and write access available for /dev/ttyUSB0
+``` 
+
+Once the port was verified, the actual network configuration can be checked using this button:
+<img width="96" height="39" valign=middle alt="Play-Pause" src="https://github.com/user-attachments/assets/70faaab1-7228-455a-8690-35387da4a613" />. There are two possible outcomes - success, which results in the message `Zigbee-Herdsman started successfully` appearing in the log and this button 
+<img width="47" height="40" valign="middle" alt="HerdsmanStopped" src="https://github.com/user-attachments/assets/13598365-e8da-40f8-a7b2-64787e52d27a" /> disappearing from the title bar.
+
+The other alternative is that the Network did not start. At this point, the log usually pinpoints the reason. A list of possible reasons is discussed here.
+
+Below is an example of a successful start of the network.
+```
+overriding zigbee options with:
+extPanID : a92ef4294e3afd4c
+panID : 8301
+channel : 25
+port : /dev/ttyUSB0
+adapterType : zstack
+baudRate : 115200
+precfgkey : 01030507090B0D0F00020406080A0C0D
+flowCTRL : false
+Starting Adapter npm ...
+Installed Version: asgothian/ioBroker.zigbee#a09852b717a68d18e4ace3b378e44740421e1d24 (Converters 25.84.0 Herdsman 7.0.4)
+Starting zigbee-herdsman...
+Zigbee-Herdsman started successfully with Coordinator firmware version: ZStack3x0 : 20210708 (2-1.2.7.1)
+Network parameters: panID=8301 channel=25 extendedPanID=a92ef4294e3afd4c
+Unable to disable LED, unsupported function.
+0 devices are part of the network
+```
+
+Once the configuration is verified and the zigbee subsystem is active, it is time to check the load on the zigbee channels using this button 
+<img width="100" height="38" valign="middle" alt="Scan Channels" src="https://github.com/user-attachments/assets/38b2346c-33ba-4acf-a8c5-ae801831ca23" /> If everything works as planned a graph with the relative channel energy is displayed:
+
+<img width="519" height="830" halign="middle" alt="Channel Scan Rersults" src="https://github.com/user-attachments/assets/a207b614-e9b7-457e-9889-451408babc59" />
+
+It is advised to select a channel with a low energy signature. **Note** If this scan is performed with an active network with a large number of router devices, the channel energy may be high. In fact, in the example above, there is an active Zigbee Network on Channel 25 with 70+ devices. If this is the network you are currently trying to configure, it is **not** advisable to change the channel - much of the load is the actual zigbee Network communicating.
+
+As before, it is not advisable to stray from the standard ZLL channels (11,15,20,25)
+
+## Final start 
+
+After the channel scan and setting the correct channel, it is time to restart the zigbee subsystem, using the start/stop button (twice, once to stop, once to start) **note** stopping the network may take a little time. Please wait until this button <img width="47" height="40" valign="middle" alt="HerdsmanStopped" src="https://github.com/user-attachments/assets/13598365-e8da-40f8-a7b2-64787e52d27a" /> (in Red, not in Orange) has reappeared and the text 'herdsman stopped!' is printed in the log before starting the network again.
+
+If this start is also ok, it is time to set this option, 
+  
+<img width="145" height="97" alt="Zigbee Autostart" src="https://github.com/user-attachments/assets/2cff6818-10ac-4a86-8fb5-5a453b13ea04" />
+
+save the setting and close the configuration.
 
 
-
---- WORK IN PROGRESS ---
-1. Connect the coordinator hardware to computer running ioBroker (or the network, in case of LAN/WLan coordinators).<br>
-2. Open a console on the server. In case of Unix/Linux based systems, this can be done remotely via ssh. Depending on the OS used, additional programs (e.g. puTTY on Windows) may be needed.<br>
-3. Determine the coordinator path. On Unix/Linux systems, this is often located in the /dev/serial/by-id directory. Alternatively, /dev/ttyUSB*, /dev/ttyAM* (Unix/Linux), /dev/tty.usbserial-* (macOS), or com* (Windows) are expected.<br>
-The following example shows a Linux installation on a Raspberry Pi. The command `ls -la /dev/serial/by-id/` produces the output shown in the image.
-![](../de/img/Bild2.png)
-4. ioBroker -> Install the ZigBee adapter, here version 1.8.10 as an example. <br> ![](../de/img/Bild3.png) <br> This installs all required software components (converter and adapter). <br>![](img/Zigbee_config_en.png)<br>
-5. Open the adapter configuration. The above image shows the interface version 3.0.0 or newer.
-In this situation, the admin indicates whether the ZigBee subsystem is started (A).
-6. Enter the port for the coordinator (B). In the case of USB coordinators, this is the previously determined device path. For coordinators controlled via the network, the network address and port must be specified in the form tcp://ip:port instead of the device path. If the adapter itself (not the Zigbee subsystem) is active, a list of available serial interfaces is available for selection. The following applies when selecting:
-- If multiple adapters with different USB devices are used for communication on the system, a port from the /dev/serial/by-id directory (if available) should **absolutely** be selected. This ensures that the adapter's association with the coordinator is retained when the system is restarted.
-- If only one USB device is used, the /dev/TTY* port is preferable. This allows the coordinator to be replaced with an identical device in the event of a defect without having to adjust the configuration.
-7. Assign a Network ID and Pan ID to distinguish it from other ZigBee networks within wireless range. e.g., starting with adapter version 2.1.0, ExtPanID (C) and PanID (D) are automatically pre-assigned with random values ​​until the configuration is saved.<br>
-8. Select a suitable ZigBee channel (E). Please note that ZigBee and 2.4GHz Wi-Fi share the same frequency band. The optimal channel therefore depends, among other things, on the Wi-Fi channels used in the area. The channel names for ZigBee and Wi-Fi are **not** identical, e.g. WIFI channel 11 and Zigbee channel 11 do **not** interfere with each other. It is also advisable to limit your selection to the ZigBee Light Link channels (11, 15, 20, 25). If a channel is selected that does not belong to the ZLL, the interface displays a yellow triangle with an exclamation mark above the entered channel. <br>After the adapter has been successfully started, a scan of the network channels can also be performed via the configuration.<br>
-**Note:** Starting with adapter version 3.1.0, it is possible to change the channel without deleting the configuration and re-pairing all devices. Individual devices may not respond to the channel change request; these devices will then need to be re-paired. This is most often true for end-devices.<br>
-9. Check whether the Zigbee subsystem is starting. To do this, try starting the Zigbee subsystem using *Start/Stop* (F). The progress of the start attempt can be observed in the log. The icon (A) changes from black/red to black/orange while the Herdsman starts. If the attempt was successful, the icon disappears completely; otherwise, it turns red again, and the messages in the log provide clues as to the cause.<br>
-The Herdsman can also be stopped using the same button. The icon is also displayed in black/orange. **Important: Stopping can take up to 2 minutes in some cases – especially when using network coordinators.** Patience is required here. After Herdsman has been terminated, the icon appears in black/red and the message 'Herdsman stopped!' appears.
-Depending on the error, there are various possible reasons why Herdsman may not start. If it is 'just' a timeout, it is certainly advisable to repeat the attempt immediately. If the configuration is inconsistent, the relevant data is displayed in the log. The adapter offers two options for resolving the conflict:
-- Reading the data from the NV backup. In this case, the adapter's configuration is adjusted.
-- Deleting the NV backup. In this case, the adapter's configuration remains as it is. This **forces** a rebuild of the network, which subsequently requires all previously trained devices to be reset and retrained.<br>
-The log output can also be used to search for a solution in the [ioBroker Forum](https://forum.iobroker.net). Please highlight the messages and post them **as text** in the forum.
-
-10. Once the zigbee network is configured correctly and starts without issues, it is time to set the adapter to automatically start the network at start. This is done by checking the checkbox labeled 'start the zigbee network automatically'.
