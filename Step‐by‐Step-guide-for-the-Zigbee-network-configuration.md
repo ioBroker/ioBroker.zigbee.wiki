@@ -157,4 +157,71 @@ If this start is also ok, it is time to set this option,
 
 save the setting and close the configuration.
 
+***
+This concludes the step by step guide for intial setup of the adapter. In case of attempting to migrate a network from one system to another or from one coordinator to another some of these steps will not be necessary while others become important.
+***
 
+## Transferring a network from one system to another.
+
+Before going into detail with this, there is an important detail to consider. Moving an existing Zigbee Network works well when specific conditions are met:
+- The location of the Coordinator relative to the routers changes little. A few meters may be ok, but moving the Coordinator from one end of the house to the other will require additional work. This is explicitly **not** covered in this document.
+- Moving a network from one host to another is comparatively painless, as long as the zigbee Hardware remains the same. Performing this move while also changing the coordinator hardware may require additional steps (see the point below)
+- Changing coordinators between coordinators using the same type (`Zstack`, `Ember`, `EZSP`) is usually easily done. `Deconz/Phoscon` takes a separate role here - while it is possible to migrate a network between different conbee Sticks this is not officially supported in the zigbee Adapter.
+- Changing coordinators from one type to another usually requires all devices to be paired again with the new coordinator. This document coveres the easiest way of doing this. It may seem complex at first read, but it has proven to be the most efficient method, especially for larger networks.
+
+### Moving a network to a new host.
+
+#### Requirements
+- a backup of the zigbee data files. This can be done manually by collecting all files and folders in the adapters data folder (`/opt/iobroker/iobroker-data/zigbee_x` with x being the instance ID on MacOS/Linux) or using the `ioBroker.backitup` adapter, which has a specific option to perform a zigbee backup.
+- Having a backup of the iobroker itself is optional. If no base backup is restored, the zigbee Adapter needs to be installed normally, but **not** configured.
+
+#### Restore
+- If a full iobroker backup is used as source, ensure that the restore of the backup has completed, all adapters are ready and the system is idle. Note that in this case, it is likely that the zigbee-adapter is running, but has no active devices despite devices being present in the object tree.
+- Ensure that the zigbee adapter is running, but the zigbee subsystem is halted. If necessary, use the `start/stop` button from the hardware tab to stop the zigbee network.
+- Restore your backup of the zigbee data files to the adapters data folder on the new host. When a backup file from `ioBroker.backitup` is used, the adapter should also be used for the restore.
+- Use the `read NVRam backup` button <img width="112" height="36" valign= "middle" alt="read nvram backup" src="https://github.com/user-attachments/assets/aec235e9-7f3f-4d12-a5cc-cbbb7eb472a8" /> to read the network configuration from the nvram backup. Note that the communication port and type are not part of this backup . Use the steps from the step-by-step guide above to determine what to enter as port. After the nvRam Backup was read, the entries for `ExtPanID`, `PanID`, `Channel` and `TransportKey` show a green checkmark. They may also show a yellow triangle - this can be ignored at this point.
+- Ensure that the network on the original host is stopped !!
+- Attempt to start the network on the new host, using the `start/stop` button. If everything went well, and the coordinator was not moved too far, the network should come up clean and be operational immediately.
+
+### Moving a network to a new coordinator of the same type
+Replacing the coordinator with a new coordinator of the same type tends to be simple:
+- stop the network (not the adapter !)
+- disconnect the old coordinator
+- connect the new coordinator
+- reconfigure the port entry
+- start the network (not the adapter !)
+
+There are two cases where this may not work:
+- Moving to a depreceated coordinator (cc2531, cc2538 or older EZSP Chips). As this is not a common use case, no time is spent to further investiate this. Modern coordinators are easily accessible and comparatively cheap, so there is no reason to shift to one of the deprecated coordinators.
+- Moving to a network coordinator with a ExtPanID already set on the coordinator. This poses a problem as the ExtPanID is part of the network encryption, so the network may refuse the new coordinator and block the startup. The easiest method of getting around this is to clear the ExtPanID from the coordinator memory on the network coordinator. Please refer to the documentation of the coordinator for the steps needed to do this. **Note** Not all network coordinators use this feature. At this point, there is no definite list of coordinators which will be affected by this.
+
+In any case, the log from `Test and Verification` should provide information on the network status and, if applicable, why it refuses to start.
+
+### Moving a network to a coordinator of a different type / Shifting to new encryption settings (ExtPanID, PanID)
+This task usually requires all devices to be removed from the old network and then paired to the new network. This can be tricky for devices which are difficult to access. There is a workaround which seems to work for about 95% of all router devices and about 50% of all EndDevices. It takes advantage of the fact that router devices will go into pairing mode immediately after being removed from a network. In order to make use of this fact, both the old and the new network must be active at the same time, and the new network needs to be in pairing mode, ready to accept the device which just entered pairing mode.
+
+1. Add another instance of the zigbee Adapter to the current host.
+2. Start this instance, but do not configure it (yet)
+3. copy all files from the data folder of the original instance to this new instances data folder. (**copy, not move**)
+4. stop the original instance
+5. configure the new instance (see the `Restore` section from `moving to a new host`)
+6. start the new zigbee instance.
+7. configure the original instance to work with the new coordinator / with the new network encryption parameters. Do **not** start the zigbee network at this time.
+8. perform a full reset on the original instance (This button, <img width="94" height="37" valign="center" alt="Screenshot 2025-12-09 at 23 18 18" src="https://github.com/user-attachments/assets/c5a02ae9-5f13-4bda-86ac-2ed96b70fcd5" /> select 'HARD RESET' from the dialog. If this fails, manually delete the files `shepherd.db` and `nvbackup.json` from this instances data folder.
+9. Start the network. It should come up with no devices in the network. **note** At this point, all device objects for this instance are still present in the object tree.
+
+At this time, there should be two zigbee instances running. The original instance, which was restarted with the new coordinator / new parameters (called `Target instance`) and the duplicated instance with all the paired devices using the old coordinator (called `source instance`).
+
+The next steps should be done in 'batches', going through the list of devices paired to the `sourece instance`. Ideally, start with the devices closest to the coordinator.
+- Start or extend the pairing mode on the `target instance`
+- as long as there are at least 30 seconds left on the pairing countdown, delete the selected router device(s) from the `source instance`
+- watch the pairing window of the `target instance` The freshly deleted router devices should appear and pair with the new instance. Take note of each device which does **not** show up automatically. It will require a manual reset at a later time.
+- If the pairing countdown is running out before all router device(s) have paired to the `target instance`, the pairing countdown should be extended. Note that an extension past 300 s (time from deleting the device from the `source instance` until the `target instance` network is closed makes little sense. A device which didnt appear in 5 minutes is unlikely to appear without a manual reset of the device itself.)
+
+Repeat this until all router devices have either been migrated to the `target instance` or are known to not automatically migrate.
+
+Now go through the EndDevices. Repeat the process, but ensure that the devices are awake before they are removed from the `source network`. Since the Adapter 3.3.x supports opening the network on a router device, it may be a good idea to select a fitting router device to open the `target instance` at when trying to move the EndDevices. Also - any EndDevice which does not automatically go into pairing mode should immediately be reset and paired to the `target instance`.
+
+Once all devices have been removed from the `source instance`, this instance can be deleted from the host. It is no longer needed.
+
+At this point, time has come to manually reset the router devices which failed this procedure.
