@@ -105,5 +105,5 @@ Each *line* will show the trigger for the event, the affected endpoint (if appli
 
 The button at the front of the *line* gives access to all messages which belong to this line as well as the exact time this message queue was started, including markdown code tags to post them with proper formatting.
 
-A more in depth explanation is available here
+A more in depth explanation is available [here](https://github.com/ioBroker/ioBroker.zigbee/wiki/Device-messaging-debug)
 
