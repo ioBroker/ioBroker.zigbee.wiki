@@ -75,6 +75,10 @@ The global options affect the network load and state generation for the network.
 
 Debugging device behaviour relies heavily on taking a very close look at the messages sent from the device to the adapter and vice versa. In order to do this, the adapter has it's own device message recording function. As this designation is unwieldy, it is simply called `device debug` and is available as its own tab on the sidebar page.
 
+Enabling device debug can be done in one of two ways:
+- via the device tile, by turning the bug icon green <img width="25" height="30" valign="middle" alt="Screenshot 2025-12-13 at 21 02 18" src="https://github.com/user-attachments/assets/2bdd3af9-b6ef-4cb3-821f-9439c926801c" />
+- via the state `zigbee.x.info.debugmessages`, which contains a `;` separated list of partial device IEEE addresses for which device debug is active.
+
 It groups clusters of messages by device and direction - the first section being `incoming messages` which the adapter receives from the device and the second section being `outgoing messages` which lists messages sent to the device from the adapter - usually triggered by a state change.
 
 Each of these message clusters are by default also sent to the ioBroker protocol. This can be deactivated by switching this button from green to red:
