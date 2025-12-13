@@ -75,8 +75,6 @@ The global options affect the network load and state generation for the network.
 
 Debugging device behaviour relies heavily on taking a very close look at the messages sent from the device to the adapter and vice versa. In order to do this, the adapter has it's own device message recording function. As this designation is unwieldy, it is simply called `device debug` and is available as its own tab on the sidebar page.
 
-<img width="963" height="431" alt="Screenshot 2025-12-13 at 20 38 17" src="https://github.com/user-attachments/assets/ce793fba-f46e-4431-868a-9d8e5937b58f" />
-
 It groups clusters of messages by device and direction - the first section being `incoming messages` which the adapter receives from the device and the second section being `outgoing messages` which lists messages sent to the device from the adapter - usually triggered by a state change.
 
 Each of these message clusters are by default also sent to the ioBroker protocol. This can be deactivated by switching this button from green to red:
@@ -91,15 +89,11 @@ The following buttons control the amount of data displayed in the tab. They are 
 
 ### incoming messages
 
-<img width="939" height="241" alt="Screenshot 2025-12-13 at 20 51 52" src="https://github.com/user-attachments/assets/594966b6-c654-49d4-9a85-e3e6e8ea3cf9" />
-
 Each *line* will show the incoming zigbee message, the state payload(s) generated for this message, the stateID and value contained in this payload as well as the flags, which may contain `SUCCESS`, various Flags or error codes.
 
 The button at the front of the *line* gives access to all messages which belong to this line as well as the exact time this message queue was started, including markdown code tags to post them with proper formatting.
 
 ### outgoing messages
-
-<img width="939" height="355" alt="Screenshot 2025-12-13 at 20 53 35" src="https://github.com/user-attachments/assets/7efa7a9f-732d-448f-af64-b76234d50d00" />
 
 Each *line* will show the trigger for the event, the affected endpoint (if applicable), the target ID and value, the generated payload which is sent to the device as well as the flags, which may contain `SUCCESS`, various Flags or error codes.
 
