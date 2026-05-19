@@ -57,7 +57,7 @@ If no lines show up for a device, the adapter does not receive any message from 
 - a device which does not report anything by itself - this may be absolutely normal, depending on the device
 - a device lacks the required device configuration in order to report data - this can be fixed by performing a `reconfigure` from the device tile.
 
-Posting the data provided by the button at the front of the *line* will assist greatly in determining what exactly is happening.
+**Posting the data provided by the button at the front of the *line* will assist greatly in determining what exactly is happening.**
 
 #### outgoing messages
 
@@ -74,4 +74,4 @@ For devices which are well supported and connected to the adapter, this section 
 - errors sending data to the device, usually with an error code `EXSET` - this indicates that the payload could not be sent to the device.
 - There are cases where the debug interface shows up to 4 codes (`01,02,03,04`) but neither `SUCCESS` nor an error flag. This is an indicator that the communication is not yet complete. It is likely, hoewever, that this will lead in an `EXSET` error when the communication with the device times out.
 
-As with the incoming messages, posting the data provided by the button at the front of the *line* will assist greatly in determining what exactly is happening.
+**As with the incoming messages, posting the data provided by the button at the front of the *line* will assist greatly in determining what exactly is happening.**
