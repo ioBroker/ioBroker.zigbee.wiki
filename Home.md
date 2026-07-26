@@ -60,20 +60,55 @@ The global options affect the network load and state generation for the network.
 - `force start adapter with inconsistent configuration`: This setting is provided for legacy purposes only. It forces the Zigbee-Herdsman to start the zigbee network even if the configuration in the adapter and on the coordinator do **not** match. With the CC2538 based coordinators becoming obsolete, this setting should no longer be needed. The current hardware configuration tab offers all the tools needed to ensure that the configuration between adapter and coordinator match.
 - `Disable LED for cc2531`: This setting allows to turn off the status LED on the cc2531 coordinator. As these are becoming obsolete, this setting has little practical effect and is only provided for legacy reasons.
 # Operation
+Operation of the zigbee adapter is done via a combination of three methods:
+- using the states of the devices in the objects tree (*Objects* entry in Admin). These can also be accessed via scripts, alias, or other automatisation options.
+- using the exposed states on the device tiles on the zigbee tab (*Zigbee* in Admin). The operation and management options on these tiles provide the main adapter controlled interface to the devices.
+- using the device manager (*Device manager* entry in Admin). The device manager offers a subset of capabilities of the zigbee tab, adding the zigbee devices to the unified device management of the ioBroker Admin.
+
+This document focuses on the operation using the zigbee tab.
 ## Device control
+The tiles in the adapter UI offer the ability to access a subset of the states generated for every device. Most, if not all general operation should be possible through the device tile, while detail device configuration or reading specific non-standard values may require looking at the states in the object tree.
+
+In addition to the standard device operation, the device tiles offer the ability to perform certain management tasks
+- Managing group memberships for devices
+- Managing device configuration options, names, icons, as well as triggering a device read or a device reconfiguration.
 ## Groups
+Groups are considered devices for normal operation. They can be created and deleted from the zigbee tab. Adding devices to a group is done from the device itself, while removing devices from the group can also be done from the group itself.
 ## Map
+The adapter interface can generate a map which displays a snapshot of the known device connections. Note that this is a momentary snapshot and reliant on the devices providing the required data when queried. As not all devices provide the map data, connections may exist which are not shown on the list. Furthermore, the map data is cached for 60 minutes in order to limit network load from reloading the map.
 ## Bindings
-## States
+Zigbee bindings offer the option of directly connecting *Actors* (Lights, Outlets, Groups, etc) with *Controllers* (Remotes, other Lights, etc.). As this connection is formed **within** the zigbee network, it will provide the ability to control the *Actors* from the *remotes*, even if the zigbee Adapter is **not** active.
+
+Support for bindings depends on adherence of the devices to the zigbee standard. As such, there will be *Actors* and *Controllers* which will not allow binding with each other. Alternatively, it is possible that a binding is possible, but no control can be established.
+
+While the adapter is running, it will attempt to catch control commands from the *Controller* in order to read the result of the control from the *Actor* afterwards. The effectiveness of this depends on the connection between the *Coordinator* and the *Controller* and *Actor*. Note that it is possible that a connection between *Controller* and *Actor* is present while either of them do not communicate with the *Coordinator*
 ## Device query and payload based operation
+The adapter provides a number states which are not part of the device definition, and have no direct link to the device itself. These exist in order to offer additional control option as well as user information:
+### available
+The available state is set based on the communication between the adapter and the device. For devices classified as `device` by the adapter, this is done by sending a message to the device in regular intervals and checking if the device responds. As long as the device responds to this *ping*, it will be marked as available. For devices classified as `enddevice`, this method can not be used as those usually do not respond to communication initiated by the adapter unless the device is awoken beforehand. For these devices the adapter tracks the time between received messages. If no message is received for 25 hrs, the device will be marked as unavailable. This time can be modified using the `offline_timeout` option. Restarting the adapter does **not** reset the timeout.
+## link quality
+The `link_quality` state provides an indication on the strength of the wireless connection to the respective device. The values range from 0 to 255. At adapter start, the `link_quality` state is initialised with the value `10`
+## Message from Zigbee
+The `msg_from_zigbee` state changes with **every** message received for the device from the zigbee network. It contains the raw, unfiltered data sent by the device. Use of the information contained in this data requires knowledge of the device sending the data. In some cases - especially for TuYa devices - data is sent as binary blobs instead of clear text messages.
+**Note** Update of this state will be tied to a configuration / model/device option in the near future to reduce system load with large zigbee networks.
+## Device Query
+The `devie_query` state provides the option to trigger a read on every single state which offers the ability to read data from the device. Due to the internal workings of the ZHC library, this method is not optimised to minimise network traffic. As such, triggering the `device_query` is locked behind a timeout of 10 seconds, which starts once the previous `device_query` has completed.
+**note** depending on the stability of the device communication, a single device query can take up to 5 minutes to complete.
+## Send Payload
+The `send_payload` state offers device control options independently from the ioBroker object tree. Predefined payloads are:
+- `configure` or `reconfigure` - trigger a configuration of the device
+- `interview` - trigger an interview of the device.
+- `checkota` or `check_ota` Trigger a check for availability of new firmware for an OTA update.
+- `startota` or `start_ota` - Start an OTA firmware update - **IF** a previous check has found that a firmware update is available
+- `ota` - trigger a complete OTA update cycle for this device (first check if a new firmware is available, and if it is, start the OTA update)
+In addition to the predefined commands, most of the payloads listed on the respective device description on zigbee2mqtt.io can be sent using this state. **Note**: there is limited syntax checking on entered payloads. Finding the correct payload for specific actions may require additional information.
+## ZHC defined options. 
+The Zigbee-Herdsman-Converters provide a number of options. These are listed together with the possible values and their effect on the device page at zigbee2mqtt.io.
 # Model specific configuration
 Model specific features can be configured using the *Local Data* tab in the adapter configuration. Configuration done on the model will override the ZHC default values, but can be overridden on the device level.
 The items which can be configured for the models falls into three different categories.
 ## General configuration items
-This includes the default model name and the default model icon. Icons need to to be uploaded to the adapters data folder or a subfolder thereof.
-## ZHC defined options. 
-The Zigbee-Herdsman-Converters provide a number of options. These are listed together with the possible values and their effect on the device page at zigbee2mqtt.io.
-## Model specific adapter defined options
+This includes the default model name and the default model icon. Icons need to to be uploaded to the adapters data folder or a subfolder thereof.## Model specific adapter defined options
 ### resend States
 Setting this option (`resend_states`) forces the adapter to send the current (or given) value of the listed state(s) when the adapter receives a `device announce` message. Note that setting this option overrides the general setting for *Read states at device announce* for the affected devices. If device states should be read afterwards, the state `device_query` needs to be listed explicitly in the option. The device query is performed **after** all other states have been sent, independent of the order the states are listed in the option.
 States can be entered in one of 3 ways:
